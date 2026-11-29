@@ -557,23 +557,15 @@ function serveDist() {
   });
 }
 
-async function assertRenderedPages() {
-  let chromium;
-  try {
-    ({ chromium } = require('playwright'));
-  } catch (error) {
-    fail('Playwright is required for render verification in this workspace');
-  }
+const { launchHeadlessChromium } = require('./playwright-launch');
 
+async function assertRenderedPages() {
   const server = await serveDist();
   const port = server.address().port;
   const homeProductImages = new Set(
     [...readDist('index.html').matchAll(/(?:src|href)="(assets\/product\/[^"?#]+)/g)].map(match => match[1])
   );
-  const browser = await chromium.launch({
-    executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
-    headless: true
-  });
+  const browser = await launchHeadlessChromium();
 
   try {
     for (const expected of pageExpectations) {

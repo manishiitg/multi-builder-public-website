@@ -33,6 +33,6 @@ tmp=tempfile.mkdtemp(); jobs=[]
 for f,t1,t2,art in CARDS:
     html=TPL.format(css=CSS,logo=os.path.join(ROOT,'assets','brand','agentworks-logo.svg'),t1=t1,t2=t2,art=ART[art],cw=(1072 if art=='none' else 600),fs=(78 if art=='none' else 60))
     hp=os.path.join(tmp,f+'.html'); open(hp,'w').write(html); jobs.append([hp,os.path.join(ROOT,'assets','og',f)])
-js='''const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:630}});for(const [h,o] of %s){await p.goto('file://'+h);await p.waitForTimeout(300);await p.screenshot({path:o,type:'jpeg',quality:86});console.log('og',o.split('/').pop())}await b.close()})();'''%json.dumps(jobs)
+js='''const {launchHeadlessChromium}=require(%s);(async()=>{const b=await launchHeadlessChromium();const p=await b.newPage({viewport:{width:1200,height:630}});for(const [h,o] of %s){await p.goto('file://'+h);await p.waitForTimeout(300);await p.screenshot({path:o,type:'jpeg',quality:86});console.log('og',o.split('/').pop())}await b.close()})();'''%(json.dumps(os.path.join(ROOT,'scripts','playwright-launch.js')),json.dumps(jobs))
 jp=os.path.join(tmp,'og.cjs'); open(jp,'w').write(js)
 subprocess.run(['node',jp],check=True)

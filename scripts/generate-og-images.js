@@ -276,19 +276,11 @@ p {
 </html>`;
 }
 
-async function main() {
-  let chromium;
-  try {
-    ({ chromium } = require('playwright'));
-  } catch (error) {
-    throw new Error('Playwright is required to generate OG images');
-  }
+const { launchHeadlessChromium } = require('./playwright-launch');
 
+async function main() {
   fs.mkdirSync(outDir, { recursive: true });
-  const browser = await chromium.launch({
-    executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
-    headless: true
-  });
+  const browser = await launchHeadlessChromium();
   try {
     for (const card of cards) {
       const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
