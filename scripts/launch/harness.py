@@ -24,7 +24,7 @@ harness_body=f'''  <main id="main">
         <h1>Harness engineering for your company. <span class="dim">Not one agent on one laptop.</span></h1>
         <p class="lede">An AI agent is a model plus a harness: the instructions, tools, checks and records around it. The model decides how well it can think. The harness decides whether it does the job every day. AgentWorks is where your company builds, shares and improves that harness, so the agents your people already use work the same way for everyone.</p>
         <div class="hero-actions">
-          <a class="btn btn-amber" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
         </div>
       </div>
@@ -114,7 +114,7 @@ harness_body=f'''  <main id="main">
         <h2>Bring the agents you already use. <span class="dim">We'll build the company harness around them.</span></h2>
         <p>Book a short call and we'll scope it around one of your processes.</p>
         <div class="cta-actions">
-          <a class="btn btn-amber" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="/blog/">Read the blog</a>
         </div>
       </div>

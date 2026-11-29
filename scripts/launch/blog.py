@@ -83,7 +83,7 @@ def _post_cta():
         <h2>Tell us the process. <span class="dim">We'll show you how agents fit.</span></h2>
         <p>Book a short call and we'll scope a deployment around your company.</p>
         <div class="cta-actions">
-          <a class="btn btn-amber" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="/blog/">More articles</a>
         </div>
       </div>

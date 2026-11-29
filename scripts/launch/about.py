@@ -1,42 +1,61 @@
 # /about/: who is behind AgentWorks. Facts only: the operating company, where it is, when it started, how to reach it.
 about_body=f'''  <main id="main">
-    <section class="page-hero">
+    <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">About</p>
-        <h1>AgentWorks is built by XTECH. <span class="dim">A small team in India.</span></h1>
-        <p class="lede">AI in companies is scattered&mdash;everyone has their own chat, and work between people still moves by hand. We build AgentWorks so everyone&rsquo;s AI agents work on one company network: any AI tool or model, OS-sandboxed, zero app telemetry, and open source under the MIT License.</p>
+        <p class="kicker">About AgentWorks</p>
+        <h1>Built by XTECH. <span class="dim">Engineering company-wide AI infrastructure.</span></h1>
+        <p class="lede">Companies already pay for AI across engineering and business teams, yet handoffs still move by hand and working setups stay locked on individual laptops. We build AgentWorks so every team&rsquo;s AI agents operate on one governed company network inside your own infrastructure.</p>
         <div class="hero-actions">
-          <a class="btn btn-amber" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="{GH}" target="_blank" rel="noreferrer">See the code on GitHub</a>
+          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-ghost" href="/platform/">Explore the platform</a>
+          <a class="pd-text-link" href="{GH}" target="_blank" rel="noreferrer">Inspect on GitHub (MIT) &rarr;</a>
         </div>
       </div>
     </section>
 
-    <section class="section-tight">
+    <section class="pd-section pd-section-alt">
       <div class="wrap">
-        <ul class="control">
-          <li class="reveal"><h3>Company</h3><p>AgentWorks is a product of <b>XTECH</b>, a partnership firm in India, founded in December 2025. XTECH operates agentworkshq.com and leads AgentWorks development and company rollouts.</p></li>
-          <li class="reveal"><h3>Founder</h3><p>Founded and run by Manish Prakash. You can find him on <a href="https://in.linkedin.com/in/manishiitg" target="_blank" rel="noreferrer">LinkedIn</a> and <a href="https://x.com/manish_iitg" target="_blank" rel="noreferrer">X</a>.</p></li>
-          <li class="reveal"><h3>What we build</h3><p>An MIT open-source company network for everyone&rsquo;s AI agents&mdash;bridging engineering&rsquo;s coding agents with product, QA, ops and business teams. <a href="/platform/">See how it works</a>.</p></li>
-          <li class="reveal"><h3>How we work with companies</h3><p>Self-host free on Mac or your own Linux server, or work with us for a four-week rollout with your first team on your servers. <a href="/pricing/">See how we work</a>.</p></li>
-          <li class="reveal"><h3>Open source (MIT)</h3><p>The full source code is open under the MIT License at <a href="{GH}" target="_blank" rel="noreferrer">github.com/manishiitg/agentworks</a>. Use it, change it, self-host it and build on it, for any purpose.</p></li>
-          <li class="reveal"><h3>Contact</h3><p>Email <a href="mailto:manish@agentworkshq.com">manish@agentworkshq.com</a> or <a href="{CAL}" target="_blank" rel="noreferrer">book a 30-minute call</a>.</p></li>
-        </ul>
+        <div class="pd-sec-head reveal">
+          <p class="kicker">Company Profile</p>
+          <h2>Direct engineering ownership. <span class="dim">Built for long-term company deployment.</span></h2>
+        </div>
+        <div class="pd-sec-matrix reveal">
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">01 &middot; Operating Company</div>
+            <h3>XTECH (India)</h3>
+            <p>AgentWorks is built and operated by <b>XTECH</b>, a partnership firm in India founded in December 2025. XTECH leads core platform engineering and done-with-you enterprise rollouts.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">02 &middot; Leadership</div>
+            <h3>Founded by Manish Prakash</h3>
+            <p>Led directly by founder Manish Prakash alongside the product engineering team. Connect on <a href="https://in.linkedin.com/in/manishiitg" target="_blank" rel="noreferrer">LinkedIn</a> or <a href="https://x.com/manish_iitg" target="_blank" rel="noreferrer">X</a>.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">03 &middot; How We Partner</div>
+            <h3>Four-week team rollouts &amp; self-hosting</h3>
+            <p>We deploy AgentWorks inside your servers with your first team in four weeks and hand over a system your company owns &mdash; or your team can self-host directly under the MIT License. <a href="/pricing/">See how we work</a>.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">04 &middot; Contact &amp; Source</div>
+            <h3>Talk directly with engineering</h3>
+            <p>Reach us at <a href="mailto:manish@agentworkshq.com">manish@agentworkshq.com</a>, <a href="{CAL}" target="_blank" rel="noreferrer">book a 30-minute architecture call</a>, or inspect the full source at <a href="{GH}" target="_blank" rel="noreferrer">github.com/manishiitg/agentworks</a>.</p>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="cta">
       <div class="wrap">
-        <h2>Bring your team&rsquo;s AI agents onto one network. <span class="dim">Start free or set it up with us.</span></h2>
-        <p>Install under the MIT License in one command, or book a short call to scope your first team.</p>
+        <h2>Bring your team and their AI agents <span class="dim">onto one network.</span></h2>
+        <p>Book a 30-minute call to scope your first team rollout, or deploy directly on your own servers.</p>
         <div class="cta-actions">
-          <a class="btn btn-amber" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="{INSTALL}">Download &amp; self-host</a>
+          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="/pricing/">How we work</a>
+          <a class="btn btn-ghost" href="{INSTALL}">Download &amp; self-host</a>
         </div>
       </div>
     </section>
   </main>
 '''
 ABOUT_LD={"@type":"AboutPage","name":"About AgentWorks","url":"https://agentworkshq.com/about/","isPartOf":{"@id":"https://agentworkshq.com/#website"},"about":{"@id":"https://agentworkshq.com/#organization"}}
-pages['about/index.html']=head('About AgentWorks - Built by XTECH, India','AgentWorks is an MIT open-source company network for AI agents, built by XTECH in India (founded December 2025). Self-host free or roll out with your team on your own servers.','/about/',extra_ld=ld(ABOUT_LD,BC('About','/about/')))+header()+about_body+footer()
+pages['about/index.html']=head('About AgentWorks - Built by XTECH, India','AgentWorks is built by XTECH in India to connect engineering and business AI agents on one governed company network inside your own infrastructure.','/about/',extra_ld=ld(ABOUT_LD,BC('About','/about/')))+header()+about_body+footer()

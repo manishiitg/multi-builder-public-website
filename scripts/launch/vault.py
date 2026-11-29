@@ -29,7 +29,7 @@ _others=''.join(f'<a class="uc-link" href="{h}"><b>{t}</b><span>{_e(d)}</span></
 vault_body=f'''  <main id="main">
     <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">Vault &amp; Sandbox</p>
+        <p class="kicker">Vault &amp; Security &middot; Tool access, secrets &amp; isolation</p>
         <h1>Control every tool, secret and folder <span class="dim">your team&rsquo;s agents touch.</span></h1>
         <p class="lede">When everyone&rsquo;s agents work on one company network, security has to be built in from day one. Vault governs MCP tools and 4-scope secrets (Personal, Team, Project, Company), OS-level FolderGuard sandboxing locks down folders and env, and the app runs with zero telemetry.</p>
         <div class="hero-actions">
@@ -91,7 +91,7 @@ vault_body=f'''  <main id="main">
         <h2>Share tools and keys safely across the team. <span class="dim">Self-host free or set it up with us.</span></h2>
         <p>Inspect the MIT source code, install in one command, or tell us which tools your teams use.</p>
         <div class="cta-actions">
-          <a class="btn btn-amber" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{INSTALL}">Download &amp; self-host</a>
           <a class="btn btn-ghost" href="/platform/">How it works</a>
         </div>

@@ -45,7 +45,7 @@ def _sol_page(u):
         <h1>{e(u['h1'])} <span class="dim">{e(u['h1dim'])}</span></h1>
         <p class="lede">{e(u['lede'])}</p>
         <div class="hero-actions">
-          <a class="btn btn-amber" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-primary" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="#run">See how the team runs on agents</a>
         </div>
       </div>
@@ -110,7 +110,7 @@ def _sol_page(u):
         <h2>Pick one piece of work this team passes around. <span class="dim">We'll set it up with you.</span></h2>
         <p>In four weeks, on your servers, with your people. Then your team runs it.</p>
         <div class="cta-actions">
-          <a class="btn btn-amber" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-primary" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="/pricing/">How we work</a>
         </div>
       </div>

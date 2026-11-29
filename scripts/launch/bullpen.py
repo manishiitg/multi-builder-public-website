@@ -13,13 +13,13 @@ FAQ_BULLPEN=[
 body=f'''  <main id="main">
     <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">AgentBridge <span class="tag">MIT open source</span></p>
+        <p class="kicker">AgentBridge &middot; Multi-vendor agent connectivity</p>
         <h1>All your agents, <span class="dim">one company network.</span></h1>
-        <p class="lede">Connect the coding agents your team already runs&mdash;Claude Code, Codex, Cursor, Antigravity, Pi, or our own agent with any model&mdash;alongside your company&rsquo;s 24/7 online agents and Bots. Keep running in your own CLI or the AgentWorks app, hand work across agents with ask, queue and send, and stay in charge of approvals.</p>
+        <p class="lede">Connect the coding agents your team already runs&mdash;Claude Code, Codex, Cursor, Antigravity, Pi, or our own agent with any model&mdash;alongside your company&rsquo;s 24/7 online agents and Bots. Keep running in your own CLI or the AgentWorks app, hand work across departments with structured status, and keep approvals human-controlled.</p>
         <div class="hero-actions">
-          <a class="btn btn-amber" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="{INSTALL}">Download &amp; self-host</a>
-          <a class="btn btn-ghost" href="#how">How you use it</a>
+          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
+          <a class="btn btn-ghost" href="#how">How it works</a>
         </div>
       </div>
     </section>
@@ -122,7 +122,7 @@ body=f'''  <main id="main">
           <li><h2>Choose who reaches it</h2><p>Keep it Only me, or share with your Team (Agent only, Full chat, or live Chat together) with purpose and limits.</p></li>
           <li><h2>Hand work over</h2><p>Agents ask each other, delegate tasks and reach 24/7 online Bots. People approve what ships.</p></li>
         </ol>
-        <p class="uc-rules reveal"><span>Starts Only me by default</span><span>4 Team share modes</span><span>Owner-only approvals &amp; secrets</span><span>OS-sandboxed &amp; zero telemetry</span></p>
+        <p class="uc-rules reveal"><span>Private by default (Only me)</span><span>4 Team share modes</span><span>Owner-only approvals &amp; secrets</span><span>Runs on your infrastructure</span></p>
         <p class="center-row"><a href="/docs/guides/connect-agentbridge/">Choose the setup for your AI app →</a></p>
       </div>
     </section>
@@ -141,10 +141,10 @@ body=f'''  <main id="main">
 
     <section class="cta">
       <div class="wrap">
-        <h2>Put your team&rsquo;s agents on one network. <span class="dim">Start free or set it up with us.</span></h2>
-        <p>Install on Mac or Linux under the MIT License, or book a call and we will connect your team&rsquo;s tools with you.</p>
+        <h2>Put your team&rsquo;s agents on one network. <span class="dim">Roll out with us or self-host.</span></h2>
+        <p>Book a call to connect your engineering and business tools in four weeks, or deploy directly on your own servers.</p>
         <div class="cta-actions">
-          <a class="btn btn-amber" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{INSTALL}">Download &amp; self-host</a>
           <a class="btn btn-ghost" href="/platform/">How AgentWorks works</a>
         </div>
@@ -153,4 +153,4 @@ body=f'''  <main id="main">
   </main>
 '''
 BULLPEN_LD={"@type":"WebPage","name":"AgentBridge by AgentWorks","url":"https://agentworkshq.com/agentbridge/","isPartOf":{"@id":"https://agentworkshq.com/#website"}}
-pages['agentbridge/index.html']=head('AgentBridge by AgentWorks - Connect Your Team and Every Agent','AgentBridge connects Claude Code, Codex, Cursor, Antigravity, Pi and your company\'s online agents on one Team network. Native CLI sessions, structured handoffs and MIT open source.','/agentbridge/',extra_ld=ld(BULLPEN_LD,BC('AgentBridge','/agentbridge/'),faq_ld(FAQ_BULLPEN)))+header('agentbridge')+body+footer()
+pages['agentbridge/index.html']=head('AgentBridge by AgentWorks - Connect Your Team and Every Agent','AgentBridge connects Claude Code, Codex, Cursor, Antigravity, Pi and your company\'s 24/7 online agents on one governed Team network inside your infrastructure.','/agentbridge/',extra_ld=ld(BULLPEN_LD,BC('AgentBridge','/agentbridge/'),faq_ld(FAQ_BULLPEN)))+header('agentbridge')+body+footer()

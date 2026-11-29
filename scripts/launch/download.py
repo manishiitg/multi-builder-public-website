@@ -12,11 +12,11 @@ FAQ_DOWNLOAD=[
  ("Do I need to reinstall for updates?","No. Use Check for Updates in the app, or run the same install command again."),
 ]
 download_body=f'''  <main id="main">
-    <section class="page-hero">
+    <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">Download &amp; Self-host &middot; MIT open source</p>
+        <p class="kicker">Download &amp; Self-Host &middot; macOS &amp; Linux</p>
         <h1>Get AgentWorks. <span class="dim">On your Mac or Linux server.</span></h1>
-        <p class="lede">Install in one command. Open source under the MIT License, OS-sandboxed, with zero app telemetry. Works with the AI plans and tools you already have.</p>
+        <p class="lede">Evaluate locally on macOS or stand up a company Linux server in one command. Open source under the MIT License, OS-sandboxed, with zero app telemetry.</p>
       </div>
     </section>
 
@@ -25,7 +25,7 @@ download_body=f'''  <main id="main">
         <div class="dl-card reveal">
           <p class="dl-k">macOS &middot; Apple Silicon &amp; Intel</p>
           <p class="dl-step">Open <b>Terminal</b>, paste this line and press Return:</p>
-          <div class="dl-cmd"><code id="install-cmd">{INSTALL_CMD}</code><button type="button" class="btn btn-amber btn-sm" data-copy="install-cmd">Copy</button></div>
+          <div class="dl-cmd"><code id="install-cmd">{INSTALL_CMD}</code><button type="button" class="btn btn-primary btn-sm" data-copy="install-cmd">Copy</button></div>
           <p class="dl-note">Already have Node.js? Run <code>{NPX_CMD}</code> instead. Installs <b>AgentWorks.app</b> and the <code>agentworks</code> CLI, then opens the app. <a href="https://raw.githubusercontent.com/manishiitg/agentworks/main/install.sh" target="_blank" rel="noreferrer">Read the script</a> &middot; <a href="{GH}/releases" target="_blank" rel="noreferrer">All releases</a></p>
         </div>
       </div>
@@ -36,7 +36,7 @@ download_body=f'''  <main id="main">
         <div class="dl-card reveal">
           <p class="dl-k">Linux server &middot; Ubuntu / Debian (x86_64) &middot; 24/7 Team workspace</p>
           <p class="dl-step">Run on any AWS, GCP, Hetzner or on-prem VM to set up HTTPS, an admin account and your team&rsquo;s accounts:</p>
-          <div class="dl-cmd"><code id="server-cmd">{SERVER_CMD}</code><button type="button" class="btn btn-amber btn-sm" data-copy="server-cmd">Copy</button></div>
+          <div class="dl-cmd"><code id="server-cmd">{SERVER_CMD}</code><button type="button" class="btn btn-primary btn-sm" data-copy="server-cmd">Copy</button></div>
           <p class="dl-note">Your team opens it from any browser or connects their Mac apps to join shared Teams and run 24/7 online agents. <a href="{GH}/blob/main/deploy/README.md" target="_blank" rel="noreferrer">Deployment docs</a> &middot; <a href="{GH}" target="_blank" rel="noreferrer">GitHub repo</a></p>
         </div>
       </div>
@@ -72,7 +72,7 @@ download_body=f'''  <main id="main">
         <h2>Want us to set up your first team with you? <span class="dim">We do it in four weeks.</span></h2>
         <p>Your servers, your tools, your approval rules&mdash;handed over for your team to run.</p>
         <div class="cta-actions">
-          <a class="btn btn-amber" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-primary" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="/pricing/">How we work</a>
         </div>
       </div>
