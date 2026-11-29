@@ -1,29 +1,43 @@
-# /download/: how to get the app. Every "Download the app" button lands here (INSTALL in partials.py).
-# The installer itself lives in the product repo; agentworkshq.com/install.sh redirects to it (_redirects).
+# /download/: how to get the app (macOS Apple Silicon + Intel) or self-host on Linux.
+# The macOS installer lives in the product repo; agentworkshq.com/install.sh redirects to it (_redirects).
 INSTALL_CMD='curl -fsSL https://agentworkshq.com/install.sh | bash'
+NPX_CMD='npx --yes @manishiitg/agentworks'
+SERVER_CMD='curl -fsSL https://raw.githubusercontent.com/manishiitg/agentworks/main/deploy/server/install.sh | sudo bash'
 FAQ_DOWNLOAD=[
- ("Why install from Terminal instead of a download link?","The app isn't notarized by Apple yet, so macOS blocks a copy downloaded in a browser and says it \"is damaged and can't be opened\". A download made with curl isn't flagged. Notarization is on the roadmap."),
- ("What does the install command do?","It finds the newest AgentWorks release on GitHub, installs AgentWorks.app in Applications, sets up the small bridge Claude Code and Codex use to reach AgentWorks tools, and opens the app. You can read the script before you run it."),
- ("Do I need to install it again for updates?","No. The app checks for new releases and updates itself."),
- ("Does it work on an Intel Mac or Windows?","Not yet. The desktop app ships for Apple Silicon Macs (M1 or newer). On other machines, run it on a Linux server, or ask us for a custom deployment."),
- ("What else do I need?","An AI plan you already have, such as Claude, ChatGPT, Gemini or Cursor. AgentWorks runs each vendor's own agent CLI on that plan, and walks you through connecting it on first launch."),
+ ("Is AgentWorks free to download and self-host?","Yes. AgentWorks is open source under the MIT License. You can install the Mac app or self-host the Team server on your own Linux machine for free, using the AI plans you already pay for."),
+ ("Does the app send telemetry or analytics home?","No. AgentWorks has zero app telemetry—no tracking or crash-reporting SDKs, and nothing is sent to agentworkshq.com. The desktop app only checks GitHub for new releases, and your login files stay on your machine unless you explicitly move them to your own server."),
+ ("Why install from Terminal instead of a browser download link?","The macOS build is not notarized by Apple yet, so macOS Gatekeeper flags copies downloaded in a browser. Installing with curl (or npx) avoids the flag, and you can inspect the script before running it. Notarization is on the roadmap."),
+ ("Does it work on Intel Macs, Linux, or Windows?","The Mac app supports both Apple Silicon (arm64) and Intel (x64) Macs. For teams or other machines, install the AgentWorks server on any Ubuntu or Debian x86_64 Linux VM with one command and open it from any browser. A native Windows app is not available yet."),
+ ("What else do I need?","Any AI plan or model you already use—Claude Code, Codex, Cursor, Antigravity, Pi, or an API key for OpenAI, Anthropic, Gemini or self-hosted models. The app finds installed CLIs automatically and lets you import existing MCP servers."),
+ ("Do I need to reinstall for updates?","No. Use Check for Updates in the app, or run the same install command again."),
 ]
 download_body=f'''  <main id="main">
     <section class="page-hero">
       <div class="wrap">
-        <p class="kicker">Download</p>
-        <h1>Get AgentWorks. <span class="dim">On your Mac.</span></h1>
-        <p class="lede">The desktop app for Apple Silicon Macs. Paste one line into Terminal and it installs, opens, and keeps itself up to date.</p>
+        <p class="kicker">Download &amp; Self-host &middot; MIT open source</p>
+        <h1>Get AgentWorks. <span class="dim">On your Mac or Linux server.</span></h1>
+        <p class="lede">Install in one command. Open source under the MIT License, OS-sandboxed, with zero app telemetry. Works with the AI plans and tools you already have.</p>
       </div>
     </section>
 
     <section class="section-tight" id="mac">
       <div class="wrap">
         <div class="dl-card reveal">
-          <p class="dl-k">macOS · Apple Silicon (M1 or newer)</p>
+          <p class="dl-k">macOS &middot; Apple Silicon &amp; Intel</p>
           <p class="dl-step">Open <b>Terminal</b>, paste this line and press Return:</p>
           <div class="dl-cmd"><code id="install-cmd">{INSTALL_CMD}</code><button type="button" class="btn btn-amber btn-sm" data-copy="install-cmd">Copy</button></div>
-          <p class="dl-note">About a minute. Then pick a workspace folder and connect the AI plan you already have. <a href="https://raw.githubusercontent.com/manishiitg/agentworks/main/install.sh" target="_blank" rel="noreferrer">Read the script</a> · <a href="{GH}/releases" target="_blank" rel="noreferrer">All releases</a></p>
+          <p class="dl-note">Already have Node.js? Run <code>{NPX_CMD}</code> instead. Installs <b>AgentWorks.app</b> and the <code>agentworks</code> CLI, then opens the app. <a href="https://raw.githubusercontent.com/manishiitg/agentworks/main/install.sh" target="_blank" rel="noreferrer">Read the script</a> &middot; <a href="{GH}/releases" target="_blank" rel="noreferrer">All releases</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight" id="server">
+      <div class="wrap">
+        <div class="dl-card reveal">
+          <p class="dl-k">Linux server &middot; Ubuntu / Debian (x86_64) &middot; 24/7 Team workspace</p>
+          <p class="dl-step">Run on any AWS, GCP, Hetzner or on-prem VM to set up HTTPS, an admin account and your team&rsquo;s accounts:</p>
+          <div class="dl-cmd"><code id="server-cmd">{SERVER_CMD}</code><button type="button" class="btn btn-amber btn-sm" data-copy="server-cmd">Copy</button></div>
+          <p class="dl-note">Your team opens it from any browser or connects their Mac apps to join shared Teams and run 24/7 online agents. <a href="{GH}/blob/main/deploy/README.md" target="_blank" rel="noreferrer">Deployment docs</a> &middot; <a href="{GH}" target="_blank" rel="noreferrer">GitHub repo</a></p>
         </div>
       </div>
     </section>
@@ -31,12 +45,12 @@ download_body=f'''  <main id="main">
     <section class="section">
       <div class="wrap">
         <div class="section-head reveal">
-          <p class="kicker">Other ways to run it</p>
-          <h2>Not on an Apple Silicon Mac? <span class="dim">You still have options.</span></h2>
+          <p class="kicker">Other ways to start</p>
+          <h2>Run it yourself, <span class="dim">or set up your first team with us.</span></h2>
         </div>
         <ul class="control">
-          <li class="reveal"><h3>Your own Linux server</h3><p>Run it on a server you control with the rootless deployer, and open it from any browser.</p><p><a href="{GH}/blob/main/deploy/README.md" target="_blank" rel="noreferrer">Self-hosting guide</a></p></li>
-          <li class="reveal"><h3>Custom deployment</h3><p>Customized for your company and deployed in your cloud, with SSO, roles and support.</p><p><a href="/pricing/#custom">See custom deployment</a></p></li>
+          <li class="reveal"><h3>Run from source</h3><p>Clone the MIT repository on GitHub and start locally with <code>./run_agentworks</code> (Go 1.26+ and Node.js 22+).</p><p><a href="{GH}#run-from-source" target="_blank" rel="noreferrer">Run from source guide</a></p></li>
+          <li class="reveal"><h3>Done-with-you team setup</h3><p>In four weeks we deploy AgentWorks on your servers, connect your tools in Team kit and Vault, and build your first team&rsquo;s agents with your people.</p><p><a href="/pricing/">See how we work</a></p></li>
         </ul>
       </div>
     </section>
@@ -55,8 +69,8 @@ download_body=f'''  <main id="main">
 
     <section class="cta">
       <div class="wrap">
-        <h2>Rather not set it up yourself? <span class="dim">We'll do it with you.</span></h2>
-        <p>We customize and deploy AgentWorks for your company: your cloud, your tools, your approval rules.</p>
+        <h2>Want us to set up your first team with you? <span class="dim">We do it in four weeks.</span></h2>
+        <p>Your servers, your tools, your approval rules&mdash;handed over for your team to run.</p>
         <div class="cta-actions">
           <a class="btn btn-amber" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="/pricing/">How we work</a>
@@ -65,5 +79,5 @@ download_body=f'''  <main id="main">
     </section>
   </main>
 '''
-DL_LD={"@type":"WebPage","name":"Download AgentWorks","url":"https://agentworkshq.com/download/","isPartOf":{"@id":"https://agentworkshq.com/#website"}}
-pages['download/index.html']=head('Download AgentWorks - Desktop App for Apple Silicon Macs','Install the AgentWorks app on an Apple Silicon Mac with one Terminal command. It installs, opens and updates itself. Or run it on your own Linux server, or get a custom deployment.','/download/',extra_ld=ld(DL_LD,BC('Download','/download/'),faq_ld(FAQ_DOWNLOAD)))+header()+download_body+footer()
+DL_LD={"@type":"WebPage","name":"Download and Self-host AgentWorks","url":"https://agentworkshq.com/download/","isPartOf":{"@id":"https://agentworkshq.com/#website"}}
+pages['download/index.html']=head('Download & Self-host AgentWorks - Mac App & One-Command Linux Server (MIT)','Install AgentWorks on macOS (Apple Silicon & Intel) or self-host on any Linux server with one command. MIT open source, OS-sandboxed, zero app telemetry.','/download/',extra_ld=ld(DL_LD,BC('Download','/download/'),faq_ld(FAQ_DOWNLOAD)))+header()+download_body+footer()

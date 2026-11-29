@@ -400,7 +400,7 @@ const llmsFull = [
   '# AgentWorks: Complete Product and Documentation Context',
   '',
   'Canonical website: https://agentworkshq.com/',
-  'Source code (Business Source License 1.1; versions before 2026-10-09 stay MIT): https://github.com/manishiitg/agentworks',
+  'Source code (MIT License): https://github.com/manishiitg/agentworks',
   'Latest release: https://github.com/manishiitg/agentworks/releases/latest',
   '',
   'Developer docs (install, architecture, workflow manifest, MCP, providers, security, self-hosting): https://github.com/manishiitg/agentworks/tree/main/docs',

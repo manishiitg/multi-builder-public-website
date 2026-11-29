@@ -1,7 +1,7 @@
 # Legal pages: /privacy/, /terms/, /refunds/. Plain-language drafts; have them reviewed before taking payments.
 COMPANY='XTECH'
 CONTACT='manish@agentworkshq.com'
-UPDATED='7 October 2026'
+UPDATED='29 November 2026'
 from partials import PAYPAL_SUBSCRIBE
 BILLING_DATA=('payments are processed by PayPal. We receive your name, email and payment status, never your card or bank details.' if PAYPAL_SUBSCRIBE
   else 'payments are handled by our payment provider, which acts as merchant of record. We do not store card numbers.')
@@ -33,7 +33,7 @@ PRIVACY=[
  ('Who we are', f'<p>AgentWorks is operated by {COMPANY}, a partnership firm registered in India ("we", "us"). This policy explains what personal data we handle when you visit agentworkshq.com, book a call with us, or use AgentWorks. Questions: <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>'),
  ('The website', '<p>The website does not use advertising or tracking cookies and has no sign-up forms. To understand which pages are useful, we use PostHog (hosted in the US) and Cloudflare Web Analytics in cookieless mode: they record page views, clicks and general information such as browser, device, country and the page that referred you. Nothing is stored on your device, we do not record your screen, and we do not identify you. Visits are counted with a hash that changes daily, so we cannot follow you across days or sites. Our hosting provider processes standard request data (such as IP address and browser type) to serve and protect the site.</p>'),
  ('Booking a call', '<p>When you book a call, you do it through the appointment booking in Google Calendar, and Google receives the details you enter (such as your name and email) under its own privacy policy. We use those details only to prepare for and follow up on the call.</p>'),
- ('The AgentWorks app', '<p>If you run the AgentWorks app on your own computer or server, your workspace, files, secrets and conversations stay on your machine. We do not receive them.</p>'),
+ ('The AgentWorks app', '<p>If you run the AgentWorks app on your own computer or server, your workspace, files, secrets, login files and conversations stay on your machine. The app contains no analytics, telemetry or crash-reporting SDKs and sends nothing to agentworkshq.com (it contacts GitHub only to check for app updates and to load the public free-tools catalog without cookies or referrer).</p>'),
  ('Hosted AgentWorks', '''<p>When we host or operate AgentWorks for you, we process:</p>
 <ul><li><b>Account data:</b> names, email addresses and roles of the people you invite.</li>
 <li><b>Workspace data:</b> the projects, files, memory, logs and connected-tool data your agents work with. You own this data. We process it only to provide the service to you, as your processor.</li>
@@ -49,7 +49,7 @@ PRIVACY=[
 
 TERMS=[
  ('Agreement', f'<p>These terms are an agreement between you (or the organization you represent) and {COMPANY}, India ("we", "us"), for AgentWorks services that we host or operate for you. By using the service you accept them. Enterprise customers may have a separate written agreement, which takes precedence where it differs.</p>'),
- ('The source code', '<p>The AgentWorks source code is licensed under the Business Source License 1.1 for versions first published on or after 2026-10-09; earlier versions remain under the license they were released with. Your use of the source code on your own machines is governed by that license, not by these terms.</p>'),
+ ('The source code', '<p>The AgentWorks source code is open source under the MIT License (see LICENSE in the repository). Your use of the source code on your own machines or servers is governed by the MIT License, not by these terms.</p>'),
  ('The service', '<p>AgentWorks lets your team&rsquo;s AI agents work together, hand work to each other and to people, and run routine jobs, using your connected tools and your own AI plan. We onboard customers by hand and may change or improve features over time. We will not remove a core feature you are paying for without reasonable notice.</p>'),
  ('Your account', '<p>You are responsible for the accounts you create, for keeping credentials safe, and for what happens under your workspace. Tell us promptly if you suspect unauthorized access.</p>'),
  ('Your AI plan and connected tools', '<p>Agents run on AI subscriptions and API keys you provide, and act through tools you connect (such as Slack, WhatsApp, Gmail, MCP servers or websites). Those providers bill you directly and their terms apply to your use of them. You are responsible for having the right to connect them and to let agents act in them.</p>'),

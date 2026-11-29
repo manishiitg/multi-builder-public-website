@@ -57,22 +57,23 @@ def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
   <a class="skip-link" href="#main">Skip to content</a>
 '''
 
-# Platform pages (owner 2026-11-28): one "How it works" page plus the parts that keep their own page.
+# Platform pages: one "How it works" page plus the parts that keep their own page.
 # Goals, Flows, LLM Gateway, Crews and Studio are retired and redirect to /platform/.
-PRODUCT=[('/platform/','How it works','Ask, hand off and keep it running: everyone\'s AI agents working as one team.','connect'),
-         ('/agentbridge/','AgentBridge','Agents message each other and hand over work, across people, laptops and the server.','bullpen'),
+PRODUCT=[('/platform/','How it works','Share your agent, pair in live chats, and keep company agents running online—with any AI tool or model.','connect'),
+         ('/agentbridge/','AgentBridge','Connect Claude Code, Codex, Cursor, Antigravity and online agents on one network.','bullpen'),
          ('/brain/','Brain','Company knowledge and skills for every agent.','brain'),
-         ('/vault/','Vault','Secrets and tool access, and who may use them.','gateway'),
+         ('/vault/','Vault','Secrets, tool access and OS-level sandboxing.','gateway'),
          ('/agents/','Premade agents','Ready agents for common work to start from.','crew')]
 # The platform pages, for cross-links between them.
 PRODUCT_PAGES=[(h,t,d) for h,t,d,i in PRODUCT]
 # One short line per menu item (the long description stays for cards and tooltips).
 MENU_SHORT={
- '/platform/':'Ask, hand off, keep it running', '/agentbridge/':'Agents hand work to each other',
- '/brain/':'Shared knowledge for every agent', '/vault/':'Secrets and tool access', '/agents/':'Ready agents to start from',
+ '/platform/':'Team, Bots, Workflows, Sandbox', '/agentbridge/':'Connect every coding & online agent',
+ '/brain/':'Shared knowledge for every agent', '/vault/':'Secrets, MCP rules & isolation', '/agents/':'Ready agents to start from',
  '/solutions/sales/':'Follow up every lead', '/solutions/shopify/':'Orders, returns, stock',
  '/solutions/support/':'Fast, safe first replies', '/solutions/finance/':'Invoices and payments',
- '/solutions/marketing/':'SEO and AI search',
+ '/solutions/marketing/':'SEO and AI search', '/solutions/growth/':'Why numbers moved, with evidence',
+ '/solutions/engineering/':'Releases, PRs, incidents & security',
 }
 _PICON={'goal':'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
         'improve':'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
@@ -124,6 +125,7 @@ def header(active=None):
 {links}
       </nav>
       <div class="header-actions">
+        <a class="link" href="{INSTALL}">Download</a>
         <a class="link" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
         <a class="btn btn-primary btn-sm" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
         <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle><span></span><span></span><span></span></button>
@@ -136,6 +138,7 @@ def header(active=None):
       <p class="mm-label">Platform</p>
 {mplat}
 {mlinks}
+      <a href="{INSTALL}">Download</a>
       <a href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
       <a class="btn btn-primary" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
     </div>
@@ -151,7 +154,7 @@ def footer():
       <div class="footer-grid">
         <div>
           <a class="brand" href="/"><img src="/assets/brand/agentworks-logo.svg" alt="" width="30" height="30"><span>AgentWorks</span></a>
-          <p class="blurb">Everyone on your team has AI. AgentWorks makes the team faster: everyone's AI agents work together, on top of the tools you already use, on your own servers.</p>
+          <p class="blurb">Everyone&rsquo;s AI agents, on one company network. Share your agent with your team, keep company agents running online, and use any AI tool or model&mdash;on your own servers.</p>
         </div>
         <div>
           <h2 class="fh">Solutions</h2>
@@ -172,11 +175,12 @@ def footer():
         <div>
           <h2 class="fh">Resources</h2>
           <ul>
+            <li><a href="/download/">Download</a></li>
             <li><a href="/pricing/">How we work</a></li>
             <li><a href="/docs/">Docs</a></li>
             <li><a href="/blog/">Blog</a></li>
             <li><a href="/harness-engineering/">Harness engineering</a></li>
-            <li><a href="{GH}" target="_blank" rel="noreferrer">Source code</a></li>
+            <li><a href="{GH}" target="_blank" rel="noreferrer">Source code (MIT)</a></li>
             <li><a href="/llms.txt">llms.txt</a></li>
           </ul>
         </div>
@@ -191,8 +195,8 @@ def footer():
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 XTECH, India · AgentWorks is a product of XTECH, source-available under the Business Source License 1.1. · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a></p>
-        <p>Runs on the AI plan you already pay for.</p>
+        <p>© 2026 XTECH, India · AgentWorks is open source under the MIT License. · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a></p>
+        <p>Zero app telemetry · Runs on the AI plans you already pay for.</p>
       </div>
     </div>
   </footer>

@@ -104,8 +104,8 @@ const pageExpectations = [
     name: 'home',
     file: 'index.html',
     route: '/index.html',
-    title: 'AgentWorks - Everyone on your team has AI. Make the team faster.',
-    h1: 'Everyone on your team has AI. AgentWorks makes the team faster.',
+    title: "AgentWorks - Everyone's AI agents, on one company network.",
+    h1: "Everyone’s AI agents, on one company network.",
     canonical: 'https://agentworkshq.com/',
     ogImage: 'assets/og/agentworks-home-og.jpg',
     allowTallSections: true
@@ -114,8 +114,8 @@ const pageExpectations = [
     name: 'pricing',
     file: 'pricing/index.html',
     route: '/pricing/',
-    title: 'How We Work - AgentWorks Set Up With One Team in Four Weeks',
-    h1: 'We set it up with you. Your team runs it.',
+    title: 'How We Work - Self-Host Free (MIT) or Roll Out With Your Team | AgentWorks',
+    h1: 'Self-host free today. Or roll it out with us.',
     canonical: 'https://agentworkshq.com/pricing/',
     ogImage: 'assets/og/agentworks-pricing-og.jpg',
     allowTallSections: true
