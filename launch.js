@@ -104,6 +104,43 @@
     });
   });
 
+  // Precision Daylight interactive lens tabs & share-mode policy switcher (static HTML panels).
+  document.querySelectorAll('[data-pd-tabs]').forEach(function (group) {
+    var btns = group.querySelectorAll('[data-pd-lens]');
+    var panes = group.querySelectorAll('[data-pd-panel]');
+    btns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var key = btn.getAttribute('data-pd-lens');
+        btns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+        panes.forEach(function (p) {
+          p.hidden = p.getAttribute('data-pd-panel') !== key;
+        });
+      });
+    });
+  });
+
+  document.querySelectorAll('[data-pd-share-group]').forEach(function (group) {
+    var btns = group.querySelectorAll('[data-pd-share]');
+    var readouts = group.querySelectorAll('[data-pd-policy]');
+    btns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var key = btn.getAttribute('data-pd-share');
+        btns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+        readouts.forEach(function (r) {
+          r.hidden = r.getAttribute('data-pd-policy') !== key;
+        });
+      });
+    });
+  });
+
   // Reveal on scroll.
   var reveals = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && reveals.length) {

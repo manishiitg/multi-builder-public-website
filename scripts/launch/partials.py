@@ -11,7 +11,7 @@ GH='https://github.com/manishiitg/agentworks'
 INSTALL='/download/'
 # The demo; its own sign-in screen shows the shared login (owner 2026-10-26).
 DEMO='https://demo.agentworkshq.com/'
-V='launch87'
+V='launch88'
 
 def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
     url='https://agentworkshq.com'+path
@@ -24,7 +24,7 @@ def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title}</title>
   <meta name="description" content="{desc}">
-  <meta name="theme-color" content="#fbfbf9">
+  <meta name="theme-color" content="#f8f9fb">
   <meta name="color-scheme" content="light">
   <meta name="application-name" content="AgentWorks">
   <meta property="og:title" content="{title}">
@@ -195,8 +195,8 @@ def footer():
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 XTECH, India · AgentWorks is open source under the MIT License. · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a></p>
-        <p>Zero app telemetry · Runs on the AI plans you already pay for.</p>
+        <p>© 2026 XTECH, India · Open source under the MIT License · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a></p>
+        <p>Runs on your own infrastructure · Works with the AI plans you already pay for.</p>
       </div>
     </div>
   </footer>

@@ -13,10 +13,10 @@ body=f'''  <main id="main">
     <section class="page-hero">
       <div class="wrap">
         <p class="kicker">How we work</p>
-        <h1>Self-host free today. <span class="dim">Or roll it out with us.</span></h1>
-        <p class="lede">AgentWorks is open source under the MIT License. Install it yourself on Mac or your own Linux server in one command&mdash;or have us set it up with your first team on your servers in four weeks, connect your tools and hand it over for your team to run.</p>
+        <h1>Roll out with our team. <span class="dim">Or self-host on your servers.</span></h1>
+        <p class="lede">Start with a four-week done-with-you rollout for your first team inside your own infrastructure&mdash;or have your team deploy the MIT open-source platform directly on macOS or Linux.</p>
         <div class="hero-actions">
-          <a class="btn btn-amber" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{INSTALL}">Download &amp; self-host (MIT)</a>
         </div>
       </div>
@@ -30,14 +30,14 @@ body=f'''  <main id="main">
         </div>
         <ul class="control two">
           <li class="reveal">
-            <h3>Self-host free (MIT)</h3>
-            <p>Download the Mac app (Apple Silicon or Intel) or run the one-command Linux server installer on your own VM. Connect the AI plans your team already pays for, share agents across your Team, and run 24/7 online agents and Bots at your own pace.</p>
-            <p><a href="{INSTALL}">Install in one command &rarr;</a></p>
-          </li>
-          <li class="reveal">
             <h3>Done-with-you company rollout</h3>
             <p>We implement AgentWorks across your company on your servers, starting with one team in four weeks. Fixed scope, no hourly billing: we connect your systems, build the agents with your people, keep AI spend under control, and expand team by team (with optional ongoing run-and-improve support).</p>
             <p><a href="{CAL}" target="_blank" rel="noreferrer">Book a 30-minute call &rarr;</a></p>
+          </li>
+          <li class="reveal">
+            <h3>Self-host on your own servers (MIT)</h3>
+            <p>Download the Mac app (Apple Silicon or Intel) or run the one-command Linux server installer on your own VM. Connect the AI plans your team already pays for, share agents across your Team, and run 24/7 online agents and Bots at your own pace.</p>
+            <p><a href="{INSTALL}">Download &amp; install guide &rarr;</a></p>
           </li>
         </ul>
       </div>

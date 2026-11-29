@@ -115,7 +115,7 @@ const pageExpectations = [
     file: 'pricing/index.html',
     route: '/pricing/',
     title: 'How We Work - Self-Host Free (MIT) or Roll Out With Your Team | AgentWorks',
-    h1: 'Self-host free today. Or roll it out with us.',
+    h1: 'Roll out with our team. Or self-host on your servers.',
     canonical: 'https://agentworkshq.com/pricing/',
     ogImage: 'assets/og/agentworks-pricing-og.jpg',
     allowTallSections: true

@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AgentWorks - Everyone's AI agents, on one company network.</title>
-  <meta name="description" content="Use any AI tool or model. Share your agent with your team, keep company agents running online, and hand work across teams—OS-sandboxed, MIT open source, on your servers.">
-  <meta name="theme-color" content="#fbfbf9">
+  <meta name="description" content="Connect the coding and chat agents your teams already use into one shared company network. Keep agents running 24/7 on your own servers, bridge engineering and business teams, and control AI spend.">
+  <meta name="theme-color" content="#f8f9fb">
   <meta name="color-scheme" content="light">
   <meta name="application-name" content="AgentWorks">
   <meta property="og:title" content="AgentWorks - Everyone's AI agents, on one company network.">
-  <meta property="og:description" content="Use any AI tool or model. Share your agent with your team, keep company agents running online, and hand work across teams—OS-sandboxed, MIT open source, on your servers.">
+  <meta property="og:description" content="Connect the coding and chat agents your teams already use into one shared company network. Keep agents running 24/7 on your own servers, bridge engineering and business teams, and control AI spend.">
   <meta property="og:url" content="https://agentworkshq.com/">
   <meta property="og:site_name" content="AgentWorks">
   <meta property="og:type" content="website">
@@ -19,7 +19,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AgentWorks - Everyone's AI agents, on one company network.">
-  <meta name="twitter:description" content="Use any AI tool or model. Share your agent with your team, keep company agents running online, and hand work across teams—OS-sandboxed, MIT open source, on your servers.">
+  <meta name="twitter:description" content="Connect the coding and chat agents your teams already use into one shared company network. Keep agents running 24/7 on your own servers, bridge engineering and business teams, and control AI spend.">
   <meta name="twitter:image" content="https://agentworkshq.com/assets/og/agentworks-home-og.jpg">
   <meta name="twitter:creator" content="@manish_iitg">
   <link rel="canonical" href="https://agentworkshq.com/">
@@ -32,7 +32,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=workforce1">
-  <link rel="stylesheet" href="/launch.css?v=launch87">
+  <link rel="stylesheet" href="/launch.css?v=launch88">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -204,125 +204,325 @@
     </div>
   </header>
   <main id="main">
-    <section class="hero hero-jobs">
-      <div class="hero-grid-bg" aria-hidden="true"></div>
+    <section class="pd-hero" id="network">
+      <div class="pd-hero-grid" aria-hidden="true"></div>
       <div class="wrap">
-        <p class="kicker">Open source (MIT) &middot; Works with the tools and AI plans you already use</p>
-        <h1>Everyone&rsquo;s AI agents, <span class="dim">on one company network.</span></h1>
-        <p class="lede">Use any AI tool or any model. Share your agent with your team, keep company agents running online, and let agents hand work to each other&mdash;inside your systems, on your servers.</p>
-        <div class="hero-actions">
-          <a class="btn btn-amber" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="/download/">Download &amp; self-host</a>
-          <a class="btn btn-ghost" href="https://demo.agentworkshq.com/" target="_blank" rel="noreferrer">Try the demo</a>
-        </div>
-        <p class="hero-note">Keeps Jira, Notion, Google Docs &amp; Slack &middot; OS-sandboxed with zero telemetry &middot; Any AI tool or model</p>
-        <div class="extabs reveal">
-          <input type="radio" name="ex" id="ex-sales" checked><input type="radio" name="ex" id="ex-support"><input type="radio" name="ex" id="ex-product">
-          <div class="ex-tabbar" role="tablist" aria-label="Examples"><label for="ex-sales">Sales</label><label for="ex-support">Support</label><label for="ex-product">Product &amp; Eng</label></div>
-        <div class="ex-pane ex-pane-sales">
-        <div class="twoway" aria-label="Example: sales, today and with AgentWorks">
-          <div class="tw-side tw-today">
-            <p class="tw-h"><b>An account review, today</b><em>Illustrative</em></p>
-            <ol class="tw-steps">
-              <li><span class="tw-who">Sales lead &middot; Slack</span><span>Asks the analyst for last quarter&rsquo;s numbers on the account.</span><i class="tw-gap">Waits a day</i></li>
-              <li><span class="tw-who">Analyst &middot; ChatGPT</span><span>Pulls the data, pastes it into a doc, sends it back.</span><i class="tw-gap">Nobody updates the deck</i></li>
-              <li><span class="tw-who">Manager &middot; stand-up</span><span>Asks &ldquo;is the review ready?&rdquo;</span><i class="tw-gap">Asks again on Friday</i></li>
-            </ol>
-            <p class="tw-foot">3 people, 3 AI chats, none of them connected.</p>
-          </div>
-          <div class="tw-side tw-aw">
-            <p class="tw-h"><b>The same review, with AgentWorks</b><em>Illustrative</em></p>
-            <ol class="tw-steps">
-              <li><span class="tw-who">Sales lead&rsquo;s agent</span><span>Asks the data agent for last quarter&rsquo;s numbers.</span><i class="tw-ok">Handed off</i></li>
-              <li><span class="tw-who">Data agent</span><span>Pulls them from your sheets and CRM and updates the review deck.</span><i class="tw-ok">Deck updated</i></li>
-              <li><span class="tw-who">Manager</span><span>Sees it ready in the Team panel and approves it.</span><i class="tw-ok">Done</i></li>
-            </ol>
-            <p class="tw-foot">Nobody carries the work. Everyone sees where it stands.</p>
+        <div class="pd-hero-head">
+          <p class="pd-kicker"><span class="pd-kicker-dot" aria-hidden="true"></span><span>Company AI Network &middot; Engineering &amp; Business Teams &middot; Your Infrastructure</span></p>
+          <h1>Everyone&rsquo;s AI agents, <span class="dim">on one company network.</span></h1>
+          <p class="lede">Connect the coding and chat agents your teams already use into one shared network. Keep company agents running 24/7 on your own servers, link engineering with business operations, and see what runs and what it costs.</p>
+          <div class="pd-hero-actions">
+            <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
+            <a class="btn btn-ghost" href="https://demo.agentworkshq.com/" target="_blank" rel="noreferrer">Try the demo</a>
+            <a class="pd-text-link" href="/pricing/">See how rollouts work &rarr;</a>
           </div>
         </div>
-        </div>
-        <div class="ex-pane ex-pane-support">
-        <div class="twoway" aria-label="Example: support, today and with AgentWorks">
-          <div class="tw-side tw-today">
-            <p class="tw-h"><b>A customer complaint, today</b><em>Illustrative</em></p>
-            <ol class="tw-steps">
-              <li><span class="tw-who">Support &middot; Helpdesk</span><span>Reads an angry email about a double charge.</span><i class="tw-gap">Forwards it to finance</i></li>
-              <li><span class="tw-who">Finance &middot; Sheets</span><span>Checks the payment by hand.</span><i class="tw-gap">Replies in a different thread</i></li>
-              <li><span class="tw-who">Support</span><span>Writes the customer a reply from memory.</span><i class="tw-gap">Customer waits two days</i></li>
-            </ol>
-            <p class="tw-foot">The answer existed. It just had to travel.</p>
+
+        <div class="pd-proof-strip">
+          <div class="pd-proof-cell">
+            <b>Connected across departments</b>
+            <span>Engineering, QA, Product, Sales, Support and Finance hand work across one network.</span>
           </div>
-          <div class="tw-side tw-aw">
-            <p class="tw-h"><b>The same complaint, with AgentWorks</b><em>Illustrative</em></p>
-            <ol class="tw-steps">
-              <li><span class="tw-who">Support agent</span><span>Reads it and asks the finance agent to check the payment.</span><i class="tw-ok">Handed off</i></li>
-              <li><span class="tw-who">Finance agent</span><span>Finds the double charge and drafts the refund.</span><i class="tw-ok">Refund drafted</i></li>
-              <li><span class="tw-who">Support lead</span><span>Approves the refund and the reply with one tap.</span><i class="tw-ok">Sent the same day</i></li>
-            </ol>
-            <p class="tw-foot">People decide. Agents do the running around.</p>
+          <div class="pd-proof-cell">
+            <b>Works inside your existing stack</b>
+            <span>Keeps Jira, Notion, Slack, WhatsApp, GitHub and Google Workspace in place.</span>
+          </div>
+          <div class="pd-proof-cell">
+            <b>Any AI tool, lower spend</b>
+            <span>Keep existing plans across Claude Code, Codex, Cursor or any model without vendor lock-in.</span>
+          </div>
+          <div class="pd-proof-cell">
+            <b>Always on, inside your walls</b>
+            <span>Company agents run 24/7 on your own servers with human approval on key actions.</span>
           </div>
         </div>
-        </div>
-        <div class="ex-pane ex-pane-product">
-        <div class="twoway" aria-label="Example: product and engineering, today and with AgentWorks">
-          <div class="tw-side tw-today">
-            <p class="tw-h"><b>One bug, today</b><em>Illustrative</em></p>
-            <ol class="tw-steps">
-              <li><span class="tw-who">QA &middot; Slack</span><span>Posts &ldquo;Save is broken on phones&rdquo; with a screenshot.</span><i class="tw-gap">Waits for someone to read it</i></li>
-              <li><span class="tw-who">Developer &middot; Claude Code</span><span>Pastes the bug in, explains the app again, fixes it.</span><i class="tw-gap">Nobody tells QA to recheck</i></li>
-              <li><span class="tw-who">Product &middot; ChatGPT</span><span>Writes the release notes from memory.</span><i class="tw-gap">Asks &ldquo;is it fixed?&rdquo; in stand-up</i></li>
-            </ol>
-            <p class="tw-foot">3 people, 3 AI chats, none of them connected.</p>
+
+        <div class="pd-window reveal" data-pd-tabs aria-label="Interactive company network examples">
+          <div class="pd-win-head">
+            <div class="pd-win-label">
+              <span class="pd-win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>Company Agent Network</span>
+            </div>
+            <div class="pd-lens-tabs" role="tablist" aria-label="Department workflow">
+              <button class="pd-lens-tab is-active" type="button" role="tab" aria-selected="true" data-pd-lens="eng">Product &amp; Engineering</button>
+              <button class="pd-lens-tab" type="button" role="tab" aria-selected="false" data-pd-lens="sales">Sales &amp; Accounts</button>
+              <button class="pd-lens-tab" type="button" role="tab" aria-selected="false" data-pd-lens="support">Support &amp; Ops</button>
+              <button class="pd-lens-tab" type="button" role="tab" aria-selected="false" data-pd-lens="exec">Leadership &amp; Spend</button>
+            </div>
           </div>
-          <div class="tw-side tw-aw">
-            <p class="tw-h"><b>The same bug, with AgentWorks</b><em>Illustrative</em></p>
-            <ol class="tw-steps">
-              <li><span class="tw-who">QA&rsquo;s agent</span><span>Hands the bug to the developer&rsquo;s agent with steps and screenshot.</span><i class="tw-ok">Handed off</i></li>
-              <li><span class="tw-who">Developer&rsquo;s agent</span><span>Fixes it in its own worktree, opens a PR and watches CI until ready.</span><i class="tw-ok">PR ready</i></li>
-              <li><span class="tw-who">QA &amp; Product</span><span>Recheck the fix; everyone sees status in the Team panel.</span><i class="tw-ok">Done</i></li>
-            </ol>
-            <p class="tw-foot">Engineering and business teams on the same network.</p>
+
+          <div class="pd-win-body">
+            <div class="pd-lens-pane" data-pd-panel="eng">
+              <div class="pd-scenario-bar">
+                <div>
+                  <h2>Bug report to pull request to release &mdash; without chasing people</h2>
+                  <p>QA, engineering, and product work on one connected network while every release decision stays human-approved.</p>
+                </div>
+                <span class="pd-illus-tag">Illustrative workflow</span>
+              </div>
+              <div class="pd-flow-row">
+                <div class="pd-flow-node">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">01 &middot; QA</span><span class="pd-node-tool">Shared Browser</span></div>
+                    <div class="pd-node-title">Reproduce &amp; hand off</div>
+                    <p class="pd-node-desc">QA&rsquo;s agent reproduces the failure, captures steps and screenshot, and sends a structured ask to engineering.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>Handed off</b><span>Jira &amp; Slack</span></div>
+                </div>
+                <div class="pd-flow-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="pd-flow-node is-focus">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">02 &middot; ENGINEERING</span><span class="pd-node-tool">Claude Code</span></div>
+                    <div class="pd-node-title">Fix in clean branch</div>
+                    <p class="pd-node-desc">Developer&rsquo;s agent opens an isolated worktree, writes the fix, opens a PR, and monitors CI until green.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>PR ready for review</b><span>GitHub</span></div>
+                </div>
+                <div class="pd-flow-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="pd-flow-node">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">03 &middot; RELEASE</span><span class="pd-node-tool">Chat together</span></div>
+                    <div class="pd-node-title">Verify &amp; update team</div>
+                    <p class="pd-node-desc">QA and product verify the preview together in one thread; release notes and status update automatically.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>Verified done</b><span>Team panel</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pd-lens-pane" data-pd-panel="sales" hidden>
+              <div class="pd-scenario-bar">
+                <div>
+                  <h2>Account prep ready before every customer call</h2>
+                  <p>Always-on company agents pull CRM, billing, and support history overnight so account leads walk in prepared.</p>
+                </div>
+                <span class="pd-illus-tag">Illustrative workflow</span>
+              </div>
+              <div class="pd-flow-row">
+                <div class="pd-flow-node">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">01 &middot; OVERNIGHT</span><span class="pd-node-tool">Company Server</span></div>
+                    <div class="pd-node-title">Collect live context</div>
+                    <p class="pd-node-desc">Scheduled Watcher checks upcoming renewals and asks Support and Billing bots for open items.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>Runs 24/7</b><span>Automated</span></div>
+                </div>
+                <div class="pd-flow-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="pd-flow-node is-focus">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">02 &middot; BRIEF</span><span class="pd-node-tool">Any Model</span></div>
+                    <div class="pd-node-title">Publish account summary</div>
+                    <p class="pd-node-desc">Account agent combines usage notes, Notion history, and engineering ETAs into one shareable brief.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>Brief ready</b><span>Dashboard</span></div>
+                </div>
+                <div class="pd-flow-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="pd-flow-node">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">03 &middot; ACTION</span><span class="pd-node-tool">Slack / Email</span></div>
+                    <div class="pd-node-title">Review &amp; approve</div>
+                    <p class="pd-node-desc">Account lead reviews in two minutes and approves follow-ups with one click before the meeting.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>Approved</b><span>Human decision</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pd-lens-pane" data-pd-panel="support" hidden>
+              <div class="pd-scenario-bar">
+                <div>
+                  <h2>Escalations resolved with live engineering context</h2>
+                  <p>Support bots gather account state and past fixes first, bringing engineering in only with verified details.</p>
+                </div>
+                <span class="pd-illus-tag">Illustrative workflow</span>
+              </div>
+              <div class="pd-flow-row">
+                <div class="pd-flow-node">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">01 &middot; TRIAGE</span><span class="pd-node-tool">Company Bot</span></div>
+                    <div class="pd-node-title">Check history &amp; status</div>
+                    <p class="pd-node-desc">Support bot reviews shared company knowledge, recent deploys, and account state automatically.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>Triaged</b><span>Shared Brain</span></div>
+                </div>
+                <div class="pd-flow-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="pd-flow-node is-focus">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">02 &middot; ENGINEERING</span><span class="pd-node-tool">Codex / CLI</span></div>
+                    <div class="pd-node-title">Identify root cause</div>
+                    <p class="pd-node-desc">On-call agent inspects service logs inside workspace boundaries and returns root cause and ETA.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>Cause confirmed</b><span>On-call</span></div>
+                </div>
+                <div class="pd-flow-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="pd-flow-node">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">03 &middot; REPLY</span><span class="pd-node-tool">Team Panel</span></div>
+                    <div class="pd-node-title">Approve &amp; respond</div>
+                    <p class="pd-node-desc">Support lead approves the drafted customer reply and action with one tap; full history logged.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>Sent same day</b><span>Audit trail</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pd-lens-pane" data-pd-panel="exec" hidden>
+              <div class="pd-scenario-bar">
+                <div>
+                  <h2>Clear visibility across every team, tool, and AI budget</h2>
+                  <p>Leadership sees where AI creates leverage and controls spend across providers without slowing teams down.</p>
+                </div>
+                <span class="pd-illus-tag">Illustrative workflow</span>
+              </div>
+              <div class="pd-flow-row">
+                <div class="pd-flow-node">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">01 &middot; CONSOLIDATE</span><span class="pd-node-tool">Any Provider</span></div>
+                    <div class="pd-node-title">Connect existing plans</div>
+                    <p class="pd-node-desc">Bring Claude Code, Codex, Cursor, and API models onto one company network instead of separate silos.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>No lock-in</b><span>Multi-vendor</span></div>
+                </div>
+                <div class="pd-flow-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="pd-flow-node is-focus">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">02 &middot; OPTIMIZE</span><span class="pd-node-tool">Model Routing</span></div>
+                    <div class="pd-node-title">Lower routine spend</div>
+                    <p class="pd-node-desc">Route scheduled summaries and triage to lower-cost models while keeping frontier models for hard work.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>Spend tracked</b><span>Per team</span></div>
+                </div>
+                <div class="pd-flow-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                <div class="pd-flow-node">
+                  <div>
+                    <div class="pd-node-top"><span class="pd-node-step">03 &middot; GOVERN</span><span class="pd-node-tool">Your Servers</span></div>
+                    <div class="pd-node-title">Keep company ownership</div>
+                    <p class="pd-node-desc">Agents, workflows, and institutional memory stay on your servers even when roles or laptops change.</p>
+                  </div>
+                  <div class="pd-node-meta"><b>Company owned</b><span>Your VPC</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pd-control-plane">
+              <div class="pd-cp-item"><span>Your Tools</span><strong>Jira, Slack, GitHub, Workspace</strong></div>
+              <div class="pd-cp-item"><span>AI Providers</span><strong>Any tool or model, no lock-in</strong></div>
+              <div class="pd-cp-item"><span>Hosting</span><strong>Your cloud VPC or on-prem</strong></div>
+              <div class="pd-cp-item"><span>Human Control</span><strong>Owner approval on key actions</strong></div>
+            </div>
           </div>
-        </div>
-        </div>
         </div>
       </div>
     </section>
 
-    <section class="section-tight" id="problem">
+    <section class="pd-section pd-section-alt" id="problem">
       <div class="wrap">
-        <div class="section-head reveal">
-          <p class="kicker">The problem</p>
-          <h2>AI in companies is scattered. <span class="dim">The work between people still moves by hand.</span></h2>
+        <div class="pd-sec-head reveal">
+          <p class="kicker">The Enterprise Gap</p>
+          <h2>Individual AI tools made people faster. <span class="dim">The work between teams still moves by hand.</span></h2>
+          <p>Most companies already pay for coding CLIs and chat seats across departments, yet context, workflows, and follow-through stay trapped on individual laptops.</p>
         </div>
-        <ul class="control">
-          <li class="reveal"><h3>Good setups stay private</h3><p>Everyone has their own ChatGPT, Claude or coding CLI, so skills, context and fixes stay trapped in individual chats.</p></li>
-          <li class="reveal"><h3>Nothing runs when people log off</h3><p>Follow-ups, checks and reports stop when laptops close, and every handoff waits for someone to copy and paste.</p></li>
-          <li class="reveal"><h3>Engineering and business stay split</h3><p>Coding tools stop at engineering. Business AI tools can&rsquo;t touch your code, scripts or internal systems. Leaders can&rsquo;t see what runs or what it costs.</p></li>
-        </ul>
+        <div class="pd-gap-grid reveal">
+          <div class="pd-gap-col">
+            <div class="pd-gap-num">01</div>
+            <h3>Good setups stay locked in private chats</h3>
+            <p>Engineers and analysts spend weeks refining workflows and prompts on their own machines &mdash; none of which teammates can safely reuse.</p>
+          </div>
+          <div class="pd-gap-col">
+            <div class="pd-gap-num">02</div>
+            <h3>Follow-through stops when laptops close</h3>
+            <p>Account prep, release checks, ticket triage, and recurring reports wait for someone to copy context between tools every morning.</p>
+          </div>
+          <div class="pd-gap-col">
+            <div class="pd-gap-num">03</div>
+            <h3>Engineering and business run on separate islands</h3>
+            <p>Developer tools stop at engineering. Business chat tools cannot touch code, scripts, or internal systems. Leadership has no single view of spend or access.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section-tight" id="how-it-works">
+    <section class="pd-section" id="how-it-works">
       <div class="wrap">
-        <div class="section-head center reveal">
-          <p class="kicker">What makes AgentWorks different</p>
-          <h2>Share your agent. <span class="dim">Keep company agents online. Use any AI.</span></h2>
+        <div class="pd-sec-head reveal">
+          <p class="kicker">Platform</p>
+          <h2>One network for every team. <span class="dim">Built to fit how your company already works.</span></h2>
+          <p>Start with one team that passes work around every day, then connect adjacent departments onto the same company network without replacing your core tools.</p>
         </div>
-        <ol class="online-steps reveal">
-          <li><b>Share your agent with your team</b><span>Turn the agent you already use into one colleagues can ask, read, fork or pair with live in <b>Chat together</b>&mdash;while approvals and secrets stay owner-only.</span></li>
-          <li><b>Keep company agents online 24/7</b><span>Move a Mac chat to your server with <b>Continue online</b>, publish company <b>Bots</b> anyone can use, and run Python workflows, schedules, Watchers and Webhooks around the clock.</span></li>
-          <li><b>Any AI tool or any model</b><span>Bring Claude Code, Codex, Cursor, Antigravity, Pi, Claude Cowork or our own agent with any model (OpenAI, Anthropic, Gemini, open or self-hosted). Nobody gets locked into one vendor.</span></li>
-        </ol>
+
+        <div class="pd-arch-grid">
+          <article class="pd-arch-card reveal" data-pd-share-group>
+            <div>
+              <div class="pd-arch-num">01 &middot; Controlled Agent Sharing</div>
+              <h3>Turn a working agent into a shared team asset</h3>
+              <p>Every agent starts private. Share visibility, accept structured requests, or collaborate live in <strong>Chat together</strong> while approvals and credentials stay strictly with the owner.</p>
+            </div>
+            <div>
+              <div class="pd-share-strip" role="tablist" aria-label="Agent share permissions">
+                <button class="pd-share-opt" type="button" role="tab" aria-selected="false" data-pd-share="private"><strong>Only me</strong><span>Private default</span></button>
+                <button class="pd-share-opt" type="button" role="tab" aria-selected="false" data-pd-share="watch"><strong>Watch</strong><span>Live progress</span></button>
+                <button class="pd-share-opt" type="button" role="tab" aria-selected="false" data-pd-share="ask"><strong>Ask</strong><span>Structured asks</span></button>
+                <button class="pd-share-opt is-active" type="button" role="tab" aria-selected="true" data-pd-share="together"><strong>Chat together</strong><span>Live team session</span></button>
+              </div>
+              <div class="pd-share-policy" data-pd-policy="private" hidden><span>Access: <b>Only me</b> &middot; private session on Mac or server</span><b>Default for new agents</b></div>
+              <div class="pd-share-policy" data-pd-policy="watch" hidden><span>Access: <b>Watch</b> &middot; colleagues follow progress and outputs</span><b>No interruptions</b></div>
+              <div class="pd-share-policy" data-pd-policy="ask" hidden><span>Access: <b>Ask</b> &middot; teammates send structured requests</span><b>Queued cleanly</b></div>
+              <div class="pd-share-policy" data-pd-policy="together"><span>Access: <b>Chat together</b> &middot; live presence &amp; shared thread</span><b>Approvals: Owner-only</b></div>
+            </div>
+          </article>
+
+          <article class="pd-arch-card reveal">
+            <div>
+              <div class="pd-arch-num">02 &middot; 24/7 Company Agents</div>
+              <h3>Work continues when people log off</h3>
+              <p>Move any desktop session onto your company server with <strong>Continue online</strong>, publish company <strong>Bots</strong> anyone can ask, and run scheduled or event-triggered workflows continuously.</p>
+            </div>
+            <div class="pd-kv-list">
+              <div class="pd-kv-row"><b>Continue online</b><span>Seamless desktop to server continuity</span></div>
+              <div class="pd-kv-row"><b>Company Bots &amp; Dashboards</b><span>Drive-style sharing for business teams</span></div>
+              <div class="pd-kv-row"><b>Schedules, Watchers &amp; Webhooks</b><span>Always-on workflows with audit logs</span></div>
+            </div>
+          </article>
+
+          <article class="pd-arch-card reveal">
+            <div>
+              <div class="pd-arch-num">03 &middot; Multi-Vendor &amp; Spend Control</div>
+              <h3>Bring every AI tool &mdash; keep spend under control</h3>
+              <p>Keep existing individual subscriptions across engineering and business teams, route routine background jobs to lower-cost models, and track usage by team and project.</p>
+            </div>
+            <div class="pd-vendor-tags">
+              <span class="pd-v-tag">Claude Code</span>
+              <span class="pd-v-tag">Codex</span>
+              <span class="pd-v-tag">Cursor</span>
+              <span class="pd-v-tag">Antigravity</span>
+              <span class="pd-v-tag">Pi</span>
+              <span class="pd-v-tag">Claude Cowork</span>
+              <span class="pd-v-tag">Our own agent (OpenAI, Anthropic, Gemini, self-hosted)</span>
+            </div>
+          </article>
+
+          <article class="pd-arch-card reveal">
+            <div>
+              <div class="pd-arch-num">04 &middot; Engineering + Business Together</div>
+              <h3>Developer-grade tools, connected to the whole company</h3>
+              <p>Engineers keep multi-repo worktrees, pull-request monitoring, and native terminals. Product, QA, sales, finance, and ops reach the same work in chat, Slack, WhatsApp, and dashboards.</p>
+            </div>
+            <div class="pd-kv-list">
+              <div class="pd-kv-row"><b>Multi-repo &amp; isolated worktrees</b><span>Clean per-task branches &amp; setup</span></div>
+              <div class="pd-kv-row"><b>Watch &amp; fix PRs</b><span>Tracks CI &amp; comments (never auto-merges)</span></div>
+              <div class="pd-kv-row"><b>Auto-review &amp; /btw</b><span>Second-pass checks &amp; side questions</span></div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="section-tight" id="teams">
+    <section class="pd-section pd-section-alt" id="teams">
       <div class="wrap">
-        <div class="section-head reveal">
-          <p class="kicker">Every team on one network</p>
-          <h2>Engineering and business, together. <span class="dim">Start with the team that passes the most work around.</span></h2>
-          <p class="lede">Developers keep multi-repo worktrees, pull requests and terminals. Sales, support, finance, QA, ops and product work in chat, Slack and WhatsApp&mdash;connected to the same systems.</p>
+        <div class="pd-sec-head reveal">
+          <p class="kicker">Solutions by team</p>
+          <h2>Start with one department. <span class="dim">Expand onto the same company network.</span></h2>
+          <p>Every team joins the same Team kit, shared Brain knowledge, and Vault &mdash; so each rollout moves faster than the last.</p>
         </div>
         <div class="sol-cards reveal">
           <a class="sol-card" href="/solutions/sales/"><span class="sol-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><b>GTM Ops</b><span>Agents run outbound and follow-ups. Reps take the calls.</span></a>
@@ -333,23 +533,6 @@
           <a class="sol-card" href="/solutions/growth/"><span class="sol-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></span><b>Growth & Customer Analytics</b><span>Ask why a number moved. Get the evidence.</span></a>
           <a class="sol-card" href="/solutions/engineering/"><span class="sol-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3"/></svg></span><b>Engineering Ops</b><span>Releases, PRs, incidents, security and cloud cost.</span></a>
         </div>
-      </div>
-    </section>
-
-    <section class="section-tight" id="why">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="kicker">Built for real companies</p>
-          <h2>Nothing to replace. <span class="dim">Sandboxed, private and MIT open source.</span></h2>
-        </div>
-        <ul class="control">
-          <li class="reveal"><h3>Keep your tools</h3><p>Jira, Notion, Google Docs, Sheets, Slack, WhatsApp and any MCP server stay. The Team kit connects tools, secrets and skills once across projects.</p></li>
-          <li class="reveal"><h3>OS-level sandbox</h3><p>Every agent runs inside macOS sandbox-exec or Linux Landlock/namespaces with FolderGuard limits, so agents cannot reach files or keys you did not grant.</p></li>
-          <li class="reveal"><h3>Zero app telemetry</h3><p>No tracking or crash-reporting SDKs in the app. Nothing is sent to agentworkshq.com, and your login files stay on your machine unless you move them to your own server.</p></li>
-          <li class="reveal"><h3>Keep AI spend under control</h3><p>Use existing AI plans instead of new per-seat bills, assign cheaper models to routine jobs, and share skills and context so nobody pays to explain the same thing twice.</p></li>
-          <li class="reveal"><h3>Your servers, MIT licensed</h3><p>Install on Mac or your own Linux server with one command. Full source code is open under the MIT License so your security team can inspect every line.</p></li>
-          <li class="reveal"><h3>People stay in charge</h3><p>Outward emails, messages, payments and pull-request merges wait for a person unless you allow them. Every step, tool call and model cost is recorded.</p></li>
-        </ul>
       </div>
     </section>
 
@@ -365,17 +548,82 @@
       </div>
     </section>
 
-    <section class="section-tight" id="start">
+    <section class="pd-section" id="security">
       <div class="wrap">
-        <div class="section-head center reveal">
-          <p class="kicker">How to start</p>
-          <h2>Self-host free today. <span class="dim">Or set up your first team with us.</span></h2>
+        <div class="pd-sec-head reveal">
+          <p class="kicker">Enterprise IT &amp; Security</p>
+          <h2>Built for security review from day one. <span class="dim">Runs inside your own environment.</span></h2>
+          <p>Keep full ownership of your company data, credentials, and infrastructure &mdash; with complete technical auditability for your security team.</p>
         </div>
-        <ol class="online-steps reveal">
-          <li><b>Start yourself (MIT)</b><span>Install the Mac app or spin up your own Linux server with one command, connect the AI plans you already have and invite your team.</span></li>
-          <li><b>Four-week team setup</b><span>Want help? We pick one piece of work your team passes around by hand, deploy on your servers, connect your tools and build the agents with your people.</span></li>
-          <li><b>Expand team by team</b><span>Your team runs it day to day on the same Team kit, Brain and Vault&mdash;so each next team starts faster.</span></li>
-        </ol>
+
+        <div class="pd-sec-matrix reveal">
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">01 &middot; Data Ownership</div>
+            <h3>Everything stays inside your servers</h3>
+            <p>Deploy inside your own cloud VPC or on-premise servers. Company files, chats, and credentials never pass through AgentWorks servers, with no external tracking or app telemetry.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">02 &middot; Credential Isolation</div>
+            <h3>Scoped Vault that keeps secrets hidden</h3>
+            <p>Separate Personal, Team, Project, and Company credentials with admin-level isolation. Agents authenticate tools and browsers without ever seeing or logging secret values.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">03 &middot; Workspace Boundaries</div>
+            <h3>Isolated execution per project</h3>
+            <p>File and command boundaries are enforced at the operating-system level rather than relying on prompts, keeping unrelated repositories and sensitive folders out of reach.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">04 &middot; Zero Lock-In</div>
+            <h3>Fully auditable open-source codebase</h3>
+            <p>Your security team can inspect every line of code on GitHub. Released under the MIT License so your company owns its deployment long-term without vendor lock-in.</p>
+          </div>
+        </div>
+        <p class="pd-sec-foot">Need technical details for your security review? Read <a href="/vault/">Vault &amp; Sandbox architecture &rarr;</a></p>
+      </div>
+    </section>
+
+    <section class="pd-section pd-section-alt" id="start">
+      <div class="wrap">
+        <div class="pd-sec-head reveal">
+          <p class="kicker">How we work</p>
+          <h2>Launch with our team in four weeks, <span class="dim">or deploy directly with yours.</span></h2>
+          <p>Start with one department where manual handoffs cost the most time, prove value inside your own servers, and expand team by team.</p>
+        </div>
+
+        <div class="pd-work-grid reveal">
+          <div class="pd-work-card is-primary">
+            <div>
+              <div class="pd-work-eyebrow">Done-With-You Rollout</div>
+              <h3>Stand up your first team in 4 weeks</h3>
+              <p>We work alongside your engineering and ops leaders to deploy AgentWorks on your servers, connect your real tools, and hand over a production network your company owns.</p>
+              <ul class="pd-phase-list">
+                <li><b>WEEK 01</b><span>Map cross-team handoffs, security boundaries, and current AI spend across tools.</span></li>
+                <li><b>WEEKS 02&ndash;04</b><span>Deploy inside your infrastructure, connect Slack, Jira, GitHub and Workspace, and go live with your first team.</span></li>
+                <li><b>EXPAND</b><span>Roll out to additional departments at your pace, with optional ongoing engineering support.</span></li>
+              </ul>
+            </div>
+            <div>
+              <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
+            </div>
+          </div>
+
+          <div class="pd-work-card">
+            <div>
+              <div class="pd-work-eyebrow is-muted">Self-Hosted Deployment</div>
+              <h3>Run it directly on your own servers</h3>
+              <p>Prefer to evaluate internally first? Your team can install the desktop app on macOS or stand up a company Linux server directly from our open-source repository.</p>
+              <div class="pd-kv-list pd-kv-top">
+                <div class="pd-kv-row"><b>Desktop evaluation</b><span>macOS (Apple Silicon &amp; Intel)</span></div>
+                <div class="pd-kv-row"><b>Company server</b><span>Ubuntu / Debian Linux in your VPC</span></div>
+                <div class="pd-kv-row"><b>Licensing</b><span>MIT License &middot; unlimited teammates</span></div>
+              </div>
+            </div>
+            <div class="pd-work-actions">
+              <a class="btn btn-ghost" href="/download/">Download &amp; install guide</a>
+              <a class="pd-text-link" href="https://github.com/manishiitg/agentworks" target="_blank" rel="noreferrer">View on GitHub &rarr;</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -401,11 +649,11 @@
     <section class="cta">
       <div class="wrap">
         <h2>Bring your team and their AI agents <span class="dim">onto one network.</span></h2>
-        <p>Self-host free under the MIT License, or book a call to set up your first team with us in four weeks.</p>
+        <p>Book a call to launch your first team in four weeks, or deploy directly on your own servers under the MIT License.</p>
         <div class="cta-actions">
-          <a class="btn btn-amber" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="/download/">Download &amp; self-host</a>
+          <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="https://demo.agentworkshq.com/" target="_blank" rel="noreferrer">Try the demo</a>
+          <a class="btn btn-ghost" href="/download/">Download &amp; self-host</a>
         </div>
       </div>
     </section>
@@ -462,12 +710,12 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 XTECH, India · AgentWorks is open source under the MIT License. · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a></p>
-        <p>Zero app telemetry · Runs on the AI plans you already pay for.</p>
+        <p>© 2026 XTECH, India · Open source under the MIT License · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a></p>
+        <p>Runs on your own infrastructure · Works with the AI plans you already pay for.</p>
       </div>
     </div>
   </footer>
-  <script src="/launch.js?v=launch87"></script>
+  <script src="/launch.js?v=launch88"></script>
   <script src="/analytics.js?v=1"></script>
 </body>
 </html>
