@@ -76,7 +76,15 @@
           "name": "Will it merge code on its own?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. One-click Watch & fix PRs fixes failing checks, conflicts and review comments until the PR is merge-ready, then stops. Merging always stays with your engineers."
+            "text": "No. One-click Watch & fix PRs fixes failing checks, conflicts and review comments until the PR is merge-ready, then stops. You can also batch inline diff comments across Changes & PR diffs and send them in one turn, or run cross-model /review on any plan or reply. Merging always stays with your engineers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we monitor parallel agents and cap runaway loops?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The top-bar Agent Process Monitor tracks every parallel agent (running · waiting, live step text, turn count, cost, stuck-loop alerts and one-click Stop). Set per-message dollar or step limits to pause runaway turns automatically, use /limits to inspect quota bars and switch accounts in one click, and approve local Mac agents from your phone with Mobile Companion—no cloud sandbox needed."
           }
         },
         {
@@ -153,7 +161,7 @@
       <div class="wrap">
         <p class="kicker">Use cases · Engineering Ops</p>
         <h1>Agents check every release, watch your PRs and triage every incident. <span class="dim">Engineers review and approve.</span></h1>
-        <p class="lede">Your team ships daily, and QA, PR follow-ups, on-call triage, security and cloud cost struggle to keep up. AgentWorks agents run inside OS-level sandboxes across multi-repo worktrees and hand engineers a finished first pass—while QA, product and delivery leads see where everything stands.</p>
+        <p class="lede">Your team ships daily, and QA, PR follow-ups, on-call triage, security and cloud cost struggle to keep up. AgentWorks runs your coding agents inside OS-level sandboxes with cross-model /review, live Agent Process Monitor, per-message spend caps, batch inline diff comments, in-app dev-server Preview, and local-Mac Mobile Companion—while QA, product and delivery leads see where everything stands.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="#run">See how the team runs on agents</a>
@@ -187,7 +195,7 @@
 
     <section class="section-tight">
       <div class="wrap">
-        <ul class="pain"><li class="reveal"><span class="num">01</span><div><b>Releases and PRs wait on manual loops</b><span>Someone clicks through the app before every release and babysits CI failures and review comments by hand.</span></div></li><li class="reveal"><span class="num">02</span><div><b>Incidents start from zero</b><span>The on-call engineer spends the first hour digging through logs and recent deploys just to find where to look.</span></div></li><li class="reveal"><span class="num">03</span><div><b>Status is trapped in coding chats</b><span>QA, PMs and delivery leads keep pinging developers because nobody outside the terminal sees what is fixed.</span></div></li></ul>
+        <ul class="pain"><li class="reveal"><span class="num">01</span><div><b>Parallel agents burn quota or stall silently</b><span>Running five to twelve coding agents at once means babysitting terminals, catching runaway loops late, and manually switching accounts when quotas hit.</span></div></li><li class="reveal"><span class="num">02</span><div><b>Models miss their own blind spots</b><span>Asking the same model to audit its own plan or code lets subtle bugs slip into PRs—and reviewing diffs means copy-pasting comments back into chat.</span></div></li><li class="reveal"><span class="num">03</span><div><b>Status is trapped in coding chats</b><span>QA, PMs and delivery leads keep pinging developers because nobody outside the terminal sees what is fixed or waiting for approval.</span></div></li></ul>
       </div>
     </section>
 
@@ -235,7 +243,7 @@
             <div class="tpl-foot"><span class="tag tag-crew">Agent</span><a class="tpl-src" href="https://github.com/manishiitg/agentworks/tree/main/playbooks/crew-agents/engineering" target="_blank" rel="noreferrer">Source</a></div>
           </article>
         </div>
-        <p class="conn-more">Works with GitHub, CI, logs and monitoring through MCP, multi-repo worktrees (.agentworks/worktree.json), Slack and Linear or Jira. <a href="/#connectors">See connectors →</a></p>
+        <p class="conn-more">Works with GitHub, CI, logs and monitoring through MCP, multi-repo worktrees (.agentworks/worktree.json), in-app dev-server Preview &amp; live CDP browser, Slack and Linear or Jira. <a href="/#connectors">See connectors →</a></p>
       </div>
     </section>
 
@@ -261,7 +269,8 @@
           <h2 class="h2">Questions, <span class="dim">answered.</span></h2>
         </div>
         <div class="faq">
-          <details open><summary>Will it merge code on its own?</summary><p>No. One-click Watch &amp; fix PRs fixes failing checks, conflicts and review comments until the PR is merge-ready, then stops. Merging always stays with your engineers.</p></details>
+          <details open><summary>Will it merge code on its own?</summary><p>No. One-click Watch &amp; fix PRs fixes failing checks, conflicts and review comments until the PR is merge-ready, then stops. You can also batch inline diff comments across Changes &amp; PR diffs and send them in one turn, or run cross-model /review on any plan or reply. Merging always stays with your engineers.</p></details>
+          <details><summary>How do we monitor parallel agents and cap runaway loops?</summary><p>The top-bar Agent Process Monitor tracks every parallel agent (running · waiting, live step text, turn count, cost, stuck-loop alerts and one-click Stop). Set per-message dollar or step limits to pause runaway turns automatically, use /limits to inspect quota bars and switch accounts in one click, and approve local Mac agents from your phone with Mobile Companion—no cloud sandbox needed.</p></details>
           <details><summary>How are coding agents kept safe on our repos?</summary><p>Every agent runs inside an OS-level sandbox (macOS sandbox-exec or Linux Landlock/namespaces) with FolderGuard folder limits. Repo worktree setup commands run only after a person approves their exact text.</p></details>
           <details><summary>Do only engineers use it?</summary><p>No. QA hands a bug to the developer&#x27;s agent, PMs and delivery leads ask what shipped without pinging anyone, and teammates can pair live in Chat together. Engineers keep their own CLIs (Claude Code, Codex, Cursor, Antigravity, Pi), worktrees and terminals.</p></details>
         </div>

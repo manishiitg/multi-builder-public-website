@@ -115,7 +115,23 @@
           "name": "Which AI tools and models can we use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Any AI tool or model your people already pay for: Claude Code, Codex, Cursor, Antigravity, Pi, Claude Cowork, or our own agent with any model (OpenAI, Anthropic, Gemini, open or self-hosted models). That also keeps AI spend under control—use cheaper models for routine jobs and share context across the team."
+            "text": "Any AI tool or model your people already pay for: Claude Code, Codex, Cursor, Antigravity, Pi, Claude Cowork, or our own agent with any model (OpenAI, Anthropic, Gemini, open or self-hosted models). You can also run cross-model /review so one model audits another model's plan or reply before work moves forward."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we stop runaway agent loops and control spend?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Set a per-message dollar or step limit so runaway turns pause automatically, check tightest quota bars and switch accounts in one click with /limits, and watch all parallel agents live in the Agent Process Monitor with cost, turn count, stuck-loop alerts, and one-click Stop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I monitor and approve local Mac agents from my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Mobile Companion connects directly to your local Mac agents (as well as server agents) without needing a cloud sandbox. Review your cross-project Needs you inbox, inspect code diffs, see recently finished turns, and get Web Push notifications from your phone."
           }
         },
         {
@@ -473,13 +489,13 @@
 
           <article class="pd-arch-card reveal">
             <div>
-              <div class="pd-arch-num">02 &middot; 24/7 Company Agents</div>
-              <h3>Work continues when people log off</h3>
-              <p>Move any desktop session onto your company server with <strong>Continue online</strong>, publish company <strong>Bots</strong> anyone can ask, and run scheduled or event-triggered workflows continuously.</p>
+              <div class="pd-arch-num">02 &middot; 24/7 Company Agents &amp; Mobile</div>
+              <h3>Work continues when you step away</h3>
+              <p>Move any desktop session onto your company server with <strong>Continue online</strong>, publish company <strong>Bots</strong> anyone can ask, or approve local Mac agents from your phone with <strong>Mobile Companion</strong> &mdash; no cloud sandbox needed.</p>
             </div>
             <div class="pd-kv-list">
-              <div class="pd-kv-row"><b>Continue online</b><span>Seamless desktop to server continuity</span></div>
-              <div class="pd-kv-row"><b>Company Bots &amp; Dashboards</b><span>Drive-style sharing for business teams</span></div>
+              <div class="pd-kv-row"><b>Mobile Companion</b><span>Phone <code>Needs you</code> inbox, diffs &amp; Web Push for local Mac agents</span></div>
+              <div class="pd-kv-row"><b>Continue online &amp; Bots</b><span>24/7 server continuity &amp; Drive-style shared dashboards</span></div>
               <div class="pd-kv-row"><b>Schedules, Watchers &amp; Webhooks</b><span>Always-on workflows with audit logs</span></div>
             </div>
           </article>
@@ -487,8 +503,8 @@
           <article class="pd-arch-card reveal">
             <div>
               <div class="pd-arch-num">03 &middot; Multi-Vendor &amp; Spend Control</div>
-              <h3>Bring every AI tool &mdash; keep spend under control</h3>
-              <p>Keep existing individual subscriptions across engineering and business teams, route routine background jobs to lower-cost models, and track usage by team and project.</p>
+              <h3>Bring every AI tool &mdash; cap runaway spend</h3>
+              <p>Keep existing plans across engineering and business teams, set per-message spend or step caps that pause runaway loops automatically, inspect quota bars with <code>/limits</code> to switch accounts in one click, and route routine jobs to lower-cost models.</p>
             </div>
             <div class="pd-vendor-tags">
               <span class="pd-v-tag">Claude Code</span>
@@ -505,12 +521,12 @@
             <div>
               <div class="pd-arch-num">04 &middot; Engineering + Business Together</div>
               <h3>Developer-grade tools, connected to the whole company</h3>
-              <p>Engineers keep multi-repo worktrees, pull-request monitoring, and native terminals. Product, QA, sales, finance, and ops reach the same work in chat, Slack, WhatsApp, and dashboards.</p>
+              <p>Engineers get cross-model <code>/review</code>, live parallel-agent monitoring, batch inline diff comments, in-app dev-server Preview, and multi-repo worktrees. Product, QA, sales, finance, and ops reach the same work in chat, Slack, WhatsApp, and dashboards.</p>
             </div>
             <div class="pd-kv-list">
-              <div class="pd-kv-row"><b>Multi-repo &amp; isolated worktrees</b><span>Clean per-task branches &amp; setup</span></div>
-              <div class="pd-kv-row"><b>Watch &amp; fix PRs</b><span>Tracks CI &amp; comments (never auto-merges)</span></div>
-              <div class="pd-kv-row"><b>Auto-review &amp; /btw</b><span>Second-pass checks &amp; side questions</span></div>
+              <div class="pd-kv-row"><b>Cross-model /review &amp; diff comments</b><span>Audit plans or replies on another model &amp; batch inline diff notes</span></div>
+              <div class="pd-kv-row"><b>Agent Process Monitor</b><span>Live parallel runs, cost, stuck-loop alerts &amp; one-click Stop</span></div>
+              <div class="pd-kv-row"><b>Worktrees, Watch PRs &amp; Preview</b><span>Clean branches, CI follow-through &amp; live in-app browser preview</span></div>
             </div>
           </article>
         </div>
@@ -637,7 +653,9 @@
         <div class="faq">
           <details open><summary>Do we have to change our tools?</summary><p>No. Jira, Notion, Google Docs, Sheets, Slack, WhatsApp and your other tools stay where they are. Agents work inside them through MCP servers and a real browser, connected once in the Team kit.</p></details>
           <details><summary>Is AgentWorks only for engineering teams?</summary><p>No. That is the whole point: developers bring their coding agents (with worktrees, pull requests and terminals) and sales, support, finance, QA, ops and product work in plain chat, Slack and WhatsApp—on the same company network.</p></details>
-          <details><summary>Which AI tools and models can we use?</summary><p>Any AI tool or model your people already pay for: Claude Code, Codex, Cursor, Antigravity, Pi, Claude Cowork, or our own agent with any model (OpenAI, Anthropic, Gemini, open or self-hosted models). That also keeps AI spend under control—use cheaper models for routine jobs and share context across the team.</p></details>
+          <details><summary>Which AI tools and models can we use?</summary><p>Any AI tool or model your people already pay for: Claude Code, Codex, Cursor, Antigravity, Pi, Claude Cowork, or our own agent with any model (OpenAI, Anthropic, Gemini, open or self-hosted models). You can also run cross-model /review so one model audits another model&#x27;s plan or reply before work moves forward.</p></details>
+          <details><summary>How do we stop runaway agent loops and control spend?</summary><p>Set a per-message dollar or step limit so runaway turns pause automatically, check tightest quota bars and switch accounts in one click with /limits, and watch all parallel agents live in the Agent Process Monitor with cost, turn count, stuck-loop alerts, and one-click Stop.</p></details>
+          <details><summary>Can I monitor and approve local Mac agents from my phone?</summary><p>Yes. Mobile Companion connects directly to your local Mac agents (as well as server agents) without needing a cloud sandbox. Review your cross-project Needs you inbox, inspect code diffs, see recently finished turns, and get Web Push notifications from your phone.</p></details>
           <details><summary>How does sharing an agent work?</summary><p>Each agent has four clear modes: Only me, Agent only (teammates ask it without seeing your history), Full chat (teammates read and fork it), or Chat together (live multiplayer pairing in the same chat). Approvals, Vault secrets and settings always stay owner-only.</p></details>
           <details><summary>How do you handle security and privacy?</summary><p>Every agent runs inside an OS-level sandbox (macOS sandbox-exec or Linux Landlock/namespaces) limited to the folders and tools you grant. Secrets live in Vault (Personal, Team, Project or Company) and are never pasted into chats. The app has zero telemetry—nothing is sent to agentworkshq.com.</p></details>
           <details><summary>Can we self-host it for free?</summary><p>Yes. AgentWorks is open source under the MIT License. Install the Mac app (Apple Silicon or Intel) or set up your own Linux server with one command. If you want us to set up your first team and connect your tools with you in four weeks, book a call.</p></details>

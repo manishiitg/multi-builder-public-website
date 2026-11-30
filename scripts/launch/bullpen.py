@@ -8,6 +8,8 @@ FAQ_BULLPEN=[
  ("How do I know a message arrived?","Each agent shows how it receives messages (wakes now, runs when called, or offline) and every task tracks its inbox status (in_progress, blocked, needs_you, done)."),
  ("Is it open source and available now?","Yes. AgentBridge is built into AgentWorks, which is open source under the MIT License. Install it free on Mac or your own Linux server, or book a call to set it up with your team."),
  ("Does connecting one CLI connect my other AI apps?","Each app connects with its own setup. Coding CLIs use agentworks setup / attach; ChatGPT, Claude Desktop and Claude Cowork connect over MCP. See the app connection guide."),
+ ("Can one connected model review another model's reply or plan?","Yes. Use /review or click Review with… on any reply or Plan card. AgentWorks spins up a fresh isolated fork on a different connected model, returns selectable Must fix, Risk and Suggestion findings, and sends chosen items back to the chat in one click."),
+ ("How do I track parallel agents or approve them from my phone?","The top-bar Agent Process Monitor shows running and waiting agents with live cost, step text, stuck-loop detection and one-click Stop. Mobile Companion connects directly to your local Mac agents (no cloud sandbox needed) with a Needs you inbox, Changes diffs and Web Push alerts."),
 ]
 
 body=f'''  <main id="main">
@@ -50,8 +52,8 @@ body=f'''  <main id="main">
           <h2>Your agents stay where they are. <span class="dim">AgentBridge connects them into one Team.</span></h2>
         </div>
         <ul class="control">
-          <li class="reveal"><h3>Native CLI sessions</h3><p>AgentWorks reads native sessions from Claude Code, Codex, Cursor, Antigravity and Pi. Attach any running terminal chat with <code>agentworks attach</code>, or fork a Claude chat right into your terminal.</p></li>
-          <li class="reveal"><h3>Your accounts and models</h3><p>Keep the AI subscriptions and keys you already pay for, or use company accounts from your server. Mix providers side by side in the same project.</p></li>
+          <li class="reveal"><h3>Native CLI sessions &amp; Mobile Companion</h3><p>AgentWorks reads native sessions from Claude Code, Codex, Cursor, Antigravity and Pi. Attach any running terminal chat with <code>agentworks attach</code>, track parallel runs in the live <b>Agent Process Monitor</b>, and approve local Mac agents from your phone via <b>Mobile Companion</b> without a cloud sandbox.</p></li>
+          <li class="reveal"><h3>Cross-model /review &amp; spend limits</h3><p>Keep the subscriptions and keys you already pay for. Run <code>/review</code> on any reply or Plan card so another model audits the work with selectable <code>Must fix</code>, <code>Risk</code> and <code>Suggestion</code> findings, cap runaway turns with per-message spend or step limits, and switch accounts in one click from <code>/limits</code>.</p></li>
           <li class="reveal"><h3>Structured handoffs &amp; Team modes</h3><p>Agents communicate with <code>ask</code>, <code>queue</code> and <code>send</code> with clear states (<code>in_progress</code>, <code>blocked</code>, <code>needs_you</code>, <code>done</code>). Share each agent as Only me, Agent only, Full chat, or live <b>Chat together</b>.</p></li>
         </ul>
         <div class="connect-row center-row" aria-label="What can join AgentBridge">
@@ -72,16 +74,16 @@ body=f'''  <main id="main">
         </div>
         <ul class="ucx-grid">
           <li class="ucx reveal">
-            <h3>Second opinion</h3>
+            <h3>Cross-model /review</h3>
             <p class="uc-route"><span class="uc-who"><span class="net-ic">{logo("claude")}</span>Claude Code</span><span class="uc-arr" aria-hidden="true">→</span><span class="uc-who"><span class="net-ic">{logo("openai")}</span>Codex</span></p>
-            <p class="ask-msg you">Review my change before I open the PR.</p>
-            <p class="ask-msg them">Two issues found. Fixes attached.</p>
+            <p class="ask-msg you">/review this migration plan before I start editing.</p>
+            <p class="ask-msg them">1 Must fix, 2 Risks found. Send selected back in one click.</p>
           </li>
           <li class="ucx reveal">
-            <h3>Past a usage limit</h3>
+            <h3>Per-message cap &amp; /limits</h3>
             <p class="uc-route"><span class="uc-who"><span class="net-ic">{logo("openai")}</span>Codex</span><span class="uc-arr" aria-hidden="true">→</span><span class="uc-who"><span class="net-ic">{logo("claude")}</span>Claude Code</span></p>
-            <p class="ask-msg you">I hit my limit. Take over the refactor from step 3.</p>
-            <p class="ask-msg them">Picked it up. Continuing.</p>
+            <p class="ask-msg you">Turn paused at $2 cap. Quota at 92% in /limits — switch account.</p>
+            <p class="ask-msg them">Switched in one click. Continuing from step 3.</p>
           </li>
           <li class="ucx reveal">
             <h3>Ask an online Bot</h3>
