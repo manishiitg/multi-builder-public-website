@@ -14,7 +14,7 @@ body=f'''  <main id="main">
       <div class="wrap">
         <p class="kicker">How we work</p>
         <h1>Roll out with our team. <span class="dim">Or self-host on your servers.</span></h1>
-        <p class="lede">Start with a four-week done-with-you rollout for your first team inside your own infrastructure&mdash;or have your engineering team deploy the MIT open-source platform directly on macOS or Linux.</p>
+        <p class="lede">Move from single-player AI tools to multiplayer work across every CLI and team. Start with a four-week done-with-you rollout inside your own infrastructure&mdash;or have your engineering team self-host the MIT open-source platform directly on macOS or Linux.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
@@ -74,14 +74,14 @@ body=f'''  <main id="main">
         </div>
         <div class="pd-sec-matrix reveal">
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">01 &middot; Connected Stack</div>
-            <h3>Your tools connected once</h3>
-            <p>Jira, Notion, Google Workspace, Slack, WhatsApp, GitHub and any internal MCP server are configured once in the Team kit and reused by every department that joins.</p>
+            <div class="pd-sec-label">01 &middot; Unified Team Workspace</div>
+            <h3>Skills, tools &amp; shared context ready on join</h3>
+            <p>Each team gets one unified workspace where relevant skills, Jira, Notion, Google Workspace, Slack, WhatsApp, GitHub and internal MCP servers are already shared in Team kit &mdash; while shared agents and Brain let teammates pull real context and past decisions without starting from zero.</p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">02 &middot; Spend Discipline</div>
-            <h3>Any AI tool, controlled budget</h3>
-            <p>Keep existing individual subscriptions, assign lower-cost models to routine scheduled work, and share Brain knowledge so teams stop re-explaining context.</p>
+            <div class="pd-sec-label">02 &middot; Multiple CLIs &amp; Spend Discipline</div>
+            <h3>Every coding CLI, controlled budget</h3>
+            <p>Keep existing Claude Code, Codex, Cursor, Antigravity, and Pi subscriptions, cap runaway turns per message, assign lower-cost models to routine work, and track usage across every team.</p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">03 &middot; Governance</div>

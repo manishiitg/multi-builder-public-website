@@ -104,8 +104,8 @@ const pageExpectations = [
     name: 'home',
     file: 'index.html',
     route: '/index.html',
-    title: "AgentWorks - Everyone's AI agents, on one company network.",
-    h1: "Everyone’s AI agents, on one company network.",
+    title: 'AgentWorks - Multiplayer AI Across Every CLI and Team',
+    h1: 'Multiplayer AI for your company. Every CLI, one shared network.',
     canonical: 'https://agentworkshq.com/',
     ogImage: 'assets/og/agentworks-home-og.jpg',
     allowTallSections: true

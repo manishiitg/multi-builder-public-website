@@ -15,9 +15,9 @@ FAQ_BULLPEN=[
 body=f'''  <main id="main">
     <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">AgentBridge &middot; Multi-vendor agent connectivity</p>
-        <h1>All your agents, <span class="dim">one company network.</span></h1>
-        <p class="lede">Connect the coding agents your team already runs&mdash;Claude Code, Codex, Cursor, Antigravity, Pi, or our own agent with any model&mdash;alongside your company&rsquo;s 24/7 online agents and Bots. Keep running in your own CLI or the AgentWorks app, hand work across departments with structured status, and keep approvals human-controlled.</p>
+        <p class="kicker">AgentBridge &middot; Multiple CLIs &amp; Multiplayer AI</p>
+        <h1>Multiple CLIs, <span class="dim">one multiplayer network.</span></h1>
+        <p class="lede">Run Claude Code, Codex, Cursor, Antigravity, and Pi side by side from day one &mdash; with cross-model <code>/review</code>, per-message spend caps, a live Process Monitor, and Mobile Companion. Then share agents across your team so teammates pull deep context and decisions directly from each other&rsquo;s sessions and 24/7 online Bots.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
@@ -54,7 +54,7 @@ body=f'''  <main id="main">
         <ul class="control">
           <li class="reveal"><h3>Native CLI sessions &amp; Mobile Companion</h3><p>AgentWorks reads native sessions from Claude Code, Codex, Cursor, Antigravity and Pi. Attach any running terminal chat with <code>agentworks attach</code>, track parallel runs in the live <b>Agent Process Monitor</b>, and approve local Mac agents from your phone via <b>Mobile Companion</b> without a cloud sandbox.</p></li>
           <li class="reveal"><h3>Cross-model /review &amp; spend limits</h3><p>Keep the subscriptions and keys you already pay for. Run <code>/review</code> on any reply or Plan card so another model audits the work with selectable <code>Must fix</code>, <code>Risk</code> and <code>Suggestion</code> findings, cap runaway turns with per-message spend or step limits, and switch accounts in one click from <code>/limits</code>.</p></li>
-          <li class="reveal"><h3>Structured handoffs &amp; Team modes</h3><p>Agents communicate with <code>ask</code>, <code>queue</code> and <code>send</code> with clear states (<code>in_progress</code>, <code>blocked</code>, <code>needs_you</code>, <code>done</code>). Share each agent as Only me, Agent only, Full chat, or live <b>Chat together</b>.</p></li>
+          <li class="reveal"><h3>Deep context &amp; structured handoffs</h3><p>When agents are shared (Only me, Agent only, Full chat, or live <b>Chat together</b>), teammates and their agents pull context and past decisions straight from your working session, or hand tasks over with <code>ask</code>, <code>queue</code> and <code>send</code> (<code>in_progress</code>, <code>blocked</code>, <code>needs_you</code>, <code>done</code>).</p></li>
         </ul>
         <div class="connect-row center-row" aria-label="What can join AgentBridge">
           <span class="chip">{logo("claude")}Claude Code</span>
@@ -155,4 +155,4 @@ body=f'''  <main id="main">
   </main>
 '''
 BULLPEN_LD={"@type":"WebPage","name":"AgentBridge by AgentWorks","url":"https://agentworkshq.com/agentbridge/","isPartOf":{"@id":"https://agentworkshq.com/#website"}}
-pages['agentbridge/index.html']=head('AgentBridge by AgentWorks - Connect Your Team and Every Agent','AgentBridge connects Claude Code, Codex, Cursor, Antigravity, Pi and your company\'s 24/7 online agents on one governed Team network inside your infrastructure.','/agentbridge/',extra_ld=ld(BULLPEN_LD,BC('AgentBridge','/agentbridge/'),faq_ld(FAQ_BULLPEN)))+header('agentbridge')+body+footer()
+pages['agentbridge/index.html']=head('AgentBridge by AgentWorks - Multiple CLIs on One Multiplayer Network','Run Claude Code, Codex, Cursor, Antigravity, Pi and 24/7 online Bots side by side. Cross-model /review, spend caps, Process Monitor, Mobile Companion, and deep context sharing across teammates\' agents.','/agentbridge/',extra_ld=ld(BULLPEN_LD,BC('AgentBridge','/agentbridge/'),faq_ld(FAQ_BULLPEN)))+header('agentbridge')+body+footer()

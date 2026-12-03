@@ -1,7 +1,7 @@
 # /platform/: how AgentWorks works, on one page.
 # Goals, Flows, LLM Gateway, Crews and Studio pages are retired and redirect here.
 PLATFORM_PARTS=[
-  ('01 · Collaboration','Team &amp; Chat together','People and their agents work together across Macs and server projects. Share any agent as Only me, Agent only, Full chat, or live multiplayer <b>Chat together</b> with presence while approvals and secrets stay owner-only.',None),
+  ('01 · Multiplayer AI','Unified Team Workspace &amp; Shared Context','One workspace per team where relevant skills, MCP tools, Vault access, and shared Brain memory are already configured and ready when teammates join. Share any working agent as Only me, Agent only, Full chat, or live <b>Chat together</b> so teammates pull in-depth context, reasoning and past decisions straight from each other&rsquo;s sessions, with daily <b>Catch me up</b> digests and <b>Ask the team</b> while approvals and secrets stay owner-only.',None),
   ('02 · Always-On','Bots, Dashboards &amp; Mobile Companion','Turn any online agent and its project or workflow functions into a company Bot anyone can ask without joining the project, and share live dashboards and Artifacts by link like a Drive file. With <b>Mobile Companion</b>, approve plans, check your cross-project <code>Needs you</code> inbox, inspect diffs, and get Web Push alerts for your local Mac or server agents &mdash; no cloud sandbox needed.',None),
   ('03 · Continuity','Workflows &amp; Continue online','Save repeatable work as versioned Python workflows with typed inputs, schedules, Watchers and Webhooks, with run logs and costs. Move any Mac chat to your company server with Continue online so work keeps running 24/7.',None),
   ('04 · Multi-Vendor','AgentBridge &amp; Cross-model /review','Connect the coding agents your team already runs (Claude Code, Codex, Cursor, Antigravity, Pi, or our own agent with any model). Run <code>/review</code> (&ldquo;Review with&hellip;&rdquo;) on any reply or Plan card to spin up an isolated fork on a different model, pick structured <code>Must fix</code>, <code>Risk</code>, or <code>Suggestion</code> findings, and send them back in one click.','/agentbridge/'),
@@ -30,9 +30,9 @@ def _parts(items):
 platform_body=f'''  <main id="main">
     <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">Platform &middot; How AgentWorks Works</p>
-        <h1>One governed network <span class="dim">for every team&rsquo;s AI agents.</span></h1>
-        <p class="lede">Bridge engineering&rsquo;s coding agents with product, QA, ops and business teams. Keep your existing tools and AI plans, collaborate in live shared chats, and keep company agents running 24/7 inside your own infrastructure.</p>
+        <p class="kicker">Platform &middot; Multiplayer AI &amp; Multiple CLIs</p>
+        <h1>Multiplayer AI across every CLI <span class="dim">and one unified team workspace.</span></h1>
+        <p class="lede">Start on day one by running Claude Code, Codex, Cursor, Antigravity, and Pi side by side &mdash; inside a unified team workspace where relevant skills, tools, shared memory, and teammates&rsquo; live agent context and decisions are ready the moment anyone joins.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
@@ -44,25 +44,25 @@ platform_body=f'''  <main id="main">
     <section class="pd-section pd-section-alt" id="how">
       <div class="wrap">
         <div class="pd-sec-head reveal">
-          <p class="kicker">Operating Model</p>
-          <h2>Share. Hand off. <span class="dim">Keep it running.</span></h2>
-          <p>Three capabilities turn individual AI subscriptions into a connected company system.</p>
+          <p class="kicker">Why Multiplayer AI</p>
+          <h2>One unified workspace. Deep shared context. <span class="dim">Faster handoffs.</span></h2>
+          <p>Turn individual CLI subscriptions into compounding team leverage without re-configuring every laptop or adding status meetings.</p>
         </div>
         <div class="pd-gap-grid reveal">
           <div class="pd-gap-col">
             <div class="pd-gap-num">01</div>
-            <h3>Share &amp; pair with exact control</h3>
-            <p>Share any working agent as Only me, Agent only, Full chat, or live multiplayer <b>Chat together</b> &mdash; while approvals, file boundaries and secrets stay strictly owner-only.</p>
+            <h3>Unified workspace &amp; live shared context</h3>
+            <p>Relevant skills, MCP tools, and Brain memory are already shared in the team workspace. When agents are shared (Agent only, Full chat, or live <b>Chat together</b>), teammates pull exact reasoning and past decisions straight from each other&rsquo;s sessions.</p>
           </div>
           <div class="pd-gap-col">
             <div class="pd-gap-num">02</div>
-            <h3>Hand work across departments</h3>
-            <p>Agents delegate work with structured status across laptops, terminals and servers. Engineering and business teams collaborate inside Jira, Slack, GitHub and Workspace without copy-pasting.</p>
+            <h3>Hand work across teams without waiting</h3>
+            <p>Agents delegate work with structured status across laptops, terminals and servers, while daily <b>Catch me up</b> digests and <b>Ask the team</b> give leaders visibility without status pings.</p>
           </div>
           <div class="pd-gap-col">
             <div class="pd-gap-num">03</div>
-            <h3>Keep company agents online 24/7</h3>
-            <p>Move a desktop session to your server with <b>Continue online</b>, publish shared company <b>Bots</b>, and automate repeatable work with versioned Python workflows, schedules and Watchers.</p>
+            <h3>Every CLI, controlled &amp; online 24/7</h3>
+            <p>Mix Claude Code, Codex, Cursor, Antigravity, and Pi with cross-model <code>/review</code>, spend caps and Process Monitor, then move chats to your server with <b>Continue online</b> and company <b>Bots</b>.</p>
           </div>
         </div>
       </div>
@@ -152,5 +152,5 @@ platform_body=f'''  <main id="main">
     </section>
   </main>
 '''
-pages['platform/index.html']=head('How AgentWorks Works - One Governed Network for Every Team\'s AI Agents','Bridge engineering coding agents with product, QA, sales, support and ops on one company network. Live Chat together, 24/7 company Bots, Python workflows, Brain and Vault on your servers.','/platform/',og='agentworks-product-og.jpg',extra_ld=ld(faq_ld(PLATFORM_FAQ),BC('How it works','/platform/')))+header('platform')+platform_body+footer()
-SITEMAP_EXTRA=globals().get('SITEMAP_EXTRA',[])+[('/platform/','2026-11-30')]
+pages['platform/index.html']=head('How AgentWorks Works - Multiplayer AI Across Multiple CLIs & Unified Team Workspaces','Run Claude Code, Codex, Cursor, Antigravity, and Pi side by side inside a unified team workspace with shared skills, tools, deep context and decisions from teammates\' agents, Catch me up digests, spend caps, and 24/7 company Bots on your servers.','/platform/',og='agentworks-product-og.jpg',extra_ld=ld(faq_ld(PLATFORM_FAQ),BC('How it works','/platform/')))+header('platform')+platform_body+footer()
+SITEMAP_EXTRA=globals().get('SITEMAP_EXTRA',[])+[('/platform/','2026-12-03')]
