@@ -1425,8 +1425,19 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .pd-kv-top { margin-top: 20px; }
 .pd-work-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 
+/* Walkthrough video grid (Precision Daylight) */
+.pd-video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.pd-video-card { background: var(--surface); border: 1px solid var(--line-2); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 14px; box-shadow: var(--shadow-card); }
+.pd-video-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.pd-video-tag { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+.pd-video-dur { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.pd-video-card h3 { margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; color: var(--text); }
+.pd-video-card p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text-2); }
+.pd-video-frame { border-radius: 12px; overflow: hidden; border: 1px solid var(--line-2); background: #141418; aspect-ratio: 16 / 9; }
+.pd-video-frame video { width: 100%; height: 100%; display: block; object-fit: cover; }
+
 @media (max-width: 960px) {
-  .pd-proof-strip, .pd-gap-grid, .pd-arch-grid, .pd-sec-matrix, .pd-work-grid { grid-template-columns: 1fr; }
+  .pd-proof-strip, .pd-gap-grid, .pd-arch-grid, .pd-sec-matrix, .pd-work-grid, .pd-video-grid { grid-template-columns: 1fr; }
   .pd-proof-cell, .pd-gap-col, .pd-sec-cell { border-right: 0; padding-left: 0; padding-right: 0; border-bottom: 1px solid var(--line); }
   .pd-proof-cell:not(:first-child), .pd-gap-col:not(:first-child) { padding-left: 0; }
   .pd-sec-cell:last-child { border-bottom: 0; }
