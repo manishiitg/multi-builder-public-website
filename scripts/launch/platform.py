@@ -56,8 +56,8 @@ platform_body=f'''  <main id="main">
             <h3>Multi-CLI Developer Walkthrough</h3>
             <p>Live walkthrough on a checkout repo: CLI switcher, cross-model <code>/review</code>, spend &amp; step limits, inline diff comments, live Preview, and Mobile Companion.</p>
             <div class="pd-video-frame">
-              <video controls playsinline preload="metadata" width="1920" height="1080" poster="/assets/video/agentworks-dev-walkthrough-poster.jpg" aria-label="AgentWorks Multi-CLI Developer Walkthrough video">
-                <source src="/assets/video/agentworks-dev-walkthrough.mp4" type="video/mp4">
+              <video controls playsinline preload="metadata" width="1920" height="1080" poster="/assets/video/agentworks-dev-walkthrough-poster.jpg?v=hf2" aria-label="AgentWorks Multi-CLI Developer Walkthrough video">
+                <source src="/assets/video/agentworks-dev-walkthrough.mp4?v=hf2" type="video/mp4">
               </video>
             </div>
           </article>
@@ -69,8 +69,8 @@ platform_body=f'''  <main id="main">
             <h3>Unified Team Workspace &amp; Shared Context</h3>
             <p>Shared skills, tools, Vault, and Brain ready on join, deep context from shared agents, cross-team handoffs to 24/7 Bots, and Catch me up digests.</p>
             <div class="pd-video-frame">
-              <video controls playsinline preload="metadata" width="1920" height="1080" poster="/assets/video/agentworks-teams-multiplayer-poster.jpg" aria-label="AgentWorks Multiplayer AI and Teams video">
-                <source src="/assets/video/agentworks-teams-multiplayer.mp4" type="video/mp4">
+              <video controls playsinline preload="metadata" width="1920" height="1080" poster="/assets/video/agentworks-teams-multiplayer-poster.jpg?v=hf2" aria-label="AgentWorks Multiplayer AI and Teams video">
+                <source src="/assets/video/agentworks-teams-multiplayer.mp4?v=hf2" type="video/mp4">
               </video>
             </div>
           </article>
