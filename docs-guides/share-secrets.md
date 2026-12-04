@@ -4,7 +4,6 @@
 
 Your API keys and passwords start with you: nobody else's agent can use them. Vault changes that in a controlled way. The value lives in one encrypted place, and you grant *use* of it to a group. Teammates pick it by name in their own projects. Their agents can use it; it is never shown to them in the app.
 
-*Vault is in early access. [See what Vault covers](https://agentworkshq.com/vault/).*
 
 ## The two halves
 
