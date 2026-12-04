@@ -237,7 +237,7 @@ function pageTemplate({ title, description, route, rawPath, kicker, crumbs, side
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(title)} - AgentWorks Docs</title>
 <meta name="description" content="${escapeHtml(description)}">
-<meta name="theme-color" content="#fbfbf9">
+<meta name="theme-color" content="#f4f1ea">
 <meta name="color-scheme" content="light">
 <meta name="application-name" content="AgentWorks">
 <meta property="og:title" content="${escapeHtml(title)} - AgentWorks Docs">
@@ -259,7 +259,7 @@ ${rawPath ? `<link rel="alternate" type="text/markdown" href="/docs-guides/${raw
 <link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="/assets/fonts/fonts.css?v=agentworks2">
 <link rel="stylesheet" href="/launch.css?v=${launchV}">
-<link rel="stylesheet" href="/site-header.css?v=3">
+<link rel="stylesheet" href="/site-header.css?v=4">
 <link rel="stylesheet" href="/docs.css?v=2">
 <script type="application/ld+json">${JSON.stringify(schema)}</script>
 </head>

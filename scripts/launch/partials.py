@@ -11,7 +11,7 @@ GH='https://github.com/manishiitg/agentworks'
 INSTALL='/download/'
 # The demo; its own sign-in screen shows the shared login (owner 2026-10-26).
 DEMO='https://demo.agentworkshq.com/'
-V='launch90'
+V='launch91'
 
 def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
     url='https://agentworkshq.com'+path
@@ -24,7 +24,7 @@ def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title}</title>
   <meta name="description" content="{desc}">
-  <meta name="theme-color" content="#f8f9fb">
+  <meta name="theme-color" content="#f4f1ea">
   <meta name="color-scheme" content="light">
   <meta name="application-name" content="AgentWorks">
   <meta property="og:title" content="{title}">

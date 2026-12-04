@@ -105,7 +105,7 @@ const pageExpectations = [
     file: 'index.html',
     route: '/index.html',
     title: 'AgentWorks - Multiplayer AI Across Every CLI and Team',
-    h1: 'Multiplayer AI for your company. Every CLI, one shared network.',
+    h1: 'AI was single-player. Now it’s multiplayer.',
     canonical: 'https://agentworkshq.com/',
     ogImage: 'assets/og/agentworks-home-og.jpg',
     allowTallSections: true

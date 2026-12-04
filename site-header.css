@@ -1,14 +1,15 @@
 /* The launch-site header, scoped to .site-header so it can sit on pages that use older styles (Docs). */
 .site-header {
-  --bg: #f8f9fb; --surface: #ffffff; --surface-2: #f4f6f9; --surface-3: #e8ecf2;
-  --line: rgba(15, 23, 42, 0.085); --line-2: rgba(15, 23, 42, 0.16);
-  --text: #0a0f1c; --text-2: #424d61; --muted: #6b768a;
-  --amber-soft: #f4f6f9; --amber-text: #0a0f1c;
-  --shadow-lg: 0 1px 2px rgba(10, 15, 28, 0.04), 0 24px 60px rgba(10, 15, 28, 0.1);
+  --bg: #f4f1ea; --surface: #fffdf8; --surface-2: #f7f3eb; --surface-3: #e9e3d6;
+  --line: rgba(24, 23, 21, 0.10); --line-2: rgba(24, 23, 21, 0.18);
+  --text: #181715; --text-2: #524e47; --muted: #78716c;
+  --amber-soft: #fde8e2; --amber-text: #c24124;
+  --terra: #e85d3f; --terra-hover: #d14c30;
+  --shadow-lg: 0 1px 2px rgba(24, 23, 21, 0.04), 0 24px 60px rgba(24, 23, 21, 0.12);
   --sans: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --gutter: 24px;
   position: sticky; top: 0; z-index: 40;
-  background: rgba(248, 249, 251, 0.88); backdrop-filter: saturate(160%) blur(16px); -webkit-backdrop-filter: saturate(160%) blur(16px);
+  background: rgba(244, 241, 234, 0.90); backdrop-filter: saturate(160%) blur(16px); -webkit-backdrop-filter: saturate(160%) blur(16px);
   border-bottom: 1px solid var(--line);
   font-family: var(--sans); font-size: 16px; line-height: 1.55; color: var(--text); -webkit-font-smoothing: antialiased;
 }
@@ -47,8 +48,8 @@
 .site-header .header-actions { display: flex; align-items: center; gap: 6px; }
 .site-header .link { font-size: 14.5px; text-decoration: none; color: var(--text-2); padding: 7px 10px; }
 .site-header .link:hover { color: var(--text); }
-.site-header .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 34px; padding: 0 12px; border-radius: 8px; border: 1px solid transparent; font-weight: 600; font-size: 14px; text-decoration: none; white-space: nowrap; cursor: pointer; background: var(--text); color: #fff; }
-.site-header .btn:hover { background: #2c2c34; color: #fff; }
+.site-header .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 0 14px; border-radius: 9px; border: 1px solid transparent; font-weight: 700; font-size: 14px; text-decoration: none; white-space: nowrap; cursor: pointer; background: var(--terra); color: #fff; box-shadow: 0 8px 18px -10px rgba(232, 93, 63, 0.65); }
+.site-header .btn:hover { background: var(--terra-hover); color: #fff; }
 .site-header .menu-toggle { display: none; margin-left: auto; width: 42px; height: 42px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface); cursor: pointer; padding: 0; }
 .site-header .menu-toggle span { display: block; width: 18px; height: 2px; margin: 4px auto; background: var(--text); border-radius: 2px; }
 .site-header .mobile-menu { display: none; }
