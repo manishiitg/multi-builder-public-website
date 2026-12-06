@@ -209,7 +209,7 @@ def footer():
   </div>
   <script src="/launch.js?v={V}"></script>
   <script src="/analytics.js?v=1"></script>
-  <script src="/x-pixel.js?v=1"></script>
+  <script src="/x-pixel.js?v=2"></script>
 </body>
 </html>
 '''

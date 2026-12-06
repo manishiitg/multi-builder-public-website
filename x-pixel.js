@@ -5,8 +5,8 @@
 (function () {
   var CONSENT_KEY = 'aw_ads_consent';
   var PROD_HOST = 'agentworkshq.com';
-  // Set by the owner after creating the 'Download' event in X Events Manager.
-  var X_DOWNLOAD_EVENT_ID = '';
+  // X Events Manager 'Download' conversion event ID.
+  var X_DOWNLOAD_EVENT_ID = 'tw-rlxx7-rm5sv';
   var pixelLoaded = false;
 
   function getConsent() {
