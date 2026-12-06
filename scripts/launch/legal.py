@@ -1,7 +1,7 @@
 # Legal pages: /privacy/, /terms/, /refunds/. Plain-language drafts; have them reviewed before taking payments.
 COMPANY='XTECH'
 CONTACT='manish@agentworkshq.com'
-UPDATED='29 November 2026'
+UPDATED='6 December 2026'
 from partials import PAYPAL_SUBSCRIBE
 BILLING_DATA=('payments are processed by PayPal. We receive your name, email and payment status, never your card or bank details.' if PAYPAL_SUBSCRIBE
   else 'payments are handled by our payment provider, which acts as merchant of record. We do not store card numbers.')
@@ -31,7 +31,7 @@ def _legal(title, intro, sections):
 
 PRIVACY=[
  ('Who we are', f'<p>AgentWorks is operated by {COMPANY}, a partnership firm registered in India ("we", "us"). This policy explains what personal data we handle when you visit agentworkshq.com, book a call with us, or use AgentWorks. Questions: <a href="mailto:{CONTACT}">{CONTACT}</a>.</p>'),
- ('The website', '<p>The website does not use advertising or tracking cookies and has no sign-up forms. To understand which pages are useful, we use PostHog (hosted in the US) and Cloudflare Web Analytics in cookieless mode: they record page views, clicks and general information such as browser, device, country and the page that referred you. Nothing is stored on your device, we do not record your screen, and we do not identify you. Visits are counted with a hash that changes daily, so we cannot follow you across days or sites. Our hosting provider processes standard request data (such as IP address and browser type) to serve and protect the site.</p>'),
+ ('The website', '<p>The website has no sign-up forms. Only if you click Accept on our cookie banner do we load X&rsquo;s (Twitter&rsquo;s) advertising pixel, which sets cookies so X can tell us when people who clicked our ads visit the site or copy the install command. Nothing from X loads before you accept, and you can change your choice at any time under <button type="button" class="footer-link-btn" data-aw-cookie-settings>Cookie settings</button>. To understand which pages are useful, we also use PostHog (hosted in the US) and Cloudflare Web Analytics in cookieless mode: they record page views, clicks and general information such as browser, device, country and the page that referred you. Nothing is stored on your device by those analytics, we do not record your screen, and we do not identify you. Visits are counted with a hash that changes daily, so we cannot follow you across days or sites. Our hosting provider processes standard request data (such as IP address and browser type) to serve and protect the site.</p>'),
  ('Booking a call', '<p>When you book a call, you do it through the appointment booking in Google Calendar, and Google receives the details you enter (such as your name and email) under its own privacy policy. We use those details only to prepare for and follow up on the call.</p>'),
  ('The AgentWorks app', '<p>If you run the AgentWorks app on your own computer or server, your workspace, files, secrets, login files and conversations stay on your machine. The app contains no analytics, telemetry or crash-reporting SDKs and sends nothing to agentworkshq.com (it contacts GitHub only to check for app updates and to load the public free-tools catalog without cookies or referrer).</p>'),
  ('Hosted AgentWorks', '''<p>When we host or operate AgentWorks for you, we process:</p>

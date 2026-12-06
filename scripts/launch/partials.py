@@ -11,7 +11,7 @@ GH='https://github.com/manishiitg/agentworks'
 INSTALL='/download/'
 # The demo; its own sign-in screen shows the shared login (owner 2026-10-26).
 DEMO='https://demo.agentworkshq.com/'
-V='launch93'
+V='launch94'
 
 def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
     url='https://agentworkshq.com'+path
@@ -195,13 +195,21 @@ def footer():
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 XTECH, India · Open source under the MIT License · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a></p>
+        <p>© 2026 XTECH, India · Open source under the MIT License · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a> · <button type="button" class="footer-link-btn" data-aw-cookie-settings>Cookie settings</button></p>
         <p>Runs on your own infrastructure · Works with the AI plans you already pay for.</p>
       </div>
     </div>
   </footer>
+  <div class="aw-consent" role="dialog" aria-label="Cookie settings" data-aw-consent hidden>
+    <p>We use an X (Twitter) ad cookie to see which ads bring people here. OK? <a href="/privacy/">Privacy policy</a></p>
+    <div class="aw-consent-actions">
+      <button type="button" class="aw-consent-btn" data-aw-consent-choice="yes">Accept</button>
+      <button type="button" class="aw-consent-btn" data-aw-consent-choice="no">No thanks</button>
+    </div>
+  </div>
   <script src="/launch.js?v={V}"></script>
   <script src="/analytics.js?v=1"></script>
+  <script src="/x-pixel.js?v=1"></script>
 </body>
 </html>
 '''

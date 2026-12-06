@@ -12,6 +12,7 @@ cp 404.html dist/
 cp launch.css dist/
 cp launch.js dist/
 cp analytics.js dist/
+cp x-pixel.js dist/
 cp site-header.css dist/
 cp site-header.js dist/
 cp docs.css dist/
