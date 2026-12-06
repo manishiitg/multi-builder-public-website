@@ -53,7 +53,15 @@
           "name": "Is it only for engineering teams?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Engineering and business teams share the same company network. Developers keep multi-repo worktrees, pull requests, terminals and their coding CLIs; sales, support, finance, QA, ops and product work in plain chat, Slack and WhatsApp."
+            "text": "No. PMs, QA, Ops, GTM, Sales, support, finance, and engineering share the same company network. Everyone builds tools, pages, and workflows safely with shared company rules, Vault secrets, and 1-click Team Commands—while developers keep multi-repo worktrees, pull requests, terminals and their coding CLIs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can non-dev teams build and deploy safely without creating shadow IT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Team › Kit ('How this team builds & ships'), your company encodes rules once in TEAM_INSTRUCTIONS.md, shares approved MCP tools and Vault secrets so non-devs never handle raw cloud or CI keys, adds 1-click Team Commands for checking policies or shipping without git or YAML, and runs an always-on online Review & Deploy agent that deploys through your real CI/CD (Jenkins, GitHub Actions, Vercel, AWS, CRM) and sends Needs-you approval cards to leads before production."
           }
         },
         {
@@ -276,7 +284,39 @@
       </div>
     </section>
 
-    <section class="pd-section pd-section-alt" id="parts">
+    <section class="pd-section pd-section-alt" id="build-and-ship">
+      <div class="wrap">
+        <div class="pd-sec-head reveal">
+          <p class="kicker">Whole-Org Building &amp; Safe Deploys</p>
+          <h2>Everyone builds with AI now. <span class="dim">Ship safely through your real pipelines.</span></h2>
+          <p>PMs, QA, Ops, GTM, and Sales build real tools, pages, and workflows alongside developers&mdash;following company policies and deploying through Jenkins, GitHub Actions, Vercel, AWS, or your CRM without shadow IT or waiting on DevOps.</p>
+        </div>
+        <div class="pd-sec-matrix reveal">
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">01 &middot; Company Rules</div>
+            <h3>Written once, followed by every agent</h3>
+            <p>Encode security policies, review checklists, and best practices once in <code>TEAM_INSTRUCTIONS.md</code>. Every teammate&rsquo;s agent inherits and follows them automatically on join.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">02 &middot; Shared Tools &amp; Vault</div>
+            <h3>Approved MCP tools &amp; secrets&mdash;no raw keys</h3>
+            <p>Share approved company MCP tools, skills, and Vault secrets across teams. Key values stay encrypted in Vault and inject at run time so non-dev teammates never handle raw cloud or CI keys.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">03 &middot; Online Review &amp; Deploy Agent</div>
+            <h3>Checks policies &amp; runs your real CI/CD</h3>
+            <p>An always-on server agent reviews work against company rules, deploys through your real pipeline (Jenkins, GitHub Actions, Vercel, AWS, CRM), and pings leads via <strong>Needs-you</strong> cards whenever human approval is needed before production.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">04 &middot; 1-Click Team Shortcuts</div>
+            <h3>Check policies or ship without git or YAML</h3>
+            <p>Team Commands in Team &rsaquo; Kit give PMs, QA, Ops, GTM, and Sales 1-click shortcuts to run policy checks, previews, or safe deploys&mdash;no terminal, YAML, or Jenkins setup to learn.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pd-section" id="parts">
       <div class="wrap">
         <div class="pd-sec-head reveal">
           <p class="kicker">Architecture</p>
@@ -285,8 +325,8 @@
         <div class="pd-sec-matrix reveal">
           <div class="pd-sec-cell">
             <div class="pd-sec-label">01 · Multiplayer AI</div>
-            <h3>Unified Team Workspace &amp; Shared Context</h3>
-            <p>One workspace per team where relevant skills, MCP tools, Vault access, and shared Brain memory are already configured and ready when teammates join. Share any working agent as Only me, Agent only, Full chat, or live <b>Chat together</b> so teammates pull in-depth context, reasoning and past decisions straight from each other&rsquo;s sessions, with daily <b>Catch me up</b> digests and <b>Ask the team</b> while approvals and secrets stay owner-only.</p>
+            <h3>Unified Team Workspace &amp; Safe Shipping</h3>
+            <p>One workspace per team where company rules (<code>TEAM_INSTRUCTIONS.md</code>), skills, 1-click Team Commands, MCP tools, Vault access, and shared Brain memory are ready on join. Share any working agent (Only me, Agent only, Full chat, live <b>Chat together</b>), ship safely through your real CI/CD via an online Review &amp; Deploy agent with <code>Needs you</code> approvals, and stay aligned via <b>Catch me up</b> and <b>Ask the team</b>.</p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">02 · Always-On</div>
@@ -327,7 +367,7 @@
       </div>
     </section>
 
-    <section class="pd-section" id="readiness">
+    <section class="pd-section pd-section-alt" id="readiness">
       <div class="wrap">
         <div class="pd-sec-head reveal">
           <p class="kicker">Enterprise Readiness</p>
@@ -366,7 +406,8 @@
         </div>
         <div class="faq reveal">
           <details open><summary>Do we have to replace Jira, Notion or Slack?</summary><p>No. Your tools stay where they are. Agents work inside them through MCP servers, Slack, WhatsApp, Gmail/Google Workspace and a real browser (logged-in Chrome over CDP or headless), connected once in the Team kit.</p></details>
-          <details><summary>Is it only for engineering teams?</summary><p>No. Engineering and business teams share the same company network. Developers keep multi-repo worktrees, pull requests, terminals and their coding CLIs; sales, support, finance, QA, ops and product work in plain chat, Slack and WhatsApp.</p></details>
+          <details><summary>Is it only for engineering teams?</summary><p>No. PMs, QA, Ops, GTM, Sales, support, finance, and engineering share the same company network. Everyone builds tools, pages, and workflows safely with shared company rules, Vault secrets, and 1-click Team Commands—while developers keep multi-repo worktrees, pull requests, terminals and their coding CLIs.</p></details>
+          <details><summary>How can non-dev teams build and deploy safely without creating shadow IT?</summary><p>In Team › Kit (&#x27;How this team builds &amp; ships&#x27;), your company encodes rules once in TEAM_INSTRUCTIONS.md, shares approved MCP tools and Vault secrets so non-devs never handle raw cloud or CI keys, adds 1-click Team Commands for checking policies or shipping without git or YAML, and runs an always-on online Review &amp; Deploy agent that deploys through your real CI/CD (Jenkins, GitHub Actions, Vercel, AWS, CRM) and sends Needs-you approval cards to leads before production.</p></details>
           <details><summary>Which AI tools and models does it support?</summary><p>Claude Code, Codex, Cursor, Antigravity, Pi, Claude Cowork and our own agent with any model (OpenAI, Anthropic, Gemini, open or self-hosted models). Manage personal, company and Mac AI accounts in one place with /limits quota bars, one-click account switching, and cross-model /review.</p></details>
           <details><summary>Can one AI model review another model&#x27;s plan or reply?</summary><p>Yes. Run /review or click Review with… on any reply or Plan card. AgentWorks opens an isolated fork on a different connected model (for example Codex auditing Claude&#x27;s plan or vice versa), returns selectable Must fix, Risk and Suggestion findings, and sends the ones you pick back to the chat in one click.</p></details>
           <details><summary>How do we prevent runaway turns and monitor parallel agents?</summary><p>Set a per-message dollar or step limit (via the Mode menu or keyboard shortcut) so runaway loops pause automatically, and open the top-bar Agent Process Monitor (running · waiting) to see live step text, turn counts, cost, stuck-loop alerts and one-click Stop across every parallel agent.</p></details>
