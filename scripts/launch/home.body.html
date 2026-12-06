@@ -530,7 +530,7 @@
           <div class="pd-sec-cell">
             <div class="pd-sec-label">03 &middot; Workspace Boundaries</div>
             <h3>Isolated execution per project</h3>
-            <p>File and command boundaries are enforced at the operating-system level rather than relying on prompts, keeping unrelated repositories and sensitive folders out of reach.</p>
+            <p>On Linux servers, Landlock limits each agent to the folders its project is granted, keeping unrelated repos out of reach. On macOS, <code>sandbox-exec</code> protects AgentWorks&rsquo; own data folders and blocks app scripting (<code>open</code>, <code>osascript</code>, Apple Events) while leaving the rest of your home folder reachable.</p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">04 &middot; Zero Lock-In</div>

@@ -92,7 +92,7 @@
           "name": "How are coding agents kept safe on our repos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Every agent runs inside an OS-level sandbox (macOS sandbox-exec or Linux Landlock/namespaces) with FolderGuard folder limits. Repo worktree setup commands run only after a person approves their exact text."
+            "text": "On Linux servers, Landlock/namespaces limit each agent to the folders its project is granted. On macOS, sandbox-exec protects AgentWorks' own data folders and blocks app scripting (open, osascript, Apple Events) while leaving the rest of your home folder reachable. Repo worktree setup commands run only after a person approves their exact text."
           }
         },
         {
@@ -271,7 +271,7 @@
         <div class="faq">
           <details open><summary>Will it merge code on its own?</summary><p>No. One-click Watch &amp; fix PRs fixes failing checks, conflicts and review comments until the PR is merge-ready, then stops. You can also batch inline diff comments across Changes &amp; PR diffs and send them in one turn, or run cross-model /review on any plan or reply. Merging always stays with your engineers.</p></details>
           <details><summary>How do we monitor parallel agents and cap runaway loops?</summary><p>The top-bar Agent Process Monitor tracks every parallel agent (running · waiting, live step text, turn count, cost, stuck-loop alerts and one-click Stop). Set per-message dollar or step limits to pause runaway turns automatically, use /limits to inspect quota bars and switch accounts in one click, and approve local Mac agents from your phone with Mobile Companion—no cloud sandbox needed.</p></details>
-          <details><summary>How are coding agents kept safe on our repos?</summary><p>Every agent runs inside an OS-level sandbox (macOS sandbox-exec or Linux Landlock/namespaces) with FolderGuard folder limits. Repo worktree setup commands run only after a person approves their exact text.</p></details>
+          <details><summary>How are coding agents kept safe on our repos?</summary><p>On Linux servers, Landlock/namespaces limit each agent to the folders its project is granted. On macOS, sandbox-exec protects AgentWorks&#x27; own data folders and blocks app scripting (open, osascript, Apple Events) while leaving the rest of your home folder reachable. Repo worktree setup commands run only after a person approves their exact text.</p></details>
           <details><summary>Do only engineers use it?</summary><p>No. QA hands a bug to the developer&#x27;s agent, PMs and delivery leads ask what shipped without pinging anyone, and teammates can pair live in Chat together. Engineers keep their own CLIs (Claude Code, Codex, Cursor, Antigravity, Pi), worktrees and terminals.</p></details>
         </div>
       </div>
