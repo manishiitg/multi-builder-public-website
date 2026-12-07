@@ -14,13 +14,13 @@
   <meta property="og:site_name" content="AgentWorks">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
-  <meta property="og:image" content="https://agentworkshq.com/assets/product/agentworks-coding-cli-1440.webp">
+  <meta property="og:image" content="https://agentworkshq.com/assets/video/agentworks-teams-multiplayer-poster.jpg">
   <meta property="og:image:width" content="1600">
   <meta property="og:image:height" content="900">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="How a team can share Claude Code, Codex and Cursor sessions instead of working on isolated laptops - AgentWorks Blog">
   <meta name="twitter:description" content="Connect Claude Code, Codex and Cursor to one team network, choose what each session shares, and let teammates and their agents pull context without interrupting the person doing the work.">
-  <meta name="twitter:image" content="https://agentworkshq.com/assets/product/agentworks-coding-cli-1440.webp">
+  <meta name="twitter:image" content="https://agentworkshq.com/assets/video/agentworks-teams-multiplayer-poster.jpg">
   <meta name="twitter:creator" content="@manish_iitg">
   <link rel="canonical" href="https://agentworkshq.com/blog/share-claude-code-codex-cursor-sessions-team/">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
@@ -39,7 +39,7 @@
   "@graph": [
     {
       "@type": "BlogPosting",
-      "image": "https://agentworkshq.com/assets/product/agentworks-coding-cli-1440.webp",
+      "image": "https://agentworkshq.com/assets/video/agentworks-teams-multiplayer-poster.jpg",
       "headline": "How a team can share Claude Code, Codex and Cursor sessions instead of working on isolated laptops",
       "description": "Connect Claude Code, Codex and Cursor to one team network, choose what each session shares, and let teammates and their agents pull context without interrupting the person doing the work.",
       "datePublished": "2026-12-07",
@@ -135,30 +135,56 @@
         <p class="kicker"><a href="/blog/">Blog</a> · Explainer · <time datetime="2026-12-07">7 December 2026</time></p>
         <h1>How a team can share Claude Code, Codex and Cursor sessions instead of working on isolated laptops</h1>
         <p class="lede">Connect Claude Code, Codex and Cursor to one team network, choose what each session shares, and let teammates and their agents pull context without interrupting the person doing the work.</p>
-        <figure class="post-cover"><img src="/assets/product/agentworks-coding-cli-1440.webp" alt="" width="1440" height="809" fetchpriority="high"></figure>
+        <figure class="post-cover"><img src="/assets/video/agentworks-teams-multiplayer-poster.jpg" alt="" width="1920" height="1080" fetchpriority="high"></figure>
       </div>
     </section>
     <section class="section-tight post-body">
       <div class="wrap">
         <article class="prose">
-<p>Priya's Claude Code session has the reason the checkout change was made. Sam's Codex session needs it, but it sits on Priya's laptop. <em>(Illustrative example.)</em></p>
-<p>The fix is a shared layer for your coding agents, not another status meeting.</p>
-<h2>1. Connect every CLI to one team network</h2>
-<figure><img src="/assets/product/multi-cli-management-demo-poster.jpg" alt="AgentWorks Connect a Coding CLI screen detecting Claude Code, Codex CLI, Cursor CLI and Pi on a Mac" width="1200" height="720" loading="lazy" decoding="async"><figcaption>Real AgentWorks screen: installed coding CLIs are detected and connected.</figcaption></figure>
+<p>To share Claude Code, Codex, and Cursor sessions across a team instead of leaving context trapped on isolated laptops, connect each developer's coding CLI to a shared team network with per-session sharing controls. <strong>AgentWorks</strong> (open source, MIT) does this with <a href="/agentbridge/">AgentBridge</a>: it reads native CLI sessions, lets owners pick what each session shares, and lets teammates and their agents pull context, pair live, or continue work online without switching tools.</p>
+<p><em>(Illustrative example: Priya's Claude Code session holds why a checkout tax rule changed; Sam's Codex agent pulls that decision directly without pinging Priya.)</em></p>
+<h2>Connect Claude Code, Codex, and Cursor to one team network</h2>
+<figure><img src="/assets/blog/share-claude-code-codex-cursor-sessions-team/connect.webp" alt="Diagram: Claude Code, Codex, Cursor, Antigravity and Pi connect through AgentBridge to one team network that teammates and their agents use" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Illustrative diagram: every coding CLI connects to the same team network.</figcaption></figure>
 <p>AgentBridge connects Claude Code, Codex, Cursor, Antigravity and Pi onto one team network. It reads the native sessions each CLI already keeps, and <code>agentworks attach</code> brings a running one in.</p>
 <p>Your team keeps using the tools it prefers.</p>
-<h2>2. Choose what each session shares, then pull context</h2>
-<figure><img src="/assets/video/agentworks-teams-multiplayer-poster.jpg" alt="AgentWorks Teams view showing the four sharing modes: Only me, Agent only, Full chat and Chat together, and an agent pulling context from a shared session" width="1920" height="1080" loading="lazy" decoding="async"><figcaption>Real AgentWorks Teams view with labelled sample data: the owner picks how much a session shares, and teammates' agents pull context from it.</figcaption></figure>
+<h2>Choose what each session shares and pull context</h2>
+<figure><video src="/assets/video/agentworks-teams-multiplayer.mp4" autoplay muted loop playsinline width="1600" height="900" aria-label="Walkthrough video: a teammate's agent pulls context and decisions from another shared agent session"></video><figcaption>Walkthrough diagram (illustrative example): owners pick how much a session shares, and teammates' agents pull context without interrupting them.</figcaption></figure>
 <p>Each session has four modes: Only me, Agent only, Full chat, and Chat together for live pairing. Teammates and their agents pull context and decisions without interrupting the owner, while approvals, Vault secrets and settings stay owner-only.</p>
-<p>Catch me up summarizes what happened, Ask the team puts a question to the people who know, and <code>ask</code>, <code>queue</code> and <code>send</code> hand work from one CLI to another.</p>
-<h2>3. Get a second opinion from another model</h2>
+<p>Daily Catch me up digests summarize what happened across the team, Ask the team answers questions from shared work without interrupting anyone, and ask, queue and send hand tasks from one CLI to another.</p>
+<h2>Run cross-model /review and share skills once</h2>
 <figure><img src="/assets/video/agentworks-dev-walkthrough-poster.jpg" alt="AgentWorks cross-model review: a second opinion from another model in one click" width="1920" height="1080" loading="lazy" decoding="async"><figcaption>Real AgentWorks walkthrough: one model reviews work started by another.</figcaption></figure>
-<p>Because every CLI is on the same network, one model can review what another started. It is a second opinion, not a replacement for your own review.</p>
+<p>Run cross-model <code>/review</code> ("Review with…") to audit any reply or plan in a fresh fork on another connected CLI or model, pick the <code>Must fix</code>, <code>Risk</code>, or <code>Suggestion</code> findings you want, and send them back in one click.</p>
 <p>Teach a skill once in the shared Team kit or Brain, and every teammate's agent inherits it.</p>
-<h2>Start with two people and two sessions</h2>
-<figure><img src="/assets/product/agentworks-coding-cli-1440.webp" alt="AgentWorks Model Library listing Claude Code, OpenAI Codex CLI, Cursor CLI and Pi CLI as ready" width="1440" height="809" loading="lazy" decoding="async"><figcaption>Real AgentWorks Model Library: the CLIs your team already uses, in one place.</figcaption></figure>
-<p>AgentWorks is MIT open source. Self-host it free on Mac or Linux, or ask about the four-week done-with-you rollout.</p>
-<p><a href="https://demo.agentworkshq.com/">Try it in the demo</a> · <a href="/agentbridge/">Explore AgentBridge</a></p>
+<h2>Frequently asked questions</h2>
+<figure><img src="/assets/blog/share-claude-code-codex-cursor-sessions-team/faq.webp" alt="Diagram: a local session moves with Continue online to a self-hosted Linux server and keeps running 24/7" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Illustrative diagram: Continue online moves a local session to your own Linux Team server.</figcaption></figure>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Do teammates have to switch from Claude Code, Codex, or Cursor?</td>
+<td>No. They keep their own CLI and subscription; AgentBridge connects native sessions and terminal chats via <code>agentworks attach</code>.</td>
+</tr>
+<tr>
+<td>Can teammates see private chats or secrets?</td>
+<td>No. Every session starts as <code>Only me</code>; approvals, Vault secrets and settings stay owner-only.</td>
+</tr>
+<tr>
+<td>What happens when a laptop closes?</td>
+<td>Continue online moves a local session, git branch and files onto your own Linux server, so it runs 24/7.</td>
+</tr>
+<tr>
+<td>Does this require a vendor cloud?</td>
+<td>No. It's MIT open source: run locally on Mac and self-host the Team server on Ubuntu/Debian Linux.</td>
+</tr>
+</tbody>
+</table>
+<p>Install the Mac app (Apple Silicon or Intel) or self-host the Team server free on Ubuntu/Debian Linux with one command — or book a four-week done-with-you rollout. Continue online moves a local session and branch to your own Linux Team server, so work keeps running 24/7 after the laptop closes.<br />
+<a href="https://demo.agentworkshq.com/">Try it in the demo</a> · <a href="/download/">Download</a> · <a href="/agentbridge/">Explore AgentBridge</a></p>
         </article>
       </div>
     </section>
