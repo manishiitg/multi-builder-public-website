@@ -445,8 +445,19 @@ const marketingRoutes = [
   { route: '/brain/', changefreq: 'monthly', priority: '0.8' },
   { route: '/download/', changefreq: 'monthly', priority: '0.8' },
   { route: '/agentbridge/', changefreq: 'monthly', priority: '0.6' },
+  { route: '/harness-engineering/', changefreq: 'monthly', priority: '0.6' },
+  { route: '/blog/', changefreq: 'weekly', priority: '0.7' },
   { route: '/docs/', changefreq: 'weekly', priority: '0.8' }
 ];
+// Published blog posts (blog-posts/<slug>.md without "draft: true") are built by scripts/launch/blog.py.
+const blogPostsDir = path.join(root, 'blog-posts');
+if (fs.existsSync(blogPostsDir)) {
+  for (const file of fs.readdirSync(blogPostsDir).filter(name => name.endsWith('.md')).sort()) {
+    const header = fs.readFileSync(path.join(blogPostsDir, file), 'utf8').split(/\n\s*\n/)[0];
+    if (/^draft:\s*true\s*$/mi.test(header)) continue;
+    marketingRoutes.push({ route: `/blog/${file.replace(/\.md$/, '')}/`, changefreq: 'monthly', priority: '0.6' });
+  }
+}
 const docRoutes = renderedGuides.map(guide => ({ route: guide.route, changefreq: 'monthly', priority: '0.7' }));
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), sitemapXml([...marketingRoutes, ...docRoutes]));
 
