@@ -4,7 +4,7 @@ INSTALL_CMD='curl -fsSL https://agentworkshq.com/install.sh | bash'
 NPX_CMD='npx --yes @manishiitg/agentworks'
 SERVER_CMD='curl -fsSL https://raw.githubusercontent.com/manishiitg/agentworks/main/deploy/server/install.sh | sudo bash'
 FAQ_DOWNLOAD=[
- ("Is AgentWorks free to download and self-host?","Yes. AgentWorks is open source under the MIT License. You can install the Mac app or self-host the Team server on your own Linux machine for free, using the AI plans you already pay for."),
+ ("Is AgentWorks a free, open-source platform my team can self-host?","Yes. AgentWorks is an open-source team AI workspace under the MIT License. You can install the Mac app or self-host the Team server on your own Linux machine for free, using the AI plans you already pay for. If you want help, we also offer a four-week done-with-you rollout."),
  ("Does the app send telemetry or analytics home?","No. AgentWorks has zero app telemetry—no tracking or crash-reporting SDKs, and nothing is sent to agentworkshq.com. The desktop app only checks GitHub for new releases, and your login files stay on your machine unless you explicitly move them to your own server."),
  ("Why install from Terminal instead of a browser download link?","The macOS build is not notarized by Apple yet, so macOS Gatekeeper flags copies downloaded in a browser. Installing with curl (or npx) avoids the flag, and you can inspect the script before running it. Notarization is on the roadmap."),
  ("Does it work on Intel Macs, Linux, or Windows?","The Mac app supports both Apple Silicon (arm64) and Intel (x64) Macs. For teams or other machines, install the AgentWorks server on any Ubuntu or Debian x86_64 Linux VM with one command and open it from any browser. A native Windows app is not available yet."),
