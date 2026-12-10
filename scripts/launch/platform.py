@@ -18,7 +18,7 @@ PLATFORM_FAQ=[
   ("Can one AI model review another model's plan or reply?","Yes. Run /review or click Review with… on any reply or Plan card. AgentWorks opens an isolated fork on a different connected model (for example Codex auditing Claude's plan or vice versa), returns selectable Must fix, Risk and Suggestion findings, and sends the ones you pick back to the chat in one click."),
   ("How do we prevent runaway turns and monitor parallel agents?","Set a per-message dollar or step limit (via the Mode menu or keyboard shortcut) so runaway loops pause automatically, and open the top-bar Agent Process Monitor (running · waiting) to see live step text, turn counts, cost, stuck-loop alerts and one-click Stop across every parallel agent."),
   ("Can I approve local Mac agents from my phone without a cloud sandbox?","Yes. Mobile Companion connects directly to your local Mac agents (and joined Team members' own Mac agents) with a cross-project Needs you inbox, Active runs, Chat, Changes diff view, recently finished turns and Web Push notifications."),
-  ("How does AgentWorks handle security and data residency?","AgentWorks runs inside your own VPC or on-premise servers. Workspace boundaries are enforced at the operating-system level, secrets stay inside Vault across four scopes, and the app runs with zero external telemetry. Full details are on our Vault & Security page."),
+  ("How does AgentWorks handle security and data residency?","AgentWorks runs inside your own VPC or on-premise servers. Workspace boundaries are enforced at the operating-system level, secrets stay inside Vault across four scopes, and there is no analytics or tracking in the app. Full details are on our Vault & Security page."),
   ("Can we self-host it ourselves?","Yes. AgentWorks is open source under the MIT License. Install the Mac app (Apple Silicon or Intel) or stand up a company Linux server with one command. We also offer a four-week done-with-you rollout for your first team."),
   ("Can an agent send something or merge code on its own?","Not unless you allow it. Outward emails, messages, payments and pull-request merges wait for a person by default. Watch & fix PRs makes a PR merge-ready, then stops for a human to merge."),
 ]
@@ -186,7 +186,7 @@ platform_body=f'''  <main id="main">
           <div class="pd-sec-cell">
             <div class="pd-sec-label">03 &middot; Security &amp; Privacy</div>
             <h3>Isolated execution on your servers</h3>
-            <p>Runs inside your own VPC or on-prem servers with OS-level workspace boundaries, scoped Vault secrets, and zero external app telemetry. <a href="/vault/">Read security architecture &rarr;</a></p>
+            <p>Runs inside your own VPC or on-prem servers with OS-level workspace boundaries, scoped Vault secrets, and no analytics or tracking in the app. <a href="/vault/">Read security architecture &rarr;</a></p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">04 &middot; Ownership</div>

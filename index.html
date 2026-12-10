@@ -147,7 +147,7 @@
           "name": "How do you handle security and privacy?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On Linux servers, Landlock/namespaces limit each agent to the folders its project is granted. On macOS, sandbox-exec protects AgentWorks' own data folders and blocks app scripting (open, osascript, Apple Events) while leaving the rest of your home folder reachable. Tool access is scoped per project on both, secrets live in Vault (Personal, Team, Project or Company), and the app has zero telemetry—nothing is sent to agentworkshq.com."
+            "text": "On Linux servers, Landlock/namespaces limit each agent to the folders its project is granted. On macOS, sandbox-exec protects AgentWorks' own data folders and blocks app scripting (open, osascript, Apple Events) while leaving the rest of your home folder reachable. Tool access is scoped per project on both, secrets live in Vault (Personal, Team, Project or Company), and there is no analytics or tracking in the app—nothing is sent to agentworkshq.com."
           }
         },
         {
@@ -747,7 +747,7 @@
           <div class="pd-sec-cell">
             <div class="pd-sec-label">01 &middot; Data Ownership</div>
             <h3>Everything stays inside your servers</h3>
-            <p>Deploy inside your own cloud VPC or on-premise servers. Company files, chats, and credentials never pass through AgentWorks servers, with no external tracking or app telemetry.</p>
+            <p>Deploy inside your own cloud VPC or on-premise servers. Company files, chats, and credentials never pass through AgentWorks servers, with no analytics or tracking in the app.</p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">02 &middot; Credential Isolation</div>
@@ -828,7 +828,7 @@
           <details><summary>How do we stop runaway agent loops and control spend?</summary><p>Set a per-message dollar or step limit so runaway turns pause automatically, check tightest quota bars and switch accounts in one click with /limits, and watch all parallel agents live in the Agent Process Monitor with cost, turn count, stuck-loop alerts, and one-click Stop.</p></details>
           <details><summary>Can I monitor and approve local Mac agents from my phone?</summary><p>Yes. Mobile Companion connects directly to your local Mac agents (as well as server agents) without needing a cloud sandbox. Review your cross-project Needs you inbox, inspect code diffs, see recently finished turns, and get Web Push notifications from your phone.</p></details>
           <details><summary>How does sharing an agent work?</summary><p>Each agent has four clear modes: Only me, Agent only (teammates and their agents pull context, answers and decisions from it without seeing your history), Full chat (teammates read history and fork from your live context), or Chat together (live multiplayer pairing in the same chat). Daily Catch me up digests and Ask the team give everyone visibility without status meetings, while approvals, Vault secrets and settings stay owner-only.</p></details>
-          <details><summary>How do you handle security and privacy?</summary><p>On Linux servers, Landlock/namespaces limit each agent to the folders its project is granted. On macOS, sandbox-exec protects AgentWorks&#x27; own data folders and blocks app scripting (open, osascript, Apple Events) while leaving the rest of your home folder reachable. Tool access is scoped per project on both, secrets live in Vault (Personal, Team, Project or Company), and the app has zero telemetry—nothing is sent to agentworkshq.com.</p></details>
+          <details><summary>How do you handle security and privacy?</summary><p>On Linux servers, Landlock/namespaces limit each agent to the folders its project is granted. On macOS, sandbox-exec protects AgentWorks&#x27; own data folders and blocks app scripting (open, osascript, Apple Events) while leaving the rest of your home folder reachable. Tool access is scoped per project on both, secrets live in Vault (Personal, Team, Project or Company), and there is no analytics or tracking in the app—nothing is sent to agentworkshq.com.</p></details>
           <details><summary>Can we self-host it for free?</summary><p>Yes. AgentWorks is open source under the MIT License. Install the Mac app (Apple Silicon or Intel) or set up your own Linux server with one command. If you want us to set up your first team and connect your tools with you in four weeks, book a call.</p></details>
           <details><summary>Can an agent send something without approval?</summary><p>Not unless you allow it. Outward emails, messages, payments and pull-request merges wait for a person by default. You can raise limits per agent once you trust it.</p></details>
         </div>

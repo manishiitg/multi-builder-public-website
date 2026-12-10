@@ -101,7 +101,7 @@
           "name": "How does AgentWorks handle security and data residency?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AgentWorks runs inside your own VPC or on-premise servers. Workspace boundaries are enforced at the operating-system level, secrets stay inside Vault across four scopes, and the app runs with zero external telemetry. Full details are on our Vault & Security page."
+            "text": "AgentWorks runs inside your own VPC or on-premise servers. Workspace boundaries are enforced at the operating-system level, secrets stay inside Vault across four scopes, and there is no analytics or tracking in the app. Full details are on our Vault & Security page."
           }
         },
         {
@@ -387,7 +387,7 @@
           <div class="pd-sec-cell">
             <div class="pd-sec-label">03 &middot; Security &amp; Privacy</div>
             <h3>Isolated execution on your servers</h3>
-            <p>Runs inside your own VPC or on-prem servers with OS-level workspace boundaries, scoped Vault secrets, and zero external app telemetry. <a href="/vault/">Read security architecture &rarr;</a></p>
+            <p>Runs inside your own VPC or on-prem servers with OS-level workspace boundaries, scoped Vault secrets, and no analytics or tracking in the app. <a href="/vault/">Read security architecture &rarr;</a></p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">04 &middot; Ownership</div>
@@ -412,7 +412,7 @@
           <details><summary>Can one AI model review another model&#x27;s plan or reply?</summary><p>Yes. Run /review or click Review with… on any reply or Plan card. AgentWorks opens an isolated fork on a different connected model (for example Codex auditing Claude&#x27;s plan or vice versa), returns selectable Must fix, Risk and Suggestion findings, and sends the ones you pick back to the chat in one click.</p></details>
           <details><summary>How do we prevent runaway turns and monitor parallel agents?</summary><p>Set a per-message dollar or step limit (via the Mode menu or keyboard shortcut) so runaway loops pause automatically, and open the top-bar Agent Process Monitor (running · waiting) to see live step text, turn counts, cost, stuck-loop alerts and one-click Stop across every parallel agent.</p></details>
           <details><summary>Can I approve local Mac agents from my phone without a cloud sandbox?</summary><p>Yes. Mobile Companion connects directly to your local Mac agents (and joined Team members&#x27; own Mac agents) with a cross-project Needs you inbox, Active runs, Chat, Changes diff view, recently finished turns and Web Push notifications.</p></details>
-          <details><summary>How does AgentWorks handle security and data residency?</summary><p>AgentWorks runs inside your own VPC or on-premise servers. Workspace boundaries are enforced at the operating-system level, secrets stay inside Vault across four scopes, and the app runs with zero external telemetry. Full details are on our Vault &amp; Security page.</p></details>
+          <details><summary>How does AgentWorks handle security and data residency?</summary><p>AgentWorks runs inside your own VPC or on-premise servers. Workspace boundaries are enforced at the operating-system level, secrets stay inside Vault across four scopes, and there is no analytics or tracking in the app. Full details are on our Vault &amp; Security page.</p></details>
           <details><summary>Can we self-host it ourselves?</summary><p>Yes. AgentWorks is open source under the MIT License. Install the Mac app (Apple Silicon or Intel) or stand up a company Linux server with one command. We also offer a four-week done-with-you rollout for your first team.</p></details>
           <details><summary>Can an agent send something or merge code on its own?</summary><p>Not unless you allow it. Outward emails, messages, payments and pull-request merges wait for a person by default. Watch &amp; fix PRs makes a PR merge-ready, then stops for a human to merge.</p></details>
         </div>
