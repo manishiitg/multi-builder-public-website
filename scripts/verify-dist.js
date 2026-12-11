@@ -508,9 +508,8 @@ function assertDeployPayload() {
   }
 
   const sizeBytes = listFiles(dist).reduce((sum, file) => sum + fs.statSync(file).size, 0);
-  // 40 MiB: includes the product demo plus the guide walkthrough videos
-  // (/assets/video/guides, ~13 MB total, preload="none" so they never add page weight).
-  const maxBytes = 40 * 1024 * 1024;
+  // 50 MiB: includes product walkthrough videos, guide videos (preload="none"), and blog diagrams.
+  const maxBytes = 50 * 1024 * 1024;
   if (sizeBytes > maxBytes) fail(`dist payload too large: ${Math.round(sizeBytes / 1024)} KiB`);
 }
 
