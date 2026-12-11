@@ -5,6 +5,13 @@
     <link>https://agentworkshq.com/blog/</link>
     <description>Explainers and guides on running a company with AI agents.</description>
     <item>
+      <title>A self-hosted AI agent platform where developers and non-technical teams build and ship safely</title>
+      <link>https://agentworkshq.com/blog/self-hosted-ai-agent-platform-for-developers-and-non-technical-teams/</link>
+      <guid>https://agentworkshq.com/blog/self-hosted-ai-agent-platform-for-developers-and-non-technical-teams/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Run AgentWorks, an MIT open-source platform, on your own Mac or Linux servers so PMs, QA and GTM can build with AI agents beside developers, with shared rules, protected secrets and a sign-off before production.</description>
+    </item>
+    <item>
       <title>How a team can share Claude Code, Codex and Cursor sessions instead of working on isolated laptops</title>
       <link>https://agentworkshq.com/blog/share-claude-code-codex-cursor-sessions-team/</link>
       <guid>https://agentworkshq.com/blog/share-claude-code-codex-cursor-sessions-team/</guid>
