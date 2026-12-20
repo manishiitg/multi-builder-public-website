@@ -4,7 +4,7 @@ INSTALL_CMD='curl -fsSL https://agentworkshq.com/install.sh | bash'
 NPX_CMD='npx --yes @manishiitg/agentworks'
 SERVER_CMD='curl -fsSL https://raw.githubusercontent.com/manishiitg/agentworks/main/deploy/server/install.sh | sudo bash'
 FAQ_DOWNLOAD=[
- ("Is AgentWorks a free, open-source platform my team can self-host?","Yes. AgentWorks is an open-source team AI workspace under the MIT License. You can install the Mac app or self-host the Team server on your own Linux machine for free, using the AI plans you already pay for. If you want help, we also offer a four-week done-with-you rollout."),
+ ("Can my company self-host AgentWorks inside our own VPC?","Yes. Install the Mac desktop app for local evaluation or deploy the 24/7 AgentWorks server on your own Ubuntu or Debian Linux machine inside your cloud VPC or on-prem network, using the AI plans you already pay for. If you want hands-on help, we also offer a four-week done-with-you rollout."),
  ("Does the app send analytics or tracking home?","No. There is no analytics, tracking, or crash-reporting SDK in the app, and nothing is sent to agentworkshq.com. The desktop app only checks GitHub for new releases, and your login files stay on your machine unless you explicitly move them to your own server."),
  ("Why install from Terminal instead of a browser download link?","The macOS build is not notarized by Apple yet, so macOS Gatekeeper flags copies downloaded in a browser. Installing with curl (or npx) avoids the flag, and you can inspect the script before running it. Notarization is on the roadmap."),
  ("Does it work on Intel Macs, Linux, or Windows?","The Mac app supports both Apple Silicon (arm64) and Intel (x64) Macs. For teams or other machines, install the AgentWorks server on any Ubuntu or Debian x86_64 Linux VM with one command and open it from any browser. A native Windows app is not available yet."),
@@ -16,7 +16,7 @@ download_body=f'''  <main id="main">
       <div class="wrap">
         <p class="kicker">Download &amp; Self-Host &middot; macOS &amp; Linux</p>
         <h1>Get AgentWorks. <span class="dim">On your Mac or Linux server.</span></h1>
-        <p class="lede">Evaluate locally on macOS or stand up a company Linux server in one command. Open source under the MIT License, OS-sandboxed, with no analytics or tracking in the app.</p>
+        <p class="lede">Evaluate locally on macOS or stand up a private company Linux server inside your own VPC in one command. OS-sandboxed, with no analytics or tracking in the app.</p>
       </div>
     </section>
 
@@ -49,7 +49,7 @@ download_body=f'''  <main id="main">
           <h2>Run it yourself, <span class="dim">or set up your first team with us.</span></h2>
         </div>
         <ul class="control">
-          <li class="reveal"><h3>Run from source</h3><p>Clone the MIT repository on GitHub and start locally with <code>./run_agentworks</code> (Go 1.26+ and Node.js 22+).</p><p><a href="{GH}#run-from-source" target="_blank" rel="noreferrer">Run from source guide</a></p></li>
+          <li class="reveal"><h3>Self-hosted VPC architecture</h3><p>Deploy inside your own AWS, GCP, Hetzner, or on-prem Linux infrastructure with Vault secret isolation and OS-level sandboxing.</p><p><a href="/vault/">Read security architecture</a></p></li>
           <li class="reveal"><h3>Done-with-you team setup</h3><p>In four weeks we deploy AgentWorks on your servers, connect your tools in Team kit and Vault, and build your first team&rsquo;s agents with your people.</p><p><a href="/pricing/">See how we work</a></p></li>
         </ul>
       </div>
@@ -80,4 +80,4 @@ download_body=f'''  <main id="main">
   </main>
 '''
 DL_LD={"@type":"WebPage","name":"Download and Self-host AgentWorks","url":"https://agentworkshq.com/download/","isPartOf":{"@id":"https://agentworkshq.com/#website"}}
-pages['download/index.html']=head('Download & Self-host AgentWorks - Mac App & One-Command Linux Server (MIT)','Install AgentWorks on macOS (Apple Silicon & Intel) or self-host on any Linux server with one command. MIT open source, OS-sandboxed, no analytics or tracking in the app.','/download/',extra_ld=ld(DL_LD,BC('Download','/download/'),faq_ld(FAQ_DOWNLOAD)))+header()+download_body+footer()
+pages['download/index.html']=head('Download & Self-Host AgentWorks - Mac App & Linux VPC Server','Install AgentWorks on macOS (Apple Silicon & Intel) or self-host on any Ubuntu/Debian Linux server inside your own VPC. OS-sandboxed, no analytics or tracking in the app.','/download/',extra_ld=ld(DL_LD,BC('Download','/download/'),faq_ld(FAQ_DOWNLOAD)))+header()+download_body+footer()

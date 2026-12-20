@@ -6,7 +6,7 @@ tag: Explainer
 image: /assets/video/agentworks-teams-multiplayer-poster.jpg
 ---
 
-To share Claude Code, Codex, and Cursor sessions across a team instead of leaving context trapped on isolated laptops, connect each developer's coding CLI to a shared team network with per-session sharing controls. **AgentWorks** (open source, MIT) does this with [AgentBridge](/agentbridge/): it reads native CLI sessions, lets owners pick what each session shares, and lets teammates and their agents pull context, pair live, or continue work online without switching tools.
+To share Claude Code, Codex, and Cursor sessions across a team instead of leaving context trapped on isolated laptops, connect each developer's coding CLI to a shared team network with per-session sharing controls. **AgentWorks** (self-hosted inside your own VPC) does this with [AgentBridge](/agentbridge/): it reads native CLI sessions, lets owners pick what each session shares, and lets teammates and their agents pull context, pair live, or continue work online without switching tools.
 
 *(Illustrative example: Priya's Claude Code session holds why a checkout tax rule changed; Sam's Codex agent pulls that decision directly without pinging Priya.)*
 
@@ -43,7 +43,7 @@ Teach a skill once in the shared Team kit or Brain, and every teammate's agent i
 | Do teammates have to switch from Claude Code, Codex, or Cursor? | No. They keep their own CLI and subscription; AgentBridge connects native sessions and terminal chats via `agentworks attach`. |
 | Can teammates see private chats or secrets? | No. Every session starts as `Only me`; approvals, Vault secrets and settings stay owner-only. |
 | What happens when a laptop closes? | Continue online moves a local session, git branch and files onto your own Linux server, so it runs 24/7. |
-| Does this require a vendor cloud? | No. It's MIT open source: run locally on Mac and self-host the Team server on Ubuntu/Debian Linux. |
+| Does this require a vendor cloud? | No. AgentWorks is self-hosted: run locally on Mac and deploy the 24/7 server on Ubuntu/Debian Linux inside your own VPC. |
 
 Install the Mac app (Apple Silicon or Intel) or self-host the Team server free on Ubuntu/Debian Linux with one command — or book a four-week done-with-you rollout. Continue online moves a local session and branch to your own Linux Team server, so work keeps running 24/7 after the laptop closes.  
 [Try it in the demo](https://demo.agentworkshq.com/) · [Download](/download/) · [Explore AgentBridge](/agentbridge/)

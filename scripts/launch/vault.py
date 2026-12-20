@@ -9,7 +9,7 @@ VAULT_STEPS=[('Connect or import MCPs once','Connect remote MCP servers as an ad
              ('Inject at run time—even in the browser','Selected keys are injected at run time as SECRET_<NAME> environment variables in shells and scripts—never into prompts, project files, or AgentWorks logs—and the browser tool substitutes $SECRET_NAME on the server so portal passwords stay out of prompts and tool arguments.'),
              ('Sandbox & record every call','On Linux servers, Landlock limits each agent to its granted folders; on macOS, sandbox-exec protects AgentWorks data folders and blocks app scripting while leaving the rest of your home folder reachable. Every tool call is checked and logged.')]
 VAULT_INCLUDES=['One connection for Claude, ChatGPT, Cursor, Antigravity and your team\'s agents','4 secret scopes: Personal, Team, Project and Company','Tier 1 isolation: server admins manage company keys only; personal/Team vaults stay private','1-click import of existing MCP servers on Mac','Off-by-default tool access per group, server or single tool with input rules','New or changed tools held for admin review','$SECRET_NAME browser typing without exposing raw passwords in prompts or logs','OS-level sandboxing (Linux Landlock limits agents to granted folders; macOS sandbox-exec protects AgentWorks data and blocks app scripting) and no analytics or tracking in the app','A record of every tool call, with the person and the agent']
-VAULT_FAQ=[('Is Vault included in the MIT open-source release?','Yes. Vault, OS-level FolderGuard sandboxing and the Team kit are built into AgentWorks under the MIT License—whether you self-host or set it up with us.'),
+VAULT_FAQ=[('Is Vault included in self-hosted enterprise deployments?','Yes. 4-scope Vault, OS-level sandboxing, and company guardrails are built into AgentWorks—whether your team self-hosts inside your VPC or rolls out with us.'),
        ('Can server admins view or delete my personal or Team keys?','No. Server admins manage company keys only. Personal, Team and project vault secrets stay isolated to their owners and admitted members.'),
        ('How do agents log into websites without seeing passwords?','In the built-in browser tool, an agent types a selected Vault key using $SECRET_NAME syntax. The server substitutes the encrypted value at run time so the raw password stays out of prompts, tool arguments and logs.'),
        ('Can I bring MCP servers I already configured in Claude Code or Cursor?','Yes. On your Mac you can list MCP servers configured in Claude Code, Codex, Cursor, Antigravity and Claude Desktop and import the ones you pick into your Vault.'),
@@ -61,7 +61,7 @@ vault_body=f'''  <main id="main">
         <div class="reveal">
           <p class="kicker">What it includes</p>
           <h2>Built for your security review. <span class="dim">From day one.</span></h2>
-          <p class="lede">Inspect the full MIT source code on GitHub, or book a call to see it working with your own tools.</p>
+          <p class="lede">Book an architecture call to review Vault, MCP access rules, and VPC deployment with your security team.</p>
         </div>
         <ul class="pb-list reveal">{_incl}</ul>
       </div>
@@ -88,8 +88,8 @@ vault_body=f'''  <main id="main">
 
     <section class="cta">
       <div class="wrap">
-        <h2>Share tools and keys safely across the team. <span class="dim">Self-host free or set it up with us.</span></h2>
-        <p>Inspect the MIT source code, install in one command, or tell us which tools your teams use.</p>
+        <h2>Share tools and keys safely across the team. <span class="dim">Self-host in your VPC or roll out with us.</span></h2>
+        <p>Deploy inside your own infrastructure or book a call to review which tools your teams connect.</p>
         <div class="cta-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{INSTALL}">Download &amp; self-host</a>

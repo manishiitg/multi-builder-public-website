@@ -8,7 +8,7 @@ about_body=f'''  <main id="main">
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="/platform/">Explore the platform</a>
-          <a class="pd-text-link" href="{GH}" target="_blank" rel="noreferrer">Inspect on GitHub (MIT) &rarr;</a>
+          <a class="pd-text-link" href="/pricing/">See how we work &rarr;</a>
         </div>
       </div>
     </section>
@@ -33,12 +33,12 @@ about_body=f'''  <main id="main">
           <div class="pd-sec-cell">
             <div class="pd-sec-label">03 &middot; How We Partner</div>
             <h3>Four-week team rollouts &amp; self-hosting</h3>
-            <p>We deploy AgentWorks inside your servers with your first team in four weeks and hand over a system your company owns &mdash; or your team can self-host directly under the MIT License. <a href="/pricing/">See how we work</a>.</p>
+            <p>We deploy AgentWorks inside your VPC with your first department in four weeks and hand over a system your company owns &mdash; or your engineering team can self-host directly on macOS and Linux. <a href="/pricing/">See how we work</a>.</p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">04 &middot; Contact &amp; Source</div>
+            <div class="pd-sec-label">04 &middot; Contact</div>
             <h3>Talk directly with engineering</h3>
-            <p>Reach us at <a href="mailto:manish@agentworkshq.com">manish@agentworkshq.com</a>, <a href="{CAL}" target="_blank" rel="noreferrer">book a 30-minute architecture call</a>, or inspect the full source at <a href="{GH}" target="_blank" rel="noreferrer">github.com/manishiitg/agentworks</a>.</p>
+            <p>Reach us at <a href="mailto:manish@agentworkshq.com">manish@agentworkshq.com</a> or <a href="{CAL}" target="_blank" rel="noreferrer">book a 30-minute architecture call</a> to scope your deployment.</p>
           </div>
         </div>
       </div>

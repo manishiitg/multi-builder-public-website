@@ -49,7 +49,7 @@ PRIVACY=[
 
 TERMS=[
  ('Agreement', f'<p>These terms are an agreement between you (or the organization you represent) and {COMPANY}, India ("we", "us"), for AgentWorks services that we host or operate for you. By using the service you accept them. Enterprise customers may have a separate written agreement, which takes precedence where it differs.</p>'),
- ('The source code', '<p>The AgentWorks source code is open source under the MIT License (see LICENSE in the repository). Your use of the source code on your own machines or servers is governed by the MIT License, not by these terms.</p>'),
+ ('Self-hosted software', '<p>Your use of AgentWorks deployed on your own machines or servers is governed by your applicable deployment agreement or license terms, not by these website terms.</p>'),
  ('The service', '<p>AgentWorks lets your team&rsquo;s AI agents work together, hand work to each other and to people, and run routine jobs, using your connected tools and your own AI plan. We onboard customers by hand and may change or improve features over time. We will not remove a core feature you are paying for without reasonable notice.</p>'),
  ('Your account', '<p>You are responsible for the accounts you create, for keeping credentials safe, and for what happens under your workspace. Tell us promptly if you suspect unauthorized access.</p>'),
  ('Your AI plan and connected tools', '<p>Agents run on AI subscriptions and API keys you provide, and act through tools you connect (such as Slack, WhatsApp, Gmail, MCP servers or websites). Those providers bill you directly and their terms apply to your use of them. You are responsible for having the right to connect them and to let agents act in them.</p>'),

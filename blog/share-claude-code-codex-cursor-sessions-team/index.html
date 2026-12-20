@@ -141,7 +141,7 @@
     <section class="section-tight post-body">
       <div class="wrap">
         <article class="prose">
-<p>To share Claude Code, Codex, and Cursor sessions across a team instead of leaving context trapped on isolated laptops, connect each developer's coding CLI to a shared team network with per-session sharing controls. <strong>AgentWorks</strong> (open source, MIT) does this with <a href="/agentbridge/">AgentBridge</a>: it reads native CLI sessions, lets owners pick what each session shares, and lets teammates and their agents pull context, pair live, or continue work online without switching tools.</p>
+<p>To share Claude Code, Codex, and Cursor sessions across a team instead of leaving context trapped on isolated laptops, connect each developer's coding CLI to a shared team network with per-session sharing controls. <strong>AgentWorks</strong> (self-hosted inside your own VPC) does this with <a href="/agentbridge/">AgentBridge</a>: it reads native CLI sessions, lets owners pick what each session shares, and lets teammates and their agents pull context, pair live, or continue work online without switching tools.</p>
 <p><em>(Illustrative example: Priya's Claude Code session holds why a checkout tax rule changed; Sam's Codex agent pulls that decision directly without pinging Priya.)</em></p>
 <h2>Connect Claude Code, Codex, and Cursor to one team network</h2>
 <figure><img src="/assets/blog/share-claude-code-codex-cursor-sessions-team/connect.webp" alt="Diagram: Claude Code, Codex, Cursor, Antigravity and Pi connect through AgentBridge to one team network that teammates and their agents use" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Illustrative diagram: every coding CLI connects to the same team network.</figcaption></figure>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td>Does this require a vendor cloud?</td>
-<td>No. It's MIT open source: run locally on Mac and self-host the Team server on Ubuntu/Debian Linux.</td>
+<td>No. AgentWorks is self-hosted: run locally on Mac and deploy the 24/7 server on Ubuntu/Debian Linux inside your own VPC.</td>
 </tr>
 </tbody>
 </table>
@@ -204,7 +204,7 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="/"><img src="/assets/brand/agentworks-logo.svg" alt="" width="30" height="30"><span>AgentWorks</span></a>
-          <p class="blurb">Everyone&rsquo;s AI agents, on one company network. Share your agent with your team, keep company agents running online, and use any AI tool or model&mdash;on your own servers.</p>
+          <p class="blurb">Build an AI-native company with 24/7 AI Teammates. Turn the coding agents your team already runs into shared, governed capability inside your own VPC.</p>
         </div>
         <div>
           <h2 class="fh">Solutions</h2>
@@ -236,7 +236,6 @@
             <li><a href="/docs/">Docs</a></li>
             <li><a href="/blog/">Blog</a></li>
             <li><a href="/harness-engineering/">Harness engineering</a></li>
-            <li><a href="https://github.com/manishiitg/agentworks" target="_blank" rel="noreferrer">Source code (MIT)</a></li>
             <li><a href="/llms.txt">llms.txt</a></li>
           </ul>
         </div>
@@ -251,7 +250,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 XTECH, India · Open source under the MIT License · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a> · <button type="button" class="footer-link-btn" data-aw-cookie-settings>Cookie settings</button></p>
+        <p>© 2026 XTECH, India · Enterprise self-hosted in your VPC · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a> · <button type="button" class="footer-link-btn" data-aw-cookie-settings>Cookie settings</button></p>
         <p>Runs on your own infrastructure · Works with the AI plans you already pay for.</p>
       </div>
     </div>

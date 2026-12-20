@@ -154,7 +154,7 @@ def footer():
       <div class="footer-grid">
         <div>
           <a class="brand" href="/"><img src="/assets/brand/agentworks-logo.svg" alt="" width="30" height="30"><span>AgentWorks</span></a>
-          <p class="blurb">Everyone&rsquo;s AI agents, on one company network. Share your agent with your team, keep company agents running online, and use any AI tool or model&mdash;on your own servers.</p>
+          <p class="blurb">Build an AI-native company with 24/7 AI Teammates. Turn the coding agents your team already runs into shared, governed capability inside your own VPC.</p>
         </div>
         <div>
           <h2 class="fh">Solutions</h2>
@@ -180,7 +180,6 @@ def footer():
             <li><a href="/docs/">Docs</a></li>
             <li><a href="/blog/">Blog</a></li>
             <li><a href="/harness-engineering/">Harness engineering</a></li>
-            <li><a href="{GH}" target="_blank" rel="noreferrer">Source code (MIT)</a></li>
             <li><a href="/llms.txt">llms.txt</a></li>
           </ul>
         </div>
@@ -195,7 +194,7 @@ def footer():
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 XTECH, India · Open source under the MIT License · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a> · <button type="button" class="footer-link-btn" data-aw-cookie-settings>Cookie settings</button></p>
+        <p>© 2026 XTECH, India · Enterprise self-hosted in your VPC · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a> · <button type="button" class="footer-link-btn" data-aw-cookie-settings>Cookie settings</button></p>
         <p>Runs on your own infrastructure · Works with the AI plans you already pay for.</p>
       </div>
     </div>

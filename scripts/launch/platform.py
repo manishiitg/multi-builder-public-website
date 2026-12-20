@@ -19,7 +19,7 @@ PLATFORM_FAQ=[
   ("How do we prevent runaway turns and monitor parallel agents?","Set a per-message dollar or step limit (via the Mode menu or keyboard shortcut) so runaway loops pause automatically, and open the top-bar Agent Process Monitor (running · waiting) to see live step text, turn counts, cost, stuck-loop alerts and one-click Stop across every parallel agent."),
   ("Can I approve local Mac agents from my phone without a cloud sandbox?","Yes. Mobile Companion connects directly to your local Mac agents (and joined Team members' own Mac agents) with a cross-project Needs you inbox, Active runs, Chat, Changes diff view, recently finished turns and Web Push notifications."),
   ("How does AgentWorks handle security and data residency?","AgentWorks runs inside your own VPC or on-premise servers. Workspace boundaries are enforced at the operating-system level, secrets stay inside Vault across four scopes, and there is no analytics or tracking in the app. Full details are on our Vault & Security page."),
-  ("Can we self-host it ourselves?","Yes. AgentWorks is open source under the MIT License. Install the Mac app (Apple Silicon or Intel) or stand up a company Linux server with one command. We also offer a four-week done-with-you rollout for your first team."),
+  ("Can we self-host it inside our own VPC?","Yes. Install the Mac app (Apple Silicon or Intel) for local work and stand up a 24/7 company Linux server inside your own VPC with one command. We also offer a four-week done-with-you rollout for your first department."),
   ("Can an agent send something or merge code on its own?","Not unless you allow it. Outward emails, messages, payments and pull-request merges wait for a person by default. Watch & fix PRs makes a PR merge-ready, then stops for a human to merge."),
 ]
 def _parts(items):
@@ -191,7 +191,7 @@ platform_body=f'''  <main id="main">
           <div class="pd-sec-cell">
             <div class="pd-sec-label">04 &middot; Ownership</div>
             <h3>Human approvals &amp; zero lock-in</h3>
-            <p>Outward messages, payments and code merges wait for human approval by default. The full codebase is open and auditable under the MIT License.</p>
+            <p>Outward messages, payments and code merges wait for human approval by default. Every AI Teammate, workflow, and Knowledge Base stays inside your own infrastructure with zero vendor lock-in.</p>
           </div>
         </div>
       </div>

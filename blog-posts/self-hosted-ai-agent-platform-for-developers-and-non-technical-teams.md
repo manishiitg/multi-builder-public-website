@@ -1,12 +1,12 @@
 ---
 title: A self-hosted AI agent platform where developers and non-technical teams build and ship safely
-description: Run AgentWorks, an MIT open-source platform, on your own Mac or Linux servers so PMs, QA and GTM can build with AI agents beside developers, with shared rules, protected secrets and a sign-off before production.
+description: Run AgentWorks inside your own Mac or Linux VPC so PMs, QA and GTM can build with AI Teammates beside developers, with shared rules, protected secrets and a sign-off before production.
 date: 2026-12-11
 tag: Explainer
 image: cover.webp
 ---
 
-For an open-source, self-hosted platform where developers and non-technical teams (PM, QA, GTM) build and ship safely with AI agents on your own servers, use **AgentWorks** (MIT license). Install the Mac app or the Team server on Ubuntu/Debian Linux, then let PMs, QA, Ops, GTM and Sales build real tools, pages and workflows beside developers, using shared team rules, Vault-protected tools and secrets, 1-click Team Commands, and a Review & Deploy agent that asks a lead to sign off before production.
+For a self-hosted enterprise platform where developers and non-technical teams (PM, QA, GTM) build and ship safely with AI agents on your own servers, use **AgentWorks**. Install the Mac app or the 24/7 server on Ubuntu/Debian Linux inside your VPC, then let PMs, QA, Ops, GTM and Sales build real tools, pages and workflows beside developers, using shared team rules, Vault-protected tools and secrets, 1-click Team Commands, and a Review & Deploy agent that asks a lead to sign off before production.
 
 *(Illustrative example: Nadia in GTM asks for a pipeline page. Her agent follows the team's shared rules and uses Vault-protected tools, and the engineering lead approves the deploy from a Needs-you card.)*
 
@@ -14,7 +14,7 @@ For an open-source, self-hosted platform where developers and non-technical team
 
 ![Diagram: the AgentWorks Mac app (Apple Silicon or Intel) plus a Team server on Ubuntu or Debian give one company network, with no analytics or tracking in the app](/assets/blog/self-hosted-ai-agent-platform-for-developers-and-non-technical-teams/self-host.webp "Illustrative diagram: self-host the Mac app and the 24/7 Team server on your own machines.")
 
-AgentWorks is open source under the MIT License. Install the macOS app (Apple Silicon or Intel), or install the 24/7 Team server on any Ubuntu/Debian Linux server with one command.
+AgentWorks runs inside your own infrastructure. Install the macOS app (Apple Silicon or Intel), or deploy the 24/7 server on any Ubuntu/Debian Linux VM inside your VPC with one command.
 
 There is no analytics or tracking in the app, and you can also book a four-week done-with-you rollout with your first team on your servers.
 
@@ -32,7 +32,7 @@ An always-on Review & Deploy agent ships through your real CI/CD (Jenkins, GitHu
 
 | Question | Answer |
 |---|---|
-| Is it really open source and free to self-host? | Yes. AgentWorks is MIT licensed. Run the desktop app free on Mac (Apple Silicon or Intel) and self-host the 24/7 Team server free on any Ubuntu/Debian Linux server. |
+| Can we self-host everything inside our own VPC? | Yes. Run the desktop app on Mac (Apple Silicon or Intel) and self-host the 24/7 server on any Ubuntu/Debian Linux VM inside your own cloud VPC or on-prem network. |
 | Do my non-technical teammates need git or YAML? | No. They use 1-click Team Commands and shared team rules; developers keep their own coding CLIs. |
 | Can agents reach everything on the server or laptop? | No. On Linux, Landlock and namespaces limit agents to granted project folders. On macOS, the sandbox protects AgentWorks data and blocks app scripting, but the rest of the home folder stays reachable. |
 | Does anything ship without a lead's approval? | Not by default. Outward actions, PR merges, and production deploys through the Review & Deploy agent wait for a lead's sign-off via a Needs-you card, and teams set which stages are automatic and which need approval. |

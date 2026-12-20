@@ -1,9 +1,9 @@
-# /pricing/ "How we work": unified page covering done-with-you company rollout + MIT self-hosting.
+# /pricing/ "How we work": unified page covering 4-week done-with-you rollout + self-hosted enterprise deployment.
 # No published price numbers; fits both enterprise rollouts and teams evaluating internally first.
 FAQ_PRICING=[
  ("What does the four-week team rollout include?","We pick one team and one workflow that currently moves by hand. We deploy AgentWorks on your servers, connect the tools that work touches in the Team kit and Vault, add shared knowledge to Brain, and build the agents alongside your people. At the end your team owns and runs it."),
  ("What do you charge for?","Done-with-you implementation and rollout on your servers: assessing where work moves by hand and where AI spend goes, setting up your first team in four weeks, connecting your systems, training your people, and optional ongoing run-and-improve support as you expand team by team. Scope and fees are fixed and agreed on a call."),
- ("Can our team self-host AgentWorks for free?","Yes. AgentWorks is open source under the MIT License. Your team can install the Mac app or set up a company Linux server in one command with no per-seat software fee and no license gate."),
+ ("Can our team self-host AgentWorks inside our own VPC?","Yes. Your engineering team can deploy the 24/7 AgentWorks server on Ubuntu or Debian Linux inside your own cloud VPC or on-prem environment and install the Mac desktop app for builders."),
  ("How does AgentWorks keep AI spend under control?","Three ways: people keep the AI plans they already pay for instead of buying new per-seat AI suites, routine agents run on lower-cost models while judgment tasks use stronger ones, and shared skills and context mean nobody pays to explain the same work twice. We never mark up model costs."),
  ("Do we have to change our tools?","No. Jira, Notion, Google Docs and Sheets, Slack, WhatsApp and your CRM or ERP stay where they are. Agents work inside them through MCP servers and a real browser."),
  ("What happens after the first team?","Add the next department when the first one works—on your own, or with us. Every next team reuses the same Team kit, Brain and Vault, so each rollout starts faster."),
@@ -14,7 +14,7 @@ body=f'''  <main id="main">
       <div class="wrap">
         <p class="kicker">How we work</p>
         <h1>Roll out with our team. <span class="dim">Or self-host on your servers.</span></h1>
-        <p class="lede">Move from single-player AI tools to multiplayer work across every CLI and team. Start with a four-week done-with-you rollout inside your own infrastructure&mdash;or have your engineering team self-host the MIT open-source platform directly on macOS or Linux.</p>
+        <p class="lede">Build an AI-native company with 24/7 AI Teammates across every CLI and department. Start with a four-week done-with-you rollout inside your own VPC&mdash;or have your engineering team self-host directly on macOS and Linux.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
@@ -48,18 +48,18 @@ body=f'''  <main id="main">
 
           <div class="pd-work-card">
             <div>
-              <div class="pd-work-eyebrow is-muted">Self-Hosted Deployment</div>
-              <h3>Deploy directly on your own servers</h3>
-              <p>Prefer to evaluate internally first? Install the desktop app on macOS or stand up a company Linux server directly from our open-source repository, with unlimited teammates.</p>
+              <div class="pd-work-eyebrow is-muted">Self-Hosted Enterprise Evaluation</div>
+              <h3>Deploy directly inside your own VPC</h3>
+              <p>Prefer to evaluate internally first? Install the desktop app on macOS or stand up a private Linux server directly inside your own cloud or on-prem infrastructure.</p>
               <div class="pd-kv-list pd-kv-top">
                 <div class="pd-kv-row"><b>Desktop evaluation</b><span>macOS (Apple Silicon &amp; Intel)</span></div>
                 <div class="pd-kv-row"><b>Company server</b><span>Ubuntu / Debian Linux in your VPC</span></div>
-                <div class="pd-kv-row"><b>Licensing</b><span>MIT License &middot; zero seat fees</span></div>
+                <div class="pd-kv-row"><b>Data residency</b><span>100% inside your own infrastructure</span></div>
               </div>
             </div>
             <div class="pd-work-actions">
-              <a class="btn btn-ghost" href="{INSTALL}">Download &amp; install guide</a>
-              <a class="pd-text-link" href="{GH}" target="_blank" rel="noreferrer">View on GitHub &rarr;</a>
+              <a class="btn btn-ghost" href="{INSTALL}">Self-host &amp; install guide</a>
+              <a class="pd-text-link" href="{DEMO}" target="_blank" rel="noreferrer">Try the live demo &rarr;</a>
             </div>
           </div>
         </div>
@@ -91,7 +91,7 @@ body=f'''  <main id="main">
           <div class="pd-sec-cell">
             <div class="pd-sec-label">04 &middot; Full Ownership</div>
             <h3>Your servers, your team, zero lock-in</h3>
-            <p>Everything runs inside your own infrastructure with full MIT source auditability and your team trained to expand to the next department without waiting on us.</p>
+            <p>Everything runs inside your own VPC with standard git-backed skills and Brain knowledge, and your team trained to expand to the next department without waiting on us.</p>
           </div>
         </div>
       </div>
@@ -113,7 +113,7 @@ body=f'''  <main id="main">
     <section class="cta">
       <div class="wrap">
         <h2>Launch your first team in four weeks, <span class="dim">or deploy directly on your servers.</span></h2>
-        <p>Book 30 minutes to scope your first team, or install the open-source platform directly.</p>
+        <p>Book 30 minutes to scope your first department rollout, or deploy directly inside your own VPC.</p>
         <div class="cta-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{INSTALL}">Download &amp; self-host</a>
@@ -124,4 +124,4 @@ body=f'''  <main id="main">
 '''
 PRICE_LD={"@type":"WebPage","name":"How we work with AgentWorks","url":"https://agentworkshq.com/pricing/","isPartOf":{"@id":"https://agentworkshq.com/#website"}}
 BC=lambda name,path: {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AgentWorks","item":"https://agentworkshq.com/"},{"@type":"ListItem","position":2,"name":name,"item":"https://agentworkshq.com"+path}]}
-pages['pricing/index.html']=head('How We Work - Self-Host Free (MIT) or Roll Out With Your Team | AgentWorks','Start with a four-week done-with-you team rollout inside your own infrastructure, or self-host the MIT open-source AgentWorks platform on macOS or Linux.','/pricing/',og='agentworks-pricing-og.jpg',extra_ld=ld(PRICE_LD,BC('How we work','/pricing/'),SOFT,faq_ld(FAQ_PRICING)))+header('pricing')+body+footer()
+pages['pricing/index.html']=head('How We Work - 4-Week Rollout or Self-Hosted VPC | AgentWorks','Start with a four-week done-with-you rollout inside your own VPC, or self-host AgentWorks directly on macOS and Linux for your company.','/pricing/',og='agentworks-pricing-og.jpg',extra_ld=ld(PRICE_LD,BC('How we work','/pricing/'),SOFT,faq_ld(FAQ_PRICING)))+header('pricing')+body+footer()
