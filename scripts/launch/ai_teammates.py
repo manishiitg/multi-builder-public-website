@@ -4,7 +4,7 @@
 MF_FAQ=[
   ("What is an AI-native company?","A company that moves past buying solo AI chat seats and builds 24/7 AI Teammates that own repeatable work across departments, run inside company governance and Vault guardrails, and improve every week from real usage."),
   ("Why aren't shared CLAUDE.md files or chat seats enough?","Static Markdown files go stale quickly, cannot hold scoped company credentials or execute real actions, cannot be reached by PMs or support in Slack or Linear, and never improve from incoming questions. Shared chat plans still leave sessions siloed on individual laptops."),
-  ("Do developers have to stop using local coding CLIs like Claude Code or Codex?","No. Forcing builders off their local setups kills adoption. Engineers build locally in Claude Code, Codex, Cursor, Antigravity, or Pi, then move any working agent onto the company server in one click with Run Online."),
+  ("Do developers have to stop using their personal Claude Code, Codex, Cursor, or other AI apps?","No. AgentWorks is cross-provider by design (Bring Your Own Agent). Engineers keep their personal Claude Code, Codex, Cursor, Antigravity, or Pi — even directly in their own terminal via agentworks attach — while business teams can connect from Slack, Linear, ChatGPT, Claude, or any MCP client. Every personal agent plugs into the same company AI Teammates, Vault, and Brain."),
   ("How is a Human + AI Teammate different from a fully autonomous bot?","Unsupervised autonomous bots run without a clear owner, drift silently, and create unacceptable production risk. Every AgentWorks AI Teammate has a human owner steering it in their Main Thread, answers safe questions 24/7, pauses for 1-click Needs-you approval before risky actions, can be watched or interrupted live at any time, and only persists lessons humans approve via /learn."),
   ("How do governance, secret management, MCP management, and logging work together?","Every online AI Teammate runs inside your VPC using Space-scoped 4-scope Vault secrets (never personal Gmail or Slack logins), off-by-default MCP tool grants with admin review on new tools, 1-click Needs-you approvals on risky actions, and full audit logging of requester, approver, tools used, and model cost."),
 ]
@@ -18,13 +18,13 @@ ai_teammates_body=f'''  <main id="main">
 
         <div class="mf-def">
           <p class="mf-def-k">Plain Definition</p>
-          <p>An <strong>AI-native company</strong> doesn&rsquo;t turn loose unsupervised black-box bots. It pairs its people with <strong>Human + AI Teammates</strong> &mdash; governed 24/7 roles owned, steered, and approved by your experts, running inside your own VPC with scoped secrets and MCP controls, and getting smarter every week.</p>
+          <p>An <strong>AI-native company</strong> doesn&rsquo;t lock people into a single walled-garden bot or turn loose unsupervised black-box agents. People keep their <strong>personal agents</strong> (Claude Code, Codex, Cursor, ChatGPT, or any MCP client) and pair them with <strong>Human + AI Teammates</strong> &mdash; governed 24/7 roles owned, steered, and approved by your experts inside your own VPC.</p>
         </div>
 
         <nav class="mf-toc" aria-label="On this page">
           <a href="#why">01 &middot; 4 Reasons Solo AI Stalls</a>
           <a href="#misconceptions">02 &middot; 3 Misconceptions</a>
-          <a href="#principles">03 &middot; 5 Principles</a>
+          <a href="#principles">03 &middot; 6 Principles</a>
           <a href="#governance">04 &middot; Governance, Secrets, MCP &amp; Logging</a>
           <a href="#start">05 &middot; Start With AgentWorks</a>
         </nav>
@@ -191,9 +191,9 @@ ai_teammates_body=f'''  <main id="main">
     <section class="pd-section pd-section-alt" id="principles">
       <div class="wrap">
         <div class="pd-sec-head reveal">
-          <p class="kicker">03 &middot; Five Principles</p>
-          <h2>How AI-native companies <span class="dim">actually run with AI Teammates.</span></h2>
-          <p>Five practical rules designed for zero migration friction and real enterprise trust.</p>
+          <p class="kicker">03 &middot; Six Principles</p>
+          <h2>How AI-native companies <span class="dim">actually run with Human + AI Teammates.</span></h2>
+          <p>Six practical rules designed for cross-provider interoperability, zero migration friction, and real enterprise trust.</p>
         </div>
 
         <div class="mf-stack">
@@ -219,7 +219,28 @@ ai_teammates_body=f'''  <main id="main">
 
           <article class="mf-row reveal">
             <div>
-              <span class="mf-num">Principle 02</span>
+              <span class="mf-num">Principle 02 &middot; Cross-Provider Philosophy</span>
+              <h3>Bring your own agent &mdash; never a walled garden</h3>
+              <p>People shouldn&rsquo;t have to abandon their personal Claude Code, Codex, Cursor, ChatGPT, or favorite MCP client to join the company network. AgentWorks is the <strong>cross-provider integration layer</strong> underneath &mdash; connecting every person&rsquo;s personal agent into shared company AI Teammates, Vault, and Brain.</p>
+              <ul class="mf-pts">
+                <li>Keep using personal terminal sessions via <code>agentworks attach</code> or connect any MCP client directly.</li>
+                <li>Hand work across providers (for example, your local Claude Code asking a teammate&rsquo;s Codex agent or running cross-model <code>/review</code>) with zero vendor lock-in when new models arrive.</li>
+              </ul>
+            </div>
+            <div class="mf-diag">
+              <div class="mf-diag-head"><span>Cross-Provider Open Network</span><span class="mf-pill is-info">Bring Your Own Agent</span></div>
+              <div class="mf-diag-rows">
+                <div class="mf-drow is-good"><span>Your terminal &middot; Personal Claude Code</span><small>agentworks attach</small></div>
+                <div class="mf-drow is-mid"><span>Teammate IDE &middot; Codex, Cursor, Pi, Antigravity</span><small>Handoff &amp; /review</small></div>
+                <div class="mf-drow is-good"><span>PM &amp; Ops &middot; Slack, ChatGPT &amp; MCP clients</span><small>Ask 24/7 Teammates</small></div>
+              </div>
+              <div class="mf-diag-foot">Swap models or personal agents anytime &mdash; company rules, Vault, and Brain stay intact.</div>
+            </div>
+          </article>
+
+          <article class="mf-row reveal">
+            <div>
+              <span class="mf-num">Principle 03</span>
               <h3>People are not routers</h3>
               <p>A person should never be pinged on Slack for an answer an AI Teammate already knows. Share an AI Teammate with specific people, teams, or the whole company &mdash; without exposing its Space&rsquo;s files or secrets.</p>
               <ul class="mf-pts">
@@ -239,7 +260,7 @@ ai_teammates_body=f'''  <main id="main">
 
           <article class="mf-row reveal">
             <div>
-              <span class="mf-num">Principle 03</span>
+              <span class="mf-num">Principle 04</span>
               <h3>Protect deep work without losing live context</h3>
               <p>Two clear ways to work with an agent: <strong>Collaborate (Pair)</strong> live when building together in a clean chat-first view, and <strong>Ask</strong> when you just need answers or approved actions.</p>
               <ul class="mf-pts">
@@ -259,7 +280,7 @@ ai_teammates_body=f'''  <main id="main">
 
           <article class="mf-row reveal">
             <div>
-              <span class="mf-num">Principle 04</span>
+              <span class="mf-num">Principle 05</span>
               <h3>Human + AI &mdash; never autonomous black boxes</h3>
               <p>Companies shouldn&rsquo;t choose between runaway autonomous bots with raw credentials and useless chat toys. Every AI Teammate has a human owner, runs strictly on Space-scoped Vault credentials and approved MCPs, and can be watched or interrupted live at any moment.</p>
               <ul class="mf-pts">
@@ -279,7 +300,7 @@ ai_teammates_body=f'''  <main id="main">
 
           <article class="mf-row reveal">
             <div>
-              <span class="mf-num">Principle 05</span>
+              <span class="mf-num">Principle 06</span>
               <h3>Human-curated learning that compounds</h3>
               <p>AI Teammates never silently rewrite company rules on their own. When a teammate corrects an agent or solves a tricky edge case, a human promotes the lesson once &mdash; and the whole company keeps it.</p>
               <ul class="mf-pts">
@@ -384,7 +405,7 @@ ai_teammates_body=f'''  <main id="main">
 _MF_ART={
   "@type":"Article",
   "headline":"Why AI Teammates: Building an AI-Native Company",
-  "description":"Why solo AI seats stall company acceleration, three common misconceptions, five principles for 24/7 AI Teammates, and non-negotiable enterprise governance, secret management, MCP management, and audit logging.",
+  "description":"Why solo AI seats and unsupervised autonomous bots stall company acceleration, three common misconceptions, six principles for cross-provider Human + AI Teammates, and non-negotiable enterprise governance, secret management, MCP management, and audit logging.",
   "datePublished":"2026-12-20",
   "dateModified":"2026-12-20",
   "url":"https://agentworkshq.com/ai-teammates/",
@@ -394,7 +415,7 @@ _MF_ART={
 }
 pages['ai-teammates/index.html']=head(
   'Why AI Teammates - Building an AI-Native Company | AgentWorks',
-  'Why solo AI seats stall company-wide adoption, five principles for 24/7 AI Teammates, and built-in enterprise governance, secret management, MCP management, and audit logging inside your own VPC.',
+  'Why solo AI seats and runaway bots stall company-wide adoption, six principles for cross-provider Human + AI Teammates, and built-in enterprise governance, secret management, MCP management, and audit logging inside your own VPC.',
   '/ai-teammates/',
   og='agentworks-home-og.jpg',
   extra_ld=ld(_MF_ART,BC('Why AI Teammates','/ai-teammates/'),faq_ld(MF_FAQ))
