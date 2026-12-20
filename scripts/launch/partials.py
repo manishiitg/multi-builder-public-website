@@ -7,7 +7,8 @@ LOGIN=None
 # the "Book a call" flow. Setting it switches the Cloud card, onboarding, FAQ, legal copy and offer JSON-LD.
 PAYPAL_SUBSCRIBE='https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-8U224306ST2761520NK4MBQA'
 CAL=CAL_URL
-GH='https://github.com/manishiitg/agentworks'
+GH_RELEASES='https://github.com/manishiitg/agentworks-releases'
+GH=GH_RELEASES
 INSTALL='/download/'
 # The demo; its own sign-in screen shows the shared login (owner 2026-10-26).
 DEMO='https://demo.agentworkshq.com/'

@@ -12,7 +12,6 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2] / "mcp-agent-builder-go"
 REF = "origin/main"
-GH_TREE = "https://github.com/manishiitg/agentworks/tree/main/"
 
 # Product catalog folders -> website teams (the /agents/ filter tabs).
 TEAM_OF = {
@@ -57,7 +56,7 @@ def main():
             crew.append({
                 "id": a["id"], "name": a["name"], "role": a.get("role", ""), "purpose": a.get("purpose", ""),
                 "area": label(folder), "team": TEAM_OF.get(folder, "ops"),
-                "source": GH_TREE + "/".join(f.split("/")[:3]),
+                "path": "/".join(f.split("/")[:3]),
             })
     for f in sorted(p for p in files if p.startswith("playbooks/agentic-engineering-platform/") and p.endswith("/playbook.json")):
         folder = f.split("/")[2]
@@ -65,7 +64,7 @@ def main():
         playbooks.append({
             "id": d["id"], "name": d["title"], "purpose": d["description"], "order": d.get("order", 99),
             "area": label(folder), "team": TEAM_OF.get(folder, "ops"),
-            "source": GH_TREE + "/".join(f.split("/")[:4]),
+            "path": "/".join(f.split("/")[:4]),
         })
     rev = git("rev-parse", "--short", REF).strip()
     out = {"source_commit": rev, "crew": crew, "playbooks": playbooks}

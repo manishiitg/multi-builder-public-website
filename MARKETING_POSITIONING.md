@@ -1,6 +1,6 @@
-# AgentWorks Marketing Positioning Notes (Updated 29 Nov 2026)
+# AgentWorks Marketing Positioning Notes (Updated 20 Dec 2026)
 
-Source of truth for website copy, aligned with the product (MIT open source, Team & Chat together, Bots, Continue online, OS sandbox & zero telemetry), Sales outreach positioning (28–29 Nov 2026), and X comparable-products audit (29 Nov 2026).
+Source of truth for website copy: Enterprise Self-Hosted — Build an AI-Native Company with Cross-Provider Human + AI Teammates (no MIT/open-source hooks, no X ad pixel or cookie banner, no analytics or tracking in the app).
 
 ## Headline & Core Positioning
 
@@ -17,13 +17,13 @@ Source of truth for website copy, aligned with the product (MIT open source, Tea
 ## Trust & Builder Strengths
 
 - **OS-level sandbox:** macOS `sandbox-exec`, Linux Landlock/namespaces and FolderGuard folder limits + env cleanup.
-- **Zero app telemetry:** No analytics, tracking or crash-reporting SDKs in the app; nothing sent to `agentworkshq.com`; login files stay on the user's machine unless explicitly moved to their own server.
-- **4-scope Vault:** Personal, Team, Project, and Company vaults with Tier 1 admin isolation, 1-click Mac MCP import, and `$SECRET_NAME` browser typing.
-- **MIT open source:** Public MIT license, 1-command Mac installer (Apple Silicon & Intel, plus `npx --yes @manishiitg/agentworks`), and 1-command Linux server installer (`deploy/server/install.sh`). State MIT factually—no hype announcements.
+- **No analytics or tracking in the app:** No analytics, tracking or crash-reporting SDKs in the app; nothing sent to `agentworkshq.com`; login files stay on the user's machine unless explicitly moved to their own server.
+- **4-scope Vault & MCP management:** Personal, Team, Project, and Company vaults with Tier 1 admin isolation, off-by-default MCP allow-lists with admin review, 1-click Mac MCP import, and `$SECRET_NAME` browser typing.
+- **Enterprise self-hosted in your VPC:** 1-command Mac installer (`agentworkshq.com/install.sh` via `manishiitg/agentworks-releases`, plus `npx --yes @manishiitg/agentworks`), and 1-command Linux server installer (`server-install.sh` via `manishiitg/agentworks-releases`). No MIT/open-source positioning hooks.
 
 ## Unified Offer (`/pricing/` — "How we work")
 
-- **Self-host free (MIT):** One-command install on Mac or Linux, no per-seat software fee.
+- **Self-hosted enterprise evaluation:** One-command install on Mac or Linux inside your own VPC.
 - **Done-with-you company rollout:** Assess (1 week or call) -> 4-week setup with one team on the company's servers -> expand team by team -> optional ongoing run-and-improve support. Fixed scope, no published prices.
 
 ## Copy & Hygiene Rules

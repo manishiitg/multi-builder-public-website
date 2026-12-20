@@ -51,7 +51,7 @@ const cards = [
     file: 'agentworks-404-og.jpg',
     label: 'RUN NOT FOUND',
     title: 'This run does not have a page.',
-    copy: 'Go back to the AgentWorks control plane, docs, releases, or the open-source repository.',
+    copy: 'Go back to the AgentWorks platform, guides, downloads, or public releases.',
     image: 'model-catalog.png',
     chips: ['Home', 'Docs', 'GitHub', 'Install']
   }

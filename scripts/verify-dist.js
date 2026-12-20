@@ -386,20 +386,23 @@ function assertDeployPayload() {
   for (const r of ['/goals/ /platform/ 301', '/flows/ /platform/ 301', '/llm-gateway/ /platform/ 301', '/product/ /platform/ 301', '/crews/ /platform/ 301', '/studio/ /platform/ 301', '/enterprise/ /solutions/engineering/ 301', '/ecommerce/ /solutions/shopify/ 301', '/docs/guides/first-goal/ /docs/ 301']) {
     if (!redirects.includes(r)) fail(`retired page redirect missing: ${r}`);
   }
-  if (!redirects.includes('/deploy/ https://github.com/manishiitg/agentworks/tree/main/deploy 301')) fail('deployment docs redirect missing');
+  if (!redirects.includes('/deploy/ /download/#server 301')) fail('deployment docs redirect missing');
   if (!redirects.includes('/wireframes.html / 301')) fail('wireframes redirect missing');
   for (const rule of [
     '/docs/guides/ /docs/ 301',
-    '/docs/developers/ https://github.com/manishiitg/agentworks/tree/main/docs 301',
-    '/docs/overview/ https://github.com/manishiitg/agentworks/tree/main/docs 301',
-    '/docs/core/ https://github.com/manishiitg/agentworks/tree/main/docs/core 301',
-    '/docs/core/:slug/ https://github.com/manishiitg/agentworks/blob/main/docs/core/:slug.md 301',
-    '/docs/workflow/:slug/ https://github.com/manishiitg/agentworks/blob/main/docs/workflow/:slug.md 301',
+    '/docs/developers/ /docs/ 301',
+    '/docs/overview/ /docs/ 301',
+    '/docs/core/ /docs/ 301',
+    '/docs/core/:slug/ /docs/ 301',
+    '/docs/workflow/:slug/ /docs/ 301',
+    '/docs/security/ /vault/ 301',
     '/docs-content/guides/* /docs-guides/:splat 301',
-    '/docs-content/* https://github.com/manishiitg/agentworks/tree/main/docs 301'
+    '/docs-content/* /docs/ 301'
   ]) {
     if (!redirects.includes(rule)) fail(`docs redirect missing: ${rule}`);
   }
+  const privateRepoRe = /(?:github\.com|raw\.githubusercontent\.com)\/manishiitg\/agentworks(?![-_](?:releases|plugins|mcp))/i;
+  if (privateRepoRe.test(redirects)) fail('_redirects still points to private manishiitg/agentworks repo');
 
   const robots = readDist('robots.txt');
   for (const pathRule of ['/template.html', '/wireframes.html']) {
@@ -407,18 +410,20 @@ function assertDeployPayload() {
   }
 
   const llms = readDist('llms.txt');
-  if (!llms.includes('# AgentWorks') || !llms.includes('https://agentworkshq.com/docs/') || !llms.includes('https://agentworkshq.com/docs/guides/slack/') || !llms.includes('https://github.com/manishiitg/agentworks/tree/main/docs') || !llms.includes('https://agentworkshq.com/platform/') || !llms.includes('https://agentworkshq.com/agents/') || !llms.includes('https://agentworkshq.com/llms-full.txt')) {
+  if (!llms.includes('# AgentWorks') || !llms.includes('https://agentworkshq.com/docs/') || !llms.includes('https://agentworkshq.com/docs/guides/slack/') || !llms.includes('https://github.com/manishiitg/agentworks-releases/releases/latest') || !llms.includes('https://agentworkshq.com/platform/') || !llms.includes('https://agentworkshq.com/agents/') || !llms.includes('https://agentworkshq.com/llms-full.txt')) {
     fail('llms.txt missing canonical AgentWorks content');
   }
+  if (privateRepoRe.test(llms)) fail('llms.txt links private manishiitg/agentworks repo');
   if (llms.includes('/docs/developers/') || llms.includes('/docs-content/')) fail('llms.txt links a retired docs route');
   for (const retired of ['/goals/', '/flows/', '/llm-gateway/', '/product/', '/crews/', '/studio/', '/enterprise/', '/ecommerce/', 'first-goal', 'Auto-improve', 'LLM Gateway']) {
     if (llms.includes(retired)) fail(`llms.txt mentions a retired page or product: ${retired}`);
   }
 
   const llmsFull = readDist('llms-full.txt');
-  for (const phrase of ['Complete Product and Documentation Context', 'Talk to your crew in Slack', 'tree/main/docs']) {
+  for (const phrase of ['Complete Product and Documentation Context', 'Talk to your crew in Slack', 'agentworks-releases/releases/latest']) {
     if (!llmsFull.includes(phrase)) fail(`llms-full.txt missing ${phrase}`);
   }
+  if (privateRepoRe.test(llmsFull)) fail('llms-full.txt links private manishiitg/agentworks repo');
 
   const sitemap = readDist('sitemap.xml');
   for (const route of ['/', '/platform/', '/brain/', '/pricing/', '/agents/', '/solutions/shopify/', '/docs/', '/docs/guides/slack/']) {
@@ -430,7 +435,7 @@ function assertDeployPayload() {
 
   const docsHome = readDist('docs/index.html');
   if (!/<h1>AgentWorks guides<\/h1>/.test(docsHome)) fail('docs/index.html lacks the guides headline');
-  for (const needle of ['href="/docs/guides/slack/"', 'https://github.com/manishiitg/agentworks/tree/main/docs', 'class="docs-dev-home"', 'class="docs-dev-link"']) {
+  for (const needle of ['href="/docs/guides/slack/"', 'href="/download/#server"', 'class="docs-dev-home"', 'class="docs-dev-link"']) {
     if (!docsHome.includes(needle)) fail(`docs/index.html missing ${needle}`);
   }
 

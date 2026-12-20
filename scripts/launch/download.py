@@ -1,8 +1,8 @@
 # /download/: how to get the app (macOS Apple Silicon + Intel) or self-host on Linux.
-# The macOS installer lives in the product repo; agentworkshq.com/install.sh redirects to it (_redirects).
+# Public installers and releases live in manishiitg/agentworks-releases; agentworkshq.com/install.sh redirects there (_redirects).
 INSTALL_CMD='curl -fsSL https://agentworkshq.com/install.sh | bash'
 NPX_CMD='npx --yes @manishiitg/agentworks'
-SERVER_CMD='curl -fsSL https://raw.githubusercontent.com/manishiitg/agentworks/main/deploy/server/install.sh | sudo bash'
+SERVER_CMD='curl -fsSL https://raw.githubusercontent.com/manishiitg/agentworks-releases/main/server-install.sh | sudo bash'
 FAQ_DOWNLOAD=[
  ("Can my company self-host AgentWorks inside our own VPC?","Yes. Install the Mac desktop app for local evaluation or deploy the 24/7 AgentWorks server on your own Ubuntu or Debian Linux machine inside your cloud VPC or on-prem network, using the AI plans you already pay for. If you want hands-on help, we also offer a four-week done-with-you rollout."),
  ("Does the app send analytics or tracking home?","No. There is no analytics, tracking, or crash-reporting SDK in the app, and nothing is sent to agentworkshq.com. The desktop app only checks GitHub for new releases, and your login files stay on your machine unless you explicitly move them to your own server."),
@@ -26,7 +26,7 @@ download_body=f'''  <main id="main">
           <p class="dl-k">macOS &middot; Apple Silicon &amp; Intel</p>
           <p class="dl-step">Open <b>Terminal</b>, paste this line and press Return:</p>
           <div class="dl-cmd"><code id="install-cmd">{INSTALL_CMD}</code><button type="button" class="btn btn-primary btn-sm" data-copy="install-cmd">Copy</button></div>
-          <p class="dl-note">Already have Node.js? Run <code>{NPX_CMD}</code> instead. Installs <b>AgentWorks.app</b> and the <code>agentworks</code> CLI, then opens the app. <a href="https://raw.githubusercontent.com/manishiitg/agentworks/main/install.sh" target="_blank" rel="noreferrer">Read the script</a> &middot; <a href="{GH}/releases" target="_blank" rel="noreferrer">All releases</a></p>
+          <p class="dl-note">Already have Node.js? Run <code>{NPX_CMD}</code> instead. Installs <b>AgentWorks.app</b> and the <code>agentworks</code> CLI, then opens the app. <a href="https://raw.githubusercontent.com/manishiitg/agentworks-releases/main/install.sh" target="_blank" rel="noreferrer">Read the script</a> &middot; <a href="{GH_RELEASES}/releases" target="_blank" rel="noreferrer">All releases</a></p>
         </div>
       </div>
     </section>
@@ -37,7 +37,7 @@ download_body=f'''  <main id="main">
           <p class="dl-k">Linux server &middot; Ubuntu / Debian (x86_64) &middot; 24/7 Team workspace</p>
           <p class="dl-step">Run on any AWS, GCP, Hetzner or on-prem VM to set up HTTPS, an admin account and your team&rsquo;s accounts:</p>
           <div class="dl-cmd"><code id="server-cmd">{SERVER_CMD}</code><button type="button" class="btn btn-primary btn-sm" data-copy="server-cmd">Copy</button></div>
-          <p class="dl-note">Your team opens it from any browser or connects their Mac apps to join shared Teams and run 24/7 online agents. <a href="{GH}/blob/main/deploy/README.md" target="_blank" rel="noreferrer">Deployment docs</a> &middot; <a href="{GH}" target="_blank" rel="noreferrer">GitHub repo</a></p>
+          <p class="dl-note">Your team opens it from any browser or connects their Mac apps to join shared Teams and run 24/7 online agents. <a href="https://raw.githubusercontent.com/manishiitg/agentworks-releases/main/server-install.sh" target="_blank" rel="noreferrer">Read the server script</a> &middot; <a href="/docs/">Setup guides</a> &middot; <a href="/vault/">Security architecture</a></p>
         </div>
       </div>
     </section>

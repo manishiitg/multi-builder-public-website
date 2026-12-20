@@ -37,7 +37,7 @@ AgentWorks deploys inside your own VPC or on-prem servers (macOS desktop app for
   - [Talk to your agents in Slack](https://agentworkshq.com/docs/guides/slack/): mentions, threads and approvals from Slack.
   - [Talk to your agents on WhatsApp](https://agentworkshq.com/docs/guides/whatsapp/): QR pairing, status and approvals from chat.
   - [Share secrets safely](https://agentworkshq.com/docs/guides/share-secrets/): one key in Vault that the team's agents can use, without pasting it around.
-  - [Developer docs on GitHub](https://github.com/manishiitg/agentworks/tree/main/docs): install, architecture, MCP, security, self-hosting.
+  - [Self-host & server install](https://agentworkshq.com/download/#server): macOS app and one-command Ubuntu/Debian Linux VPC server install.
 
 ## Machine-Readable Sources
 
@@ -49,9 +49,9 @@ AgentWorks deploys inside your own VPC or on-prem servers (macOS desktop app for
 
 - [Free agent tools catalog](https://agentworkshq.com/free-tools/): Sourced free API tiers, trial credits and a read-only discovery MCP.
 - [Latest macOS release](https://github.com/manishiitg/agentworks-releases/releases/latest): Current public release and installer artifacts (Apple Silicon & Intel).
-- [Repository docs](https://github.com/manishiitg/agentworks/tree/main/docs): Full implementation documentation.
-- [Deployment docs](https://github.com/manishiitg/agentworks/tree/main/deploy): One-command Linux server installer, VM and self-hosting docs.
-- [Secrets docs](https://github.com/manishiitg/agentworks/blob/main/docs/core/secrets.md): How secrets are stored and reach work.
+- [Guides & setup docs](https://agentworkshq.com/docs/): Plain-language setup guides for Slack, WhatsApp, Vault, Gmail, browser, and coding CLIs.
+- [Self-hosted VPC install](https://agentworkshq.com/download/#server): One-command Linux server installer and macOS desktop app.
+- [Vault, MCP & security architecture](https://agentworkshq.com/vault/): 4-scope Vault secret management, MCP governance, and OS-level sandboxing.
 
 ## Key Concepts
 

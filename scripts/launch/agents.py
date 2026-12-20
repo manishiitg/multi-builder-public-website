@@ -13,7 +13,7 @@ body=f'''  <main id="main" data-tpl-filter>
       <div class="wrap">
         <p class="kicker">Premade agents</p>
         <h1>Premade agents, ready to start today. <span class="dim">{_tpl.N_CREW} of them.</span></h1>
-        <p class="lede">Agents for sales, support, finance, marketing, operations, product and engineering. Your team asks them in the app, Slack, WhatsApp or its own AI, hands them work, and lets their routine jobs run. We adapt them to your tools and rules during setup. Each ships with its setup steps, the tools it needs and guardrails that ask before anything reaches a customer. The source is public: read any of them, and modify them locally for development and testing.</p>
+        <p class="lede">Agents for sales, support, finance, marketing, operations, product and engineering. Your team asks them in the app, Slack, WhatsApp or its own AI, hands them work, and lets their routine jobs run. We adapt them to your tools and rules during setup. Each ships as a versioned Markdown skill package with setup steps, required tools and guardrails that ask before anything reaches a customer.</p>
         <label class="search"><span class="sr-only">Search agents</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <input type="search" placeholder="Search: invoices, refunds, Shopify, SEO, incidents…" data-tpl-search>
@@ -37,10 +37,10 @@ body=f'''  <main id="main" data-tpl-filter>
       <div class="wrap">
         <div class="section-head reveal">
           <p class="kicker">Agent library</p>
-          <h2>Read every agent before you install it.</h2>
-          <p class="lede">Each agent is a versioned, plain-Markdown skill package with its setup checks, required tools and guardrails. Each is a starting point we adapt to your tools and rules; your engineers can read and extend them.</p>
+          <h2>Inspect every agent before you deploy it.</h2>
+          <p class="lede">Each agent is a versioned, plain-Markdown skill package with its setup checks, required tools and guardrails. Each is a starting point we adapt to your tools and rules inside your own VPC; your engineers can read and extend them directly in your workspace.</p>
         </div>
-        <p class="center-row"><a class="btn btn-ghost" href="{_tpl.GH_PLAYBOOKS}" target="_blank" rel="noreferrer">Browse the library on GitHub</a></p>
+        <p class="center-row"><a class="btn btn-primary" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a setup call</a> <a class="btn btn-ghost" href="/download/">Self-host in your VPC</a></p>
       </div>
     </section>
 

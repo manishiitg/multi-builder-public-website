@@ -29,7 +29,7 @@ Still intentionally pending:
 - recapture any remaining product screenshots that contain legacy app branding
 - publish the repository migration as the next evidence-backed build-in-public update
 
-The canonical source, install, and release URLs now use `https://github.com/manishiitg/agentworks`. The former GitHub URL redirects for compatibility and must not be reused as a new repository name.
+Public install scripts and release artifacts live at `https://github.com/manishiitg/agentworks-releases`, and public plugins at `https://github.com/manishiitg/agentworks-plugins`. Do not link the private product source repository from public website pages.
 
 Some internal website file names still use `runloop_site.js` / `runloop.css`. Treat those as implementation filenames, not public branding. Current Homepage and Product page assets use real AgentWorks-branded captures without website-added brand overlays. Older unused assets may still show Runloop and should not be restored to public routes.
 

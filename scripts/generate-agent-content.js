@@ -1,9 +1,8 @@
 #!/usr/bin/env node
-// Website docs are user Guides only; developer docs live on GitHub
-// (https://github.com/manishiitg/agentworks/tree/main/docs). This script
-// renders docs-guides/*.md to /docs/guides/<slug>/, the Guides home to
-// /docs/, raw guide Markdown to /docs-guides/*.md, plus sitemap.xml and
-// llms-full.txt. Retired developer routes 301 to GitHub via _redirects.
+// Website docs are user Guides. This script renders docs-guides/*.md to
+// /docs/guides/<slug>/, the Guides home to /docs/, raw guide Markdown to
+// /docs-guides/*.md, plus sitemap.xml and llms-full.txt. Retired developer
+// routes 301 to /docs/ or /vault/ via _redirects.
 const fs = require('fs');
 const path = require('path');
 const { Marked } = require('../assets/vendor/marked-18.0.6/marked.umd.js');
@@ -15,8 +14,8 @@ const dist = path.join(root, 'dist');
 const guidesRoot = path.join(root, 'docs-guides');
 const guidesDist = path.join(dist, 'docs-guides');
 const siteOrigin = 'https://agentworkshq.com';
-const repoUrl = 'https://github.com/manishiitg/agentworks';
-const devDocsUrl = `${repoUrl}/tree/main/docs`;
+const releasesUrl = 'https://github.com/manishiitg/agentworks-releases/releases/latest';
+const selfHostUrl = '/download/#server';
 const buildDate = new Date().toISOString().slice(0, 10);
 const launchV = /V='([^']+)'/.exec(fs.readFileSync(path.join(__dirname, 'launch', 'partials.py'), 'utf8'))[1];
 
@@ -96,9 +95,8 @@ function resolveDocLink(href, currentPath, publicRoutes) {
   const resolved = path.posix.normalize(path.posix.join(base, clean)).replace(/^\.\//, '');
   const docKey = resolved.replace(/\.md$/i, '');
   if (publicRoutes.has(docKey)) return `${publicRoutes.get(docKey)}${suffix}`;
-  // Anything we don't publish (source files, internal docs) links to the public repo.
-  const repoPath = resolved.replace(/^(\.\.\/)+/, '');
-  return `${repoUrl}/blob/main/${repoPath}${suffix}`;
+  // Any unmapped relative path falls back to the public Guides index.
+  return `/docs/${suffix}`;
 }
 
 function renderMarkdown(markdown, currentPath, publicRoutes) {
@@ -193,7 +191,7 @@ function sidebarHtml(nav, currentRoute) {
     }).join('');
     return `<div class="docs-nav-group"><p>${escapeHtml(entry.group)}</p><ul>${items}</ul></div>`;
   }).join('');
-  return `<nav aria-label="Docs">${groups}<p class="docs-dev-link">Building or self-hosting? <a href="${devDocsUrl}">Developer docs on GitHub</a></p></nav>`;
+  return `<nav aria-label="Docs">${groups}<p class="docs-dev-link">Self-hosting in your VPC? <a href="${selfHostUrl}">Install &amp; server setup</a></p></nav>`;
 }
 
 function tocHtml(toc) {
@@ -365,7 +363,7 @@ function sectionHome({ title, description, route, kicker, intro, nav, crumbs, de
     return `<section class="docs-section-group"><h2 id="${slugify(group)}">${escapeHtml(group)}</h2><ul>${items}</ul></section>`;
   }).join('');
   const toc = nav.map(({ group }) => ({ level: 2, text: group, id: slugify(group) }));
-  const articleHtml = `<p class="docs-section-lede">${escapeHtml(intro)}</p><div class="docs-sections">${groups}</div>${devLink ? `<p class="docs-dev-home">Building on or self-hosting AgentWorks? <a href="${devDocsUrl}">Developer docs are on GitHub →</a></p>` : ''}`;
+  const articleHtml = `<p class="docs-section-lede">${escapeHtml(intro)}</p><div class="docs-sections">${groups}</div>${devLink ? `<p class="docs-dev-home">Self-hosting AgentWorks in your VPC? <a href="${selfHostUrl}">Mac &amp; Linux server install →</a></p>` : ''}`;
   const output = path.join(dist, route, 'index.html');
   fs.mkdirSync(path.dirname(output), { recursive: true });
   fs.writeFileSync(output, pageTemplate({
@@ -400,10 +398,9 @@ const llmsFull = [
   '# AgentWorks: Complete Product and Documentation Context',
   '',
   'Canonical website: https://agentworkshq.com/',
-  'Source code (MIT License): https://github.com/manishiitg/agentworks',
-  'Latest release: https://github.com/manishiitg/agentworks-releases/releases/latest',
+  `Latest release: ${releasesUrl}`,
   '',
-  'Developer docs (install, architecture, workflow manifest, MCP, providers, security, self-hosting): https://github.com/manishiitg/agentworks/tree/main/docs',
+  'Self-hosted install & guides: https://agentworkshq.com/download/ · https://agentworkshq.com/docs/ · https://agentworkshq.com/vault/',
   '',
   '## Products, offer and company (current)',
   '',

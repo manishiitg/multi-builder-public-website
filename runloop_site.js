@@ -379,7 +379,7 @@ function MarketingNav({ current = 'home' }) {
         )
       ),
       h('div', { className: 'mk-nav-actions' },
-        h('a', { href: 'https://github.com/manishiitg/agentworks', target: '_blank', rel: 'noreferrer' }, 'GitHub'),
+        h('a', { href: 'https://github.com/manishiitg/agentworks-releases/releases', target: '_blank', rel: 'noreferrer' }, 'Releases'),
         h('a', { className: 'mk-btn mk-btn-small', href: SIGNUP_URL, target: '_blank', rel: 'noreferrer' }, 'Book a call')
       )
     )
@@ -418,7 +418,7 @@ function InstallCommandCard({
   const [copied, setCopied] = React.useState(false);
   const actionLinks = links || [
     ['Latest release', 'https://github.com/manishiitg/agentworks-releases/releases/latest'],
-    ['GitHub', 'https://github.com/manishiitg/agentworks'],
+    ['Releases', 'https://github.com/manishiitg/agentworks-releases/releases'],
     ['Reference map', marketingHash('docs', 'reference-map')]
   ];
 
@@ -816,10 +816,10 @@ function GetStartedCTA() {
       title: 'Inspect and extend the runtime.',
       description: 'Read the implementation docs, connect MCP servers, add model providers, and adapt workflow skills.',
       action: 'View source',
-      href: 'https://github.com/manishiitg/agentworks',
+      href: 'https://github.com/manishiitg/agentworks-releases/releases',
       secondary: 'Reference map',
       secondaryHref: marketingHash('docs', 'reference-map'),
-      proof: ['open source', 'Go runtime', 'workflow docs']
+      proof: ['self-hosted', 'Go runtime', 'VPC guides']
     },
     {
       label: 'Team/server',
@@ -828,7 +828,7 @@ function GetStartedCTA() {
       action: 'Book architecture call',
       href: SALES_CALL_URL,
       secondary: 'Deployment docs',
-      secondaryHref: 'https://github.com/manishiitg/agentworks/tree/main/deploy',
+      secondaryHref: '/download/#server',
       proof: ['dedicated server', 'Kubernetes', 'Azure VM']
     }
   ];
@@ -920,7 +920,7 @@ function TrustSection({ items }) {
         ),
         h('div', { className: 'mk-v29-deploy-actions' },
           h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release'),
-          h('a', { className: 'mk-btn mk-btn-secondary', href: 'https://github.com/manishiitg/agentworks/tree/main/deploy', target: '_blank', rel: 'noreferrer' }, 'Deploy docs')
+          h('a', { className: 'mk-btn mk-btn-secondary', href: '/download/#server', target: '_blank', rel: 'noreferrer' }, 'Deploy docs')
         )
       ),
       h('div', { className: 'mk-v29-deploy-grid' },
@@ -1062,7 +1062,7 @@ function DeveloperQuickstartBand() {
         actionsClassName: 'mk-doc-command-actions mk-v40-command-actions',
         links: [
           ['Latest release', 'https://github.com/manishiitg/agentworks-releases/releases/latest'],
-          ['Source repo', 'https://github.com/manishiitg/agentworks'],
+          ['Self-host', '/download/#server'],
           ['Docs', marketingPath('docs')]
         ]
       }),
@@ -1082,14 +1082,14 @@ function DeveloperQuickstartBand() {
 function PublicProofStrip() {
   const proofs = [
     {
-      title: 'Open-source runtime',
+      title: 'Self-hosted runtime',
       label: 'GitHub',
       href: 'https://github.com/manishiitg/agentworks-releases/releases/latest'
     },
     {
       title: 'Mac app install',
       label: 'Release',
-      href: 'https://github.com/manishiitg/agentworks'
+      href: 'https://github.com/manishiitg/agentworks-releases/releases'
     },
     {
       title: 'Local + server workspaces',
@@ -1773,7 +1773,7 @@ function AgentWorksHome() {
   ];
   const trustItems = [
     {
-      title: 'Open-source release path',
+      title: 'Self-hosted release path',
       description: 'Install from public releases, inspect the runtime, and trace product behavior back to the repository.',
       evidence: 'release artifacts + install script',
       href: 'https://github.com/manishiitg/agentworks-releases/releases/latest'
@@ -1782,19 +1782,19 @@ function AgentWorksHome() {
       title: 'Scoped credential model',
       description: 'Use global, user, and workflow secrets with runtime injection instead of leaving credentials in prompts or chat history.',
       evidence: 'AES-256-GCM + selected secrets',
-      href: 'https://github.com/manishiitg/agentworks/blob/main/docs/core/secrets.md'
+      href: '/vault/'
     },
     {
       title: 'Server deployment options',
       description: 'Move shared agent execution to your own environment when client work or team workflows need a controlled server.',
       evidence: 'dedicated VM + Azure + Kubernetes',
-      href: 'https://github.com/manishiitg/agentworks/tree/main/deploy'
+      href: '/download/#server'
     },
     {
       title: 'Evidence after every run',
       description: 'Keep cost, reports, screenshots, browser state, logs, skills, and artifacts connected to the workflow after execution.',
       evidence: 'reports + Pulse + artifacts',
-      href: 'https://github.com/manishiitg/agentworks/blob/main/docs/workflow/self_improvement_and_reporting.md'
+      href: '/platform/'
     }
   ];
   const homeTourItems = [tourItems[0], tourItems[1], tourItems[2], tourItems[5]];
@@ -2025,8 +2025,8 @@ function UseCasesPage() {
 }
 
 
-const DOCS_SOURCE_ROOT = 'https://github.com/manishiitg/agentworks/blob/main/docs';
-const DOCS_REPO_ROOT = 'https://github.com/manishiitg/agentworks/blob/main';
+const DOCS_SOURCE_ROOT = '/docs';
+const DOCS_REPO_ROOT = '/docs';
 
 function docsArticleHref(docPath, hash = '') {
   const encodedPath = String(docPath).split('/').map(part => encodeURIComponent(part)).join('/');
@@ -2081,7 +2081,7 @@ function resolveDocsLink(currentDoc, rawValue, isImage = false) {
     return `/docs-content/${resolved.slice(5)}${hash}`;
   }
   if (isImage) {
-    return `https://raw.githubusercontent.com/manishiitg/agentworks/main/${resolved}${hash}`;
+    return `/docs/${hash}`;
   }
   return `${DOCS_REPO_ROOT}/${resolved}${hash}`;
 }
@@ -2363,7 +2363,7 @@ function DocsPage() {
         h('nav', { 'aria-label': 'Docs sections' },
           docLinks.map(link => h('a', { key: link[0], href: link[1] }, link[0]))
         ),
-        h('a', { className: 'mk-doc-github', href: 'https://github.com/manishiitg/agentworks/tree/main/docs', target: '_blank', rel: 'noreferrer' }, 'Browse source')
+        h('a', { className: 'mk-doc-github', href: '/docs/', target: '_blank', rel: 'noreferrer' }, 'All guides')
       ),
       h('article', { className: 'mk-doc-content' },
         h('section', { id: 'overview', className: 'mk-doc-hero mk-doc-minimal-hero' },
@@ -2393,7 +2393,7 @@ function DocsPage() {
             className: 'mk-doc-command-minimal',
             links: [
               ['Latest release', 'https://github.com/manishiitg/agentworks-releases/releases/latest'],
-              ['GitHub', 'https://github.com/manishiitg/agentworks']
+              ['Releases', 'https://github.com/manishiitg/agentworks-releases/releases']
             ]
           })
         ),
@@ -2490,7 +2490,7 @@ function UpdatesPage() {
             ),
             h('div', { className: 'mk-hero-actions' },
               h('a', { className: 'mk-btn', href: latest.url, target: '_blank', rel: 'noreferrer' }, 'Open latest release'),
-              h('a', { className: 'mk-btn mk-btn-secondary', href: 'https://github.com/manishiitg/agentworks/commits/main', target: '_blank', rel: 'noreferrer' }, 'View commits'),
+              h('a', { className: 'mk-btn mk-btn-secondary', href: 'https://github.com/manishiitg/agentworks-releases/releases', target: '_blank', rel: 'noreferrer' }, 'All releases'),
               h('a', { className: 'mk-text-link', href: marketingPath('docs') }, 'Read docs')
             )
           ),
@@ -2581,8 +2581,8 @@ function UpdatesPage() {
           ),
           h('div', null,
             h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release'),
-            h('a', { className: 'mk-btn mk-btn-secondary', href: 'https://github.com/manishiitg/agentworks', target: '_blank', rel: 'noreferrer' }, 'Source repo'),
-            h('a', { className: 'mk-text-link', href: 'https://github.com/manishiitg/agentworks/tree/main/deploy', target: '_blank', rel: 'noreferrer' }, 'Deployment docs')
+            h('a', { className: 'mk-btn mk-btn-secondary', href: '/download/#server' }, 'Self-host VPC'),
+            h('a', { className: 'mk-text-link', href: '/download/#server', target: '_blank', rel: 'noreferrer' }, 'Deployment docs')
           )
         )
       )
@@ -2724,7 +2724,7 @@ function HowPage() {
     ['Learning', 'What should the next run know or do differently?']
   ];
   const howFaqs = [
-    { question: 'What is AgentWorks?', answer: 'AgentWorks is an open-source desktop control plane for AI and coding-agent fleets. It wraps Claude Code, Codex CLI, Cursor, Gemini, browser workers, MCP tools, schedules, secrets, Pulse, costs, approvals, evidence, reports, and reusable skills into one operating loop.' },
+    { question: 'What is AgentWorks?', answer: 'AgentWorks is an enterprise self-hosted control plane for AI and coding-agent fleets. It wraps Claude Code, Codex CLI, Cursor, Gemini, browser workers, MCP tools, schedules, secrets, Pulse, costs, approvals, evidence, reports, and reusable skills into one operating loop.' },
     { question: 'How does AgentWorks keep every run inspectable?', answer: 'Every run retains reports, logs, screenshots, source health, cost, approvals, and goal evidence. Pulse separates bugs from goal drift so operators review exceptions instead of every run.' },
     { question: 'What do Pulse and Goal Advisor do?', answer: 'Goal Advisor critiques the workflow and asks bounded questions. Auto Improve applies low-risk fixes, proposes larger changes, and turns approved knowledge into better context for the next run.' },
     { question: 'What is Auto Improve, and who approves changes?', answer: 'Auto Improve proposes bounded workflow changes from evidence; humans approve risky writes, production changes, major replans, and promoted skills.' }
@@ -2934,7 +2934,7 @@ function MarketingFooter() {
     h('div', { className: 'mk-shell mk-footer-grid' },
       h('div', null,
         h(ProductLogo),
-        h('p', null, 'AI teammates that own a goal. Open source, hosted for $99 a month, or deployed in your own cloud.')
+        h('p', null, 'Human + AI Teammates. Self-hosted inside your own VPC or rolled out with our team in four weeks.')
       ),
       h('div', null,
         h('strong', null, 'Product'),
@@ -2946,8 +2946,8 @@ function MarketingFooter() {
         h('a', { href: marketingPath('docs') }, 'Docs')
       ),
       h('div', null,
-        h('strong', null, 'Open source'),
-        h('a', { href: 'https://github.com/manishiitg/agentworks', target: '_blank', rel: 'noreferrer' }, 'GitHub'),
+        h('strong', null, 'Releases'),
+        h('a', { href: 'https://github.com/manishiitg/agentworks-releases/releases', target: '_blank', rel: 'noreferrer' }, 'Releases'),
         h('a', { href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release'),
         h('a', { href: 'https://modelcontextprotocol.io/docs/getting-started/intro', target: '_blank', rel: 'noreferrer' }, 'MCP')
       ),

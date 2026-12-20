@@ -1,7 +1,7 @@
 import html, json, sys
 from pathlib import Path
 
-# Premade agents come from the product's open-source catalog, snapshotted into catalog.json
+# Premade agents come from the product's agent catalog, snapshotted into catalog.json
 # by sync_catalog.py. Only the Crew agents are shown (owner 2026-11-28: Goals are no longer offered).
 CATALOG = json.loads((Path(__file__).resolve().parent / "catalog.json").read_text())
 CREW = [dict(x, kind="crew") for x in CATALOG["crew"]]
@@ -10,7 +10,6 @@ ALL = CREW
 _OUT = Path(__file__).resolve().parent / "card_outcomes.json"
 OUTCOMES = json.loads(_OUT.read_text()) if _OUT.exists() else {}
 N_CREW = len(CREW)
-GH_PLAYBOOKS = "https://github.com/manishiitg/agentworks/tree/main/playbooks/crew-agents"
 
 # Filter tabs on /agents/, in page order.
 TEAMS = [
@@ -50,7 +49,7 @@ def card(t, heading="h3"):
             <{heading}>{e(t["name"])}</{heading}>
             <p>{e(outcome or t["purpose"])}</p>
             {role}
-            <div class="tpl-foot">{kind}<a class="tpl-src" href="{e(t["source"])}" target="_blank" rel="noreferrer">Source</a></div>
+            <div class="tpl-foot">{kind}<a class="tpl-src" href="/pricing/">Adapt for your team</a></div>
           </article>'''
 
 
