@@ -1652,7 +1652,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   border: 1px solid var(--line-2);
   border-left: 4px solid var(--terra);
   border-radius: 14px;
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-card);
   max-width: 820px;
 }
 .mf-def-k {
@@ -1702,7 +1702,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   background: var(--surface);
   border: 1px solid var(--line-2);
   border-radius: 16px;
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-card);
 }
 .pd-section-alt .mf-row { background: var(--bg); }
 .mf-num {
@@ -1743,7 +1743,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   gap: 10px;
 }
 .mf-diag.is-dark {
-  background: var(--dark);
+  background: var(--dark-surface);
   color: #f4f1ea;
   border-color: var(--dark-line);
 }
@@ -1823,7 +1823,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   background: var(--surface);
   border: 1px solid var(--line-2);
   border-radius: 14px;
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-card);
 }
 .mf-table {
   width: 100%;
@@ -1852,7 +1852,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .mf-audit-banner {
   margin-bottom: 26px;
   padding: 24px;
-  background: var(--dark);
+  background: var(--dark-surface);
   color: #f4f1ea;
   border-radius: 16px;
   border: 1px solid var(--dark-line);
