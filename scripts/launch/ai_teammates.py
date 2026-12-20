@@ -5,19 +5,20 @@ MF_FAQ=[
   ("What is an AI-native company?","A company that moves past buying solo AI chat seats and builds 24/7 AI Teammates that own repeatable work across departments, run inside company governance and Vault guardrails, and improve every week from real usage."),
   ("Why aren't shared CLAUDE.md files or chat seats enough?","Static Markdown files go stale quickly, cannot hold scoped company credentials or execute real actions, cannot be reached by PMs or support in Slack or Linear, and never improve from incoming questions. Shared chat plans still leave sessions siloed on individual laptops."),
   ("Do developers have to stop using local coding CLIs like Claude Code or Codex?","No. Forcing builders off their local setups kills adoption. Engineers build locally in Claude Code, Codex, Cursor, Antigravity, or Pi, then move any working agent onto the company server in one click with Run Online."),
+  ("How is a Human + AI Teammate different from a fully autonomous bot?","Unsupervised autonomous bots run without a clear owner, drift silently, and create unacceptable production risk. Every AgentWorks AI Teammate has a human owner steering it in their Main Thread, answers safe questions 24/7, pauses for 1-click Needs-you approval before risky actions, can be watched or interrupted live at any time, and only persists lessons humans approve via /learn."),
   ("How do governance, secret management, MCP management, and logging work together?","Every online AI Teammate runs inside your VPC using Space-scoped 4-scope Vault secrets (never personal Gmail or Slack logins), off-by-default MCP tool grants with admin review on new tools, 1-click Needs-you approvals on risky actions, and full audit logging of requester, approver, tools used, and model cost."),
 ]
 
 ai_teammates_body=f'''  <main id="main">
     <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">Why AI Teammates &middot; Building an AI-Native Company</p>
+        <p class="kicker">Why Human + AI Teammates &middot; Building an AI-Native Company</p>
         <h1>Your people use AI. <span class="dim">Your company still doesn&rsquo;t.</span></h1>
-        <p class="lede">Most companies bought AI seats and expected company-wide acceleration. Instead, know-how stayed trapped on solo laptops, experts became human Slack routers, and security teams got zero governance over what agents touch.</p>
+        <p class="lede">Most companies bought AI seats and expected company-wide acceleration &mdash; or tested autonomous bots nobody trusted near production. Know-how stayed trapped on solo laptops, experts became human Slack routers, and security teams got zero governance over what agents touch.</p>
 
         <div class="mf-def">
           <p class="mf-def-k">Plain Definition</p>
-          <p>An <strong>AI-native company</strong> turns the agents its best people build into <strong>24/7 AI Teammates</strong> &mdash; governed roles that own repeatable work across departments, run inside your own VPC with scoped secrets and MCP controls, and get smarter every week.</p>
+          <p>An <strong>AI-native company</strong> doesn&rsquo;t turn loose unsupervised black-box bots. It pairs its people with <strong>Human + AI Teammates</strong> &mdash; governed 24/7 roles owned, steered, and approved by your experts, running inside your own VPC with scoped secrets and MCP controls, and getting smarter every week.</p>
         </div>
 
         <nav class="mf-toc" aria-label="On this page">
@@ -135,8 +136,8 @@ ai_teammates_body=f'''  <main id="main">
           </div>
           <div class="pd-gap-col">
             <div class="pd-gap-num">03</div>
-            <h3>&ldquo;Must devs leave laptops for cloud sandboxes?&rdquo;</h3>
-            <p>Forcing engineers to abandon their local Claude Code or Codex setups and re-enter keys, skills, and repos into a cloud bot kills adoption in one session. Let builders build locally, then move working agents online in one click.</p>
+            <h3>&ldquo;Why not deploy fully autonomous bots?&rdquo;</h3>
+            <p>Unsupervised black-box bots run without a human owner, silently drift, fail security review, and force engineers off their local setups. Real adoption comes from <strong>Human + AI Teammates</strong> &mdash; built locally, owned by an expert, interruptible live, and gated by 1-click sign-off before risky actions.</p>
           </div>
         </div>
 
@@ -146,40 +147,40 @@ ai_teammates_body=f'''  <main id="main">
               <tr>
                 <th>Capability</th>
                 <th>Solo AI Chat Seats</th>
-                <th>Static CLAUDE.md / Docs</th>
-                <th class="is-aw">24/7 AI Teammates</th>
+                <th>Unsupervised Autonomous Bots</th>
+                <th class="is-aw">Human + AI Teammates</th>
               </tr>
             </thead>
             <tbody>
               <tr>
+                <td>Human ownership &amp; control</td>
+                <td>Private per laptop</td>
+                <td>No clear owner; black-box drift</td>
+                <td class="is-aw">Owned by an expert; steer or interrupt live</td>
+              </tr>
+              <tr>
                 <td>Usable by the whole team</td>
                 <td>Trapped in private tabs</td>
-                <td>Devs only; ignored by ops/GTM</td>
+                <td>High setup friction; ignored by teams</td>
                 <td class="is-aw">Anyone asks via Web, Slack, Linear, or CLI</td>
               </tr>
               <tr>
                 <td>Secret &amp; MCP management</td>
                 <td>Local keys &amp; personal logins</td>
-                <td>Cannot hold keys or run tools</td>
+                <td>Broad tokens or unmanaged connectors</td>
                 <td class="is-aw">4-scope Vault + admin-governed MCPs</td>
               </tr>
               <tr>
                 <td>Real company actions</td>
-                <td>Manual copy-paste or risky local shell</td>
-                <td>Text only &mdash; cannot act</td>
-                <td class="is-aw">Real pipelines &amp; tools with 1-click Needs-you sign-off</td>
+                <td>Manual copy-paste or risky shell</td>
+                <td>Unreviewed changes in production</td>
+                <td class="is-aw">Instant answers; 1-click Needs-you sign-off before risky actions</td>
               </tr>
               <tr>
-                <td>Logging &amp; audit trail</td>
-                <td>Fragmented across personal accounts</td>
-                <td>None</td>
-                <td class="is-aw">Every run, tool call, approval &amp; model cost logged</td>
-              </tr>
-              <tr>
-                <td>Improves over time</td>
-                <td>Repeats the same mistakes</td>
-                <td>Rots unless manually edited</td>
-                <td class="is-aw">Compounds in Memory, Skills &amp; Git-backed Brain</td>
+                <td>Logging &amp; learning</td>
+                <td>Fragmented; repeats mistakes</td>
+                <td>Opaque runs; unsupervised drift</td>
+                <td class="is-aw">Full run &amp; cost log; human-curated /learn into Memory, Skills &amp; Brain</td>
               </tr>
             </tbody>
           </table>
@@ -259,18 +260,18 @@ ai_teammates_body=f'''  <main id="main">
           <article class="mf-row reveal">
             <div>
               <span class="mf-num">Principle 04</span>
-              <h3>Safe actions, never all-or-nothing access</h3>
-              <p>Companies shouldn&rsquo;t have to choose between an unsafe bot with raw credentials and a useless chat toy. Online AI Teammates run strictly on Space-scoped Vault credentials and approved MCPs &mdash; never personal logins.</p>
+              <h3>Human + AI &mdash; never autonomous black boxes</h3>
+              <p>Companies shouldn&rsquo;t choose between runaway autonomous bots with raw credentials and useless chat toys. Every AI Teammate has a human owner, runs strictly on Space-scoped Vault credentials and approved MCPs, and can be watched or interrupted live at any moment.</p>
               <ul class="mf-pts">
                 <li>Company rules in <code>TEAM_INSTRUCTIONS.md</code> guide every agent automatically.</li>
-                <li>Risky deploys, merges, refunds, or outward sends pause for 1-click <strong>Needs-you</strong> lead approval.</li>
+                <li>Safe questions answer 24/7; risky deploys, merges, refunds, or outward sends pause for 1-click <strong>Needs-you</strong> human sign-off.</li>
               </ul>
             </div>
             <div class="mf-diag is-dark">
-              <div class="mf-diag-head"><span>Needs You &middot; Human Sign-Off</span><span class="mf-pill is-ok">Attributed</span></div>
+              <div class="mf-diag-head"><span>Human + AI &middot; Needs-You Sign-Off</span><span class="mf-pill is-ok">Human-owned</span></div>
               <div class="mf-diag-rows">
                 <div class="mf-drow"><span>Action: Restart staging checkout service</span><small>Space Vault</small></div>
-                <div class="mf-drow is-mid"><span>Requested by: Maya (QA) via Slack</span><small>Paused</small></div>
+                <div class="mf-drow is-mid"><span>Requested by: Maya (QA) via Slack</span><small>Paused for human</small></div>
                 <div class="mf-drow is-good"><span>Approved by: Alex (DevOps Lead)</span><small>Logged &amp; ran</small></div>
               </div>
             </div>
@@ -279,11 +280,11 @@ ai_teammates_body=f'''  <main id="main">
           <article class="mf-row reveal">
             <div>
               <span class="mf-num">Principle 05</span>
-              <h3>Every question makes the company smarter</h3>
-              <p>When a teammate corrects an agent or answers a tricky edge case, that knowledge should stick for the whole company &mdash; not vanish when a tab closes.</p>
+              <h3>Human-curated learning that compounds</h3>
+              <p>AI Teammates never silently rewrite company rules on their own. When a teammate corrects an agent or solves a tricky edge case, a human promotes the lesson once &mdash; and the whole company keeps it.</p>
               <ul class="mf-pts">
                 <li>Short facts live in <strong>Memory</strong>, repeatable procedures update <strong>Skills</strong>, and shared org knowledge lives in Git-backed <strong>Brain</strong>.</li>
-                <li>Each week, your AI Teammates handle more repeatable work with fewer escalations.</li>
+                <li>Each week, your Human + AI Teammates handle more repeatable work with zero silent drift.</li>
               </ul>
             </div>
             <div class="mf-diag">

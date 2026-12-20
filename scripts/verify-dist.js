@@ -17,7 +17,6 @@ const requiredFiles = [
   'launch.css',
   'launch.js',
   'analytics.js',
-  'x-pixel.js',
   'site-header.css',
   'site-header.js',
   'pricing/index.html',

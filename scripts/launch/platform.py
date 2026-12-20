@@ -32,9 +32,9 @@ def _parts(items):
 platform_body=f'''  <main id="main">
     <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">Platform &middot; AI-Native Company &middot; 24/7 AI Teammates</p>
+        <p class="kicker">Platform &middot; AI-Native Company &middot; Human + AI Teammates</p>
         <h1>From solo laptop agents <span class="dim">to 24/7 AI Teammates in one click.</span></h1>
-        <p class="lede">Two plain concepts replace complex bot platforms: a <strong>Space</strong> where your team builds and stores setup (files, Vault secrets, MCPs, skills, Brain), and an <strong>AI Teammate</strong> anyone you choose can reach 24/7 from Web, Slack, Linear, or their own coding CLI &mdash; inside your own VPC.</p>
+        <p class="lede">Not unsupervised black-box bots &mdash; <strong>Human + AI Teammates</strong>. Two plain concepts replace complex bot platforms: a <strong>Space</strong> where your team builds and stores setup (files, Vault secrets, MCPs, skills, Brain), and a human-owned <strong>AI Teammate</strong> anyone you choose can reach 24/7 from Web, Slack, Linear, or their own coding CLI &mdash; with 1-click <code>Needs you</code> sign-off and live takeover inside your own VPC.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
