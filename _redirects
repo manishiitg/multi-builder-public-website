@@ -16,14 +16,14 @@
 /docs/workflow/browser_automation https://github.com/manishiitg/agentworks/blob/main/docs/core/browser.md 301
 /docs-content/workflow/browser_automation.md https://github.com/manishiitg/agentworks/blob/main/docs/core/browser.md 301
 /vault /vault/ 301
-/install.sh https://raw.githubusercontent.com/manishiitg/agentworks/main/install.sh 302
+/install.sh https://raw.githubusercontent.com/manishiitg/agentworks-releases/main/install.sh 302
 /download /download/ 301
 /use-cases/ /agents/ 301
 /use-cases /agents/ 301
 /deploy/ https://github.com/manishiitg/agentworks/tree/main/deploy 301
 /deploy https://github.com/manishiitg/agentworks/tree/main/deploy 301
-/updates/ https://github.com/manishiitg/agentworks/releases 301
-/updates https://github.com/manishiitg/agentworks/releases 301
+/updates/ https://github.com/manishiitg/agentworks-releases/releases 301
+/updates https://github.com/manishiitg/agentworks-releases/releases 301
 /docs/ /docs/index.html 200
 /docs /docs/index.html 200
 /workforce.html / 301

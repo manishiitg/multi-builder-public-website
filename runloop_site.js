@@ -9,7 +9,7 @@ const PRODUCT_ASSET_BASE = 'assets/product/';
 const productAsset = name => `${PRODUCT_ASSET_BASE}${name}`;
 const SALES_CALL_URL = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu';
 const SIGNUP_URL = SALES_CALL_URL;
-const INSTALL_COMMAND = 'curl -fsSL https://raw.githubusercontent.com/manishiitg/agentworks/main/install.sh | bash';
+const INSTALL_COMMAND = 'curl -fsSL https://raw.githubusercontent.com/manishiitg/agentworks-releases/main/install.sh | bash';
 
 const PRODUCT_ASSETS = {
   productWorkspace: productAsset('agentworks-product-workspace.png'),
@@ -319,7 +319,7 @@ function marketingPath(page) {
   const isLocal = host === 'localhost' || host === '127.0.0.1' || host === '';
   if (page === 'home') return isLocal ? '/index.html' : '/';
   if (page === 'usecases') return '/agents/';
-  if (page === 'updates') return 'https://github.com/manishiitg/agentworks/releases';
+  if (page === 'updates') return 'https://github.com/manishiitg/agentworks-releases/releases';
   if (page === 'how') return '/product/';
   if (page === 'docs') return '/docs/';
   if (page === 'notfound') return '/404.html';
@@ -417,7 +417,7 @@ function InstallCommandCard({
 }) {
   const [copied, setCopied] = React.useState(false);
   const actionLinks = links || [
-    ['Latest release', 'https://github.com/manishiitg/agentworks/releases/latest'],
+    ['Latest release', 'https://github.com/manishiitg/agentworks-releases/releases/latest'],
     ['GitHub', 'https://github.com/manishiitg/agentworks'],
     ['Reference map', marketingHash('docs', 'reference-map')]
   ];
@@ -806,7 +806,7 @@ function GetStartedCTA() {
       title: 'Install the Mac app.',
       description: 'Start with one repeated task, one workflow goal, visible evidence, Pulse, and one improvement that can compound.',
       action: 'Latest release',
-      href: 'https://github.com/manishiitg/agentworks/releases/latest',
+      href: 'https://github.com/manishiitg/agentworks-releases/releases/latest',
       secondary: 'Install docs',
       secondaryHref: marketingHash('docs', 'install'),
       proof: ['Mac app', 'MCP bridge', 'local workspace']
@@ -845,7 +845,7 @@ function GetStartedCTA() {
         h('h2', null, 'Start with one workflow. Scale when the loop proves itself.'),
         h('p', null, 'Install locally, connect one agent worker, run with proof, then decide whether to extend the runtime or move it onto shared infrastructure.'),
         h('div', { className: 'mk-hero-actions' },
-          h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac'),
+          h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac'),
           h('a', { className: 'mk-btn mk-btn-secondary', href: marketingPath('docs') }, 'Read docs'),
           h('a', { className: 'mk-text-link', href: SALES_CALL_URL, target: '_blank', rel: 'noreferrer' }, 'Book a call')
         )
@@ -894,7 +894,7 @@ function CompactHomeCTA() {
         h('p', null, 'Install the Mac app, connect the agent tools you already use, and run the first workflow with visible evidence.')
       ),
       h('div', { className: 'mk-home-simple-cta-actions' },
-        h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac'),
+        h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac'),
         h('a', { className: 'mk-btn mk-btn-secondary', href: marketingPath('docs') }, 'Read docs'),
         h('a', { className: 'mk-text-link', href: SALES_CALL_URL, target: '_blank', rel: 'noreferrer' }, 'Book a call')
       )
@@ -919,7 +919,7 @@ function TrustSection({ items }) {
           h('p', null, 'AgentWorks is built around the same reality as production agent work: credentials, browser sessions, files, costs, reports, and approvals have to stay visible whether the workflow runs locally or on a managed server.')
         ),
         h('div', { className: 'mk-v29-deploy-actions' },
-          h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release'),
+          h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release'),
           h('a', { className: 'mk-btn mk-btn-secondary', href: 'https://github.com/manishiitg/agentworks/tree/main/deploy', target: '_blank', rel: 'noreferrer' }, 'Deploy docs')
         )
       ),
@@ -1061,7 +1061,7 @@ function DeveloperQuickstartBand() {
         className: 'mk-doc-start-command mk-v40-command-card',
         actionsClassName: 'mk-doc-command-actions mk-v40-command-actions',
         links: [
-          ['Latest release', 'https://github.com/manishiitg/agentworks/releases/latest'],
+          ['Latest release', 'https://github.com/manishiitg/agentworks-releases/releases/latest'],
           ['Source repo', 'https://github.com/manishiitg/agentworks'],
           ['Docs', marketingPath('docs')]
         ]
@@ -1084,7 +1084,7 @@ function PublicProofStrip() {
     {
       title: 'Open-source runtime',
       label: 'GitHub',
-      href: 'https://github.com/manishiitg/agentworks/releases/latest'
+      href: 'https://github.com/manishiitg/agentworks-releases/releases/latest'
     },
     {
       title: 'Mac app install',
@@ -1776,7 +1776,7 @@ function AgentWorksHome() {
       title: 'Open-source release path',
       description: 'Install from public releases, inspect the runtime, and trace product behavior back to the repository.',
       evidence: 'release artifacts + install script',
-      href: 'https://github.com/manishiitg/agentworks/releases/latest'
+      href: 'https://github.com/manishiitg/agentworks-releases/releases/latest'
     },
     {
       title: 'Scoped credential model',
@@ -1811,7 +1811,7 @@ function AgentWorksHome() {
               'AgentWorks is the control plane for Claude Code, Codex CLI, Cursor, browser agents, and MCP workflows.'
             ),
             h('div', { className: 'mk-hero-actions' },
-              h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac'),
+              h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac'),
               h('a', { className: 'mk-btn mk-btn-secondary', href: marketingPath('docs') }, 'Read docs'),
               h('a', { className: 'mk-text-link', href: SALES_CALL_URL, target: '_blank', rel: 'noreferrer' }, 'Book a call')
             ),
@@ -1930,7 +1930,7 @@ function UseCasesPage() {
               'Run sales, marketing, support, finance, operations, engineering, and IT workflows with shared goals, evidence, human judgment, and continuous improvement.'
             ),
             h('div', { className: 'mk-hero-actions' },
-              h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac'),
+              h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac'),
               h('a', { className: 'mk-btn mk-btn-secondary', href: marketingPath('docs') }, 'Read docs'),
               h('a', { className: 'mk-text-link', href: SALES_CALL_URL, target: '_blank', rel: 'noreferrer' }, 'Book a call')
             ),
@@ -2392,7 +2392,7 @@ function DocsPage() {
             label: 'install.sh',
             className: 'mk-doc-command-minimal',
             links: [
-              ['Latest release', 'https://github.com/manishiitg/agentworks/releases/latest'],
+              ['Latest release', 'https://github.com/manishiitg/agentworks-releases/releases/latest'],
               ['GitHub', 'https://github.com/manishiitg/agentworks']
             ]
           })
@@ -2425,7 +2425,7 @@ function UpdatesPage() {
   const latest = {
     version: 'v1.25.95',
     date: 'July 5, 2026',
-    url: 'https://github.com/manishiitg/agentworks/releases/tag/v1.25.95',
+    url: 'https://github.com/manishiitg/agentworks-releases/releases/tag/v1.25.95',
     artifacts: ['AgentWorks-1.25.95-arm64.dmg', 'AgentWorks-1.25.95-arm64-mac.zip', 'latest-mac.yml']
   };
   const highlights = [
@@ -2580,7 +2580,7 @@ function UpdatesPage() {
             h('p', null, 'This site explains the product story. GitHub has code, releases, install notes, and deploy docs.')
           ),
           h('div', null,
-            h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release'),
+            h('a', { className: 'mk-btn', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release'),
             h('a', { className: 'mk-btn mk-btn-secondary', href: 'https://github.com/manishiitg/agentworks', target: '_blank', rel: 'noreferrer' }, 'Source repo'),
             h('a', { className: 'mk-text-link', href: 'https://github.com/manishiitg/agentworks/tree/main/deploy', target: '_blank', rel: 'noreferrer' }, 'Deployment docs')
           )
@@ -2743,7 +2743,7 @@ function HowPage() {
           h('div', { className: 'mk-hero-actions' },
             h('a', { className: 'mk-btn', href: SALES_CALL_URL, target: '_blank', rel: 'noreferrer' }, 'Book a call'),
             h('a', { className: 'mk-btn mk-btn-secondary', href: marketingHash('how', 'operating-loop') }, 'See the operating loop'),
-            h('a', { className: 'mk-text-link', href: 'https://github.com/manishiitg/agentworks/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac')
+            h('a', { className: 'mk-text-link', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac')
           ),
           h('div', { className: 'mk-product-v2-hero-notes', 'aria-label': 'Product scope' },
             h('span', null, 'Recurring business work'),
@@ -2917,7 +2917,7 @@ function HowPage() {
           h('p', null, 'Bring the outcome, the workers, and the tools you already use. We will map the operating record, human review points, and the path to improvement.'),
           h('div', { className: 'mk-product-v2-closing-actions' },
             h('a', { className: 'mk-btn', href: SALES_CALL_URL, target: '_blank', rel: 'noreferrer' }, 'Book a call'),
-            h('a', { className: 'mk-btn mk-btn-secondary', href: 'https://github.com/manishiitg/agentworks/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac'),
+            h('a', { className: 'mk-btn mk-btn-secondary', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Install for Mac'),
             h('a', { className: 'mk-text-link', href: marketingPath('docs') }, 'Read the docs')
           )
         )
@@ -2948,7 +2948,7 @@ function MarketingFooter() {
       h('div', null,
         h('strong', null, 'Open source'),
         h('a', { href: 'https://github.com/manishiitg/agentworks', target: '_blank', rel: 'noreferrer' }, 'GitHub'),
-        h('a', { href: 'https://github.com/manishiitg/agentworks/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release'),
+        h('a', { href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release'),
         h('a', { href: 'https://modelcontextprotocol.io/docs/getting-started/intro', target: '_blank', rel: 'noreferrer' }, 'MCP')
       ),
       h('div', null,
@@ -2976,7 +2976,7 @@ function NotFoundPage() {
             h('div', { className: 'mk-hero-actions' },
               h('a', { className: 'mk-btn', href: marketingPath('home') }, 'Go home'),
               h('a', { className: 'mk-btn mk-btn-secondary', href: marketingPath('docs') }, 'Open docs'),
-              h('a', { className: 'mk-text-link', href: 'https://github.com/manishiitg/agentworks/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release')
+              h('a', { className: 'mk-text-link', href: 'https://github.com/manishiitg/agentworks-releases/releases/latest', target: '_blank', rel: 'noreferrer' }, 'Latest release')
             )
           ),
           h('div', { className: 'mk-notfound-panel', 'aria-label': 'AgentWorks route status' },
