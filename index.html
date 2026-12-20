@@ -32,7 +32,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=workforce1">
-  <link rel="stylesheet" href="/launch.css?v=launch94">
+  <link rel="stylesheet" href="/launch.css?v=launch95">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -182,6 +182,7 @@
           <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="platform-menu" data-drop-btn>Platform <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
           <div class="nav-panel" id="platform-menu"><a class="pm-all" href="/platform/">How it works <span aria-hidden="true">→</span></a><div class="pm-cols"><div class="pm-col"><a class="pm-item" href="/agentbridge/" title="Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M11.5 19a4.5 4.5 0 0 1 9 0"/></svg></span><span><b>AgentBridge</b><small>Connect every coding & online agent</small></span></a><a class="pm-item" href="/brain/" title="Company knowledge and skills for every agent."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span><span><b>Brain</b><small>Shared knowledge for every agent</small></span></a><a class="pm-item" href="/vault/" title="Secrets, tool access and OS-level sandboxing."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4M16 12h4M12 4v4M12 16v4"/><rect x="8" y="8" width="8" height="8" rx="2"/></svg></span><span><b>Vault</b><small>Secrets, MCP rules & isolation</small></span></a><a class="pm-item" href="/agents/" title="Ready agents for common work to start from."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Premade agents</b><small>Ready agents to start from</small></span></a></div></div></div>
         </div>
+        <a href="/ai-teammates/">Why AI Teammates</a>
         <a href="/pricing/">How we work</a>
         <a href="/blog/">Blog</a>
       </nav>
@@ -208,6 +209,7 @@
       <a class="sub" href="/brain/">Brain</a>
       <a class="sub" href="/vault/">Vault</a>
       <a class="sub" href="/agents/">Premade agents</a>
+      <a href="/ai-teammates/">Why AI Teammates</a>
       <a href="/pricing/">How we work</a>
       <a href="/blog/">Blog</a>
       <a href="/download/">Download</a>
@@ -619,9 +621,10 @@
           <div class="pd-gap-col">
             <div class="pd-gap-num">03</div>
             <h3>Separate cloud bots fail adoption &amp; governance</h3>
-            <p>Re-entering keys, skills, and repos into another tool is too much friction &mdash; and without shared rules, Vault secrets, and your real CI/CD pipelines, teams either create shadow IT or wait on DevOps.</p>
+            <p>Re-entering keys, skills, and repos into another tool is too much friction &mdash; and without shared rules, Vault secret management, MCP management, and audit logging, teams either create shadow IT or stall in security review.</p>
           </div>
         </div>
+        <p class="pd-sec-foot"><a href="/ai-teammates/">Read why solo AI seats stall &amp; the 5 principles for an AI-native company &rarr;</a></p>
       </div>
     </section>
 
@@ -734,34 +737,44 @@
     <section class="pd-section" id="security">
       <div class="wrap">
         <div class="pd-sec-head reveal">
-          <p class="kicker">Enterprise IT &amp; Security</p>
-          <h2>Built for security review from day one. <span class="dim">Runs inside your own environment.</span></h2>
-          <p>Keep full ownership of your company data, credentials, and infrastructure &mdash; with complete technical auditability for your security team.</p>
+          <p class="kicker">Governance, Security &amp; Audit Logging</p>
+          <h2>Built for enterprise security review. <span class="dim">Governance, secrets, MCPs &amp; logs included.</span></h2>
+          <p>Run 100% inside your own VPC with centralized secret management, MCP management, human approval gates, and complete run-level logging from day one.</p>
         </div>
 
         <div class="pd-sec-matrix reveal">
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">01 &middot; Data Ownership</div>
-            <h3>Everything stays inside your servers</h3>
-            <p>Deploy inside your own cloud VPC or on-premise servers. Company files, chats, and credentials never pass through AgentWorks servers, with no analytics or tracking in the app.</p>
+            <div class="pd-sec-label">01 &middot; Governance &amp; Approvals</div>
+            <h3>Company rules &amp; human sign-off</h3>
+            <p>Encode security, compliance, and deploy rules once in <code>TEAM_INSTRUCTIONS.md</code>. Outward emails, messages, payments, PR merges, and risky actions wait for a human <strong>Needs-you</strong> sign-off by default, with clear per-person and per-team access scopes.</p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">02 &middot; Credential Isolation</div>
-            <h3>Scoped Vault &mdash; no raw cloud or CI keys</h3>
-            <p>Separate Personal, Team, Project, and Company credentials with admin-level isolation. Selected keys inject at run time as environment variables in shells and scripts&mdash;never into prompts or AgentWorks logs&mdash;and browser logins substitute <code>$SECRET_NAME</code> on the server so non-devs never handle raw keys.</p>
+            <div class="pd-sec-label">02 &middot; Secret Management (Vault)</div>
+            <h3>4-scope Vault &mdash; zero raw keys</h3>
+            <p>Separate Personal, Team, Project, and Company secrets with admin isolation. Selected keys inject at run time as <code>SECRET_&lt;NAME&gt;</code> env vars or server-side <code>$SECRET_NAME</code> browser typing &mdash; never pasted into prompts or logs, and online AI Teammates never use personal logins.</p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">03 &middot; Workspace Boundaries</div>
-            <h3>Isolated execution per project</h3>
-            <p>On Linux servers, Landlock limits each agent to the folders its project is granted, keeping unrelated repos out of reach. On macOS, <code>sandbox-exec</code> protects AgentWorks&rsquo; own data folders and blocks app scripting (<code>open</code>, <code>osascript</code>, Apple Events) while leaving the rest of your home folder reachable.</p>
+            <div class="pd-sec-label">03 &middot; MCP Management</div>
+            <h3>Central allow-lists &amp; tool review</h3>
+            <p>Connect remote MCP servers once or import Mac MCP setups in one click. Tool access starts off by default per team, server, or single tool with input rules, and new or changed MCP tools are held for admin review before any agent can call them.</p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">04 &middot; Zero Lock-In</div>
-            <h3>Full company ownership inside your VPC</h3>
-            <p>Your AI Teammates, Brain knowledge, skills, and workflows live inside your own infrastructure and standard git repositories &mdash; keeping your company&rsquo;s operational know-how portable with zero vendor lock-in.</p>
+            <div class="pd-sec-label">04 &middot; Logging &amp; Cost Attribution</div>
+            <h3>Full audit trail for every run</h3>
+            <p>Every step, tool call, approval decision (requester and approver), and model cost is logged inside your own database by person, project, and AI Teammate. Per-message spend caps stop runaway loops, with no analytics or tracking sent out of the app.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">05 &middot; Workspace Sandboxing</div>
+            <h3>Isolated execution per OS</h3>
+            <p>On Linux VPC servers, Landlock limits each agent strictly to the folders its project is granted. On macOS, <code>sandbox-exec</code> protects AgentWorks&rsquo; own data folders and blocks app scripting (<code>open</code>, <code>osascript</code>, Apple Events) while leaving the rest of your home folder reachable.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">06 &middot; VPC Ownership &amp; Zero Lock-In</div>
+            <h3>100% inside your infrastructure</h3>
+            <p>Deploy inside your own AWS, GCP, or on-premise servers. Company files, chats, credentials, AI Teammates, and Git-backed Brain knowledge stay under your control with zero vendor lock-in.</p>
           </div>
         </div>
-        <p class="pd-sec-foot">Need technical details for your security review? Read <a href="/vault/">Vault &amp; Sandbox architecture &rarr;</a></p>
+        <p class="pd-sec-foot">Need technical details for your security review? Read <a href="/vault/">Vault, MCP &amp; Sandbox architecture &rarr;</a> &middot; <a href="/ai-teammates/#governance">Enterprise governance overview &rarr;</a></p>
       </div>
     </section>
 
@@ -866,6 +879,7 @@
         <div>
           <h2 class="fh">Platform</h2>
           <ul>
+            <li><a href="/ai-teammates/">Why AI Teammates</a></li>
             <li><a href="/platform/">How it works</a></li>
             <li><a href="/agentbridge/">AgentBridge</a></li>
             <li><a href="/brain/">Brain</a></li>
@@ -906,7 +920,7 @@
       <button type="button" class="aw-consent-btn" data-aw-consent-choice="no">No thanks</button>
     </div>
   </div>
-  <script src="/launch.js?v=launch94"></script>
+  <script src="/launch.js?v=launch95"></script>
   <script src="/analytics.js?v=1"></script>
   <script src="/x-pixel.js?v=2"></script>
 </body>

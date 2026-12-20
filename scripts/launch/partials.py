@@ -11,7 +11,7 @@ GH='https://github.com/manishiitg/agentworks'
 INSTALL='/download/'
 # The demo; its own sign-in screen shows the shared login (owner 2026-10-26).
 DEMO='https://demo.agentworkshq.com/'
-V='launch94'
+V='launch95'
 
 def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
     url='https://agentworkshq.com'+path
@@ -106,7 +106,7 @@ def _drop(label, overview, groups, menu_id, current):
 # Enterprise/B2B site (owner 2026-10-26): one menu of solutions by team, one Platform page,
 # How we work, Blog. Products are capabilities of one platform, not separate things to buy.
 SOL_ORDER=['sales','support','finance','shopify','marketing','growth','engineering']
-NAV=[('/pricing/','How we work','pricing'),('/blog/','Blog','blog')]
+NAV=[('/ai-teammates/','Why AI Teammates','ai-teammates'),('/pricing/','How we work','pricing'),('/blog/','Blog','blog')]
 PLAT_KEYS=('platform','brain','vault','agentbridge','bullpen')
 def header(active=None):
     from sol_data import SOLUTIONS
@@ -166,6 +166,7 @@ def footer():
         <div>
           <h2 class="fh">Platform</h2>
           <ul>
+            <li><a href="/ai-teammates/">Why AI Teammates</a></li>
             <li><a href="/platform/">How it works</a></li>
             <li><a href="/agentbridge/">AgentBridge</a></li>
             <li><a href="/brain/">Brain</a></li>

@@ -170,29 +170,29 @@ platform_body=f'''  <main id="main">
     <section class="pd-section pd-section-alt" id="readiness">
       <div class="wrap">
         <div class="pd-sec-head reveal">
-          <p class="kicker">Enterprise Readiness</p>
-          <h2>Nothing to replace. <span class="dim">Full control over spend and security.</span></h2>
+          <p class="kicker">Enterprise Governance, Security &amp; Logging</p>
+          <h2>Secret management, MCP controls &amp; audit logs. <span class="dim">Inside your own VPC.</span></h2>
         </div>
         <div class="pd-sec-matrix reveal">
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">01 &middot; Existing Stack</div>
-            <h3>Works inside the tools you already own</h3>
-            <p>Jira, Notion, Google Docs and Sheets, Slack, WhatsApp, GitHub and any internal MCP server stay in place. AgentWorks connects them once in the Team kit.</p>
+            <div class="pd-sec-label">01 &middot; MCP Management</div>
+            <h3>Central allow-lists &amp; tool review</h3>
+            <p>Connect Jira, Notion, Google Workspace, Slack, GitHub, and internal MCP servers once. Access starts off by default per team or tool with input rules, and new or changed MCP tools wait for admin review.</p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">02 &middot; Cost Control</div>
-            <h3>Cap runaway turns &amp; lower AI spend</h3>
-            <p>Set per-message dollar or step caps that pause runaway loops automatically, inspect quota bars and switch accounts in one click with <code>/limits</code>, watch live run costs in the Agent Process Monitor, and route routine jobs to lower-cost models.</p>
+            <div class="pd-sec-label">02 &middot; Secret Management (Vault)</div>
+            <h3>4-scope Vault &amp; zero personal logins</h3>
+            <p>Personal, Team, Project, and Company secrets stay isolated and inject at run time as <code>SECRET_&lt;NAME&gt;</code> env vars or server-side <code>$SECRET_NAME</code> browser typing. Online AI Teammates never run on personal Gmail or Slack logins. <a href="/vault/">Vault &amp; Security &rarr;</a></p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">03 &middot; Security &amp; Privacy</div>
-            <h3>Isolated execution on your servers</h3>
-            <p>Runs inside your own VPC or on-prem servers with OS-level workspace boundaries, scoped Vault secrets, and no analytics or tracking in the app. <a href="/vault/">Read security architecture &rarr;</a></p>
+            <div class="pd-sec-label">03 &middot; Logging &amp; Spend Control</div>
+            <h3>Full audit trail &amp; per-message caps</h3>
+            <p>Every step, tool call, approval decision, and model cost is logged inside your own database. Cap runaway turns per message, switch accounts in one click with <code>/limits</code>, and run with no analytics or tracking in the app.</p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">04 &middot; Ownership</div>
-            <h3>Human approvals &amp; zero lock-in</h3>
-            <p>Outward messages, payments and code merges wait for human approval by default. Every AI Teammate, workflow, and Knowledge Base stays inside your own infrastructure with zero vendor lock-in.</p>
+            <div class="pd-sec-label">04 &middot; Governance &amp; VPC Ownership</div>
+            <h3>Human approvals, OS sandbox &amp; zero lock-in</h3>
+            <p>Outward messages, payments, merges, and sensitive actions wait for human <strong>Needs-you</strong> sign-off by default. Linux Landlock and macOS <code>sandbox-exec</code> enforce OS boundaries inside your own VPC. <a href="/ai-teammates/#governance">Why governance matters &rarr;</a></p>
           </div>
         </div>
       </div>

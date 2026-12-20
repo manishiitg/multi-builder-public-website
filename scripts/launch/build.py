@@ -38,7 +38,7 @@ def sol_cards():
     return '\n'.join(f'''          <a class="sol-card" href="/solutions/{k}/"><span class="sol-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{by[k]['icon']}</svg></span><b>{by[k]['nav']}</b><span>{by[k]['navdesc']}</span></a>''' for k in SOL_ORDER if k in by)
 body=open('home.body.html').read()
 pages['index.html']=head('AgentWorks - Build an AI-Native Company with 24/7 AI Teammates','Build an AI-native company with 24/7 AI Teammates. Turn the coding agents your team already runs (Claude Code, Codex, Cursor, Antigravity, Pi) into governed, self-hosted AI Teammates inside your own VPC.','/',extra_ld=ld(ORG,{"@type":"WebSite","@id":"https://agentworkshq.com/#website","name":"AgentWorks","url":"https://agentworkshq.com/"},SOFT,faq_ld(FAQ_HOME_TEAM)))+header()+fill(body,TEMPLATES=tpl('home'),AGENT_TOTAL=str(_T.N_CREW),AGENT_SPLIT=f'{_T.N_CREW} agents',FAQ=faq(FAQ_HOME_TEAM),SOLCARDS=sol_cards())+footer()
-for name in ['pricing.py', 'agents.py', 'notfound.py', 'brain.py', 'download.py', 'about.py', 'bullpen.py', 'vault.py', 'solutions.py', 'legal.py', 'harness.py', 'platform.py', 'blog.py']:
+for name in ['pricing.py', 'agents.py', 'notfound.py', 'brain.py', 'download.py', 'about.py', 'bullpen.py', 'vault.py', 'solutions.py', 'legal.py', 'harness.py', 'platform.py', 'ai_teammates.py', 'blog.py']:
     exec(open(name).read())
 for path,content in pages.items():
     import os

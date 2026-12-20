@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why AI Teammates - Building an AI-Native Company | AgentWorks</title>
+  <meta name="description" content="Why solo AI seats stall company-wide adoption, five principles for 24/7 AI Teammates, and built-in enterprise governance, secret management, MCP management, and audit logging inside your own VPC.">
+  <meta name="theme-color" content="#f4f1ea">
+  <meta name="color-scheme" content="light">
+  <meta name="application-name" content="AgentWorks">
+  <meta property="og:title" content="Why AI Teammates - Building an AI-Native Company | AgentWorks">
+  <meta property="og:description" content="Why solo AI seats stall company-wide adoption, five principles for 24/7 AI Teammates, and built-in enterprise governance, secret management, MCP management, and audit logging inside your own VPC.">
+  <meta property="og:url" content="https://agentworkshq.com/ai-teammates/">
+  <meta property="og:site_name" content="AgentWorks">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://agentworkshq.com/assets/og/agentworks-home-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Why AI Teammates - Building an AI-Native Company | AgentWorks">
+  <meta name="twitter:description" content="Why solo AI seats stall company-wide adoption, five principles for 24/7 AI Teammates, and built-in enterprise governance, secret management, MCP management, and audit logging inside your own VPC.">
+  <meta name="twitter:image" content="https://agentworkshq.com/assets/og/agentworks-home-og.jpg">
+  <meta name="twitter:creator" content="@manish_iitg">
+  <link rel="canonical" href="https://agentworkshq.com/ai-teammates/">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/brand/agentworks-logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+  <link rel="apple-touch-icon" sizes="256x256" href="/apple-touch-icon.png?v=2">
+  <link rel="shortcut icon" href="/favicon.ico?v=2">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css?v=workforce1">
+  <link rel="stylesheet" href="/launch.css?v=launch95">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Why AI Teammates: Building an AI-Native Company",
+      "description": "Why solo AI seats stall company acceleration, three common misconceptions, five principles for 24/7 AI Teammates, and non-negotiable enterprise governance, secret management, MCP management, and audit logging.",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "url": "https://agentworkshq.com/ai-teammates/",
+      "author": {
+        "@id": "https://agentworkshq.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://agentworkshq.com/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://agentworkshq.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AgentWorks",
+          "item": "https://agentworkshq.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Why AI Teammates",
+          "item": "https://agentworkshq.com/ai-teammates/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an AI-native company?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A company that moves past buying solo AI chat seats and builds 24/7 AI Teammates that own repeatable work across departments, run inside company governance and Vault guardrails, and improve every week from real usage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why aren't shared CLAUDE.md files or chat seats enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Static Markdown files go stale quickly, cannot hold scoped company credentials or execute real actions, cannot be reached by PMs or support in Slack or Linear, and never improve from incoming questions. Shared chat plans still leave sessions siloed on individual laptops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do developers have to stop using local coding CLIs like Claude Code or Codex?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Forcing builders off their local setups kills adoption. Engineers build locally in Claude Code, Codex, Cursor, Antigravity, or Pi, then move any working agent onto the company server in one click with Run Online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do governance, secret management, MCP management, and logging work together?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every online AI Teammate runs inside your VPC using Space-scoped 4-scope Vault secrets (never personal Gmail or Slack logins), off-by-default MCP tool grants with admin review on new tools, 1-click Needs-you approvals on risky actions, and full audit logging of requester, approver, tools used, and model cost."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="AgentWorks home"><img src="/assets/brand/agentworks-logo.svg" alt="" width="30" height="30"><span>AgentWorks</span></a>
+      <nav class="nav" aria-label="Primary">
+        <div class="nav-drop" data-drop>
+          <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="usecase-menu" data-drop-btn>Solutions <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+          <div class="nav-panel" id="usecase-menu"><a class="pm-all" href="/agents/">All premade agents <span aria-hidden="true">→</span></a><div class="pm-cols"><div class="pm-col"><p class=pm-group>By team</p><a class="pm-item" href="/solutions/sales/" title="Agents run outbound and follow-ups. Reps take the calls."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><span><b>GTM Ops</b><small>Follow up every lead</small></span></a><a class="pm-item" href="/solutions/support/" title="Fast first replies, sensitive ones handed to you."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg></span><span><b>Customer support</b><small>Fast, safe first replies</small></span></a><a class="pm-item" href="/solutions/finance/" title="Chase invoices, recover payments, weekly numbers."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12l4 4v12H4z"/><path d="M9 12h6M9 16h4M9 8h3"/></svg></span><span><b>Finance & billing</b><small>Invoices and payments</small></span></a><a class="pm-item" href="/solutions/shopify/" title="Orders, returns, stock and support, run by agents."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-9-5-9 5 9 5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></svg></span><span><b>Shopify Ops</b><small>Orders, returns, stock</small></span></a><a class="pm-item" href="/solutions/marketing/" title="SEO, AI search visibility and conversion."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span><b>Marketing & growth</b><small>SEO and AI search</small></span></a><a class="pm-item" href="/solutions/growth/" title="Ask why a number moved. Get the evidence."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></span><span><b>Growth & Customer Analytics</b><small>Why numbers moved, with evidence</small></span></a><a class="pm-item" href="/solutions/engineering/" title="Releases, PRs, incidents, security and cloud cost."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3"/></svg></span><span><b>Engineering Ops</b><small>Releases, PRs, incidents & security</small></span></a></div></div></div>
+        </div>
+        <div class="nav-drop" data-drop>
+          <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="platform-menu" data-drop-btn>Platform <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+          <div class="nav-panel" id="platform-menu"><a class="pm-all" href="/platform/">How it works <span aria-hidden="true">→</span></a><div class="pm-cols"><div class="pm-col"><a class="pm-item" href="/agentbridge/" title="Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M11.5 19a4.5 4.5 0 0 1 9 0"/></svg></span><span><b>AgentBridge</b><small>Connect every coding & online agent</small></span></a><a class="pm-item" href="/brain/" title="Company knowledge and skills for every agent."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span><span><b>Brain</b><small>Shared knowledge for every agent</small></span></a><a class="pm-item" href="/vault/" title="Secrets, tool access and OS-level sandboxing."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4M16 12h4M12 4v4M12 16v4"/><rect x="8" y="8" width="8" height="8" rx="2"/></svg></span><span><b>Vault</b><small>Secrets, MCP rules & isolation</small></span></a><a class="pm-item" href="/agents/" title="Ready agents for common work to start from."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Premade agents</b><small>Ready agents to start from</small></span></a></div></div></div>
+        </div>
+        <a href="/ai-teammates/" aria-current="page">Why AI Teammates</a>
+        <a href="/pricing/">How we work</a>
+        <a href="/blog/">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <a class="link" href="/download/">Download</a>
+        <a class="link" href="https://demo.agentworkshq.com/" target="_blank" rel="noreferrer">Try the demo</a>
+        <a class="btn btn-primary btn-sm" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="wrap mobile-menu" id="mobile-menu" data-mobile-menu>
+      <p class="mm-label">Solutions</p>
+      <a class="sub" href="/solutions/sales/">GTM Ops</a>
+      <a class="sub" href="/solutions/support/">Customer support</a>
+      <a class="sub" href="/solutions/finance/">Finance & billing</a>
+      <a class="sub" href="/solutions/shopify/">Shopify Ops</a>
+      <a class="sub" href="/solutions/marketing/">Marketing & growth</a>
+      <a class="sub" href="/solutions/growth/">Growth & Customer Analytics</a>
+      <a class="sub" href="/solutions/engineering/">Engineering Ops</a>
+      <a class="sub" href="/agents/">All premade agents</a>
+      <p class="mm-label">Platform</p>
+      <a class="sub" href="/platform/">How it works</a>
+      <a class="sub" href="/agentbridge/">AgentBridge</a>
+      <a class="sub" href="/brain/">Brain</a>
+      <a class="sub" href="/vault/">Vault</a>
+      <a class="sub" href="/agents/">Premade agents</a>
+      <a href="/ai-teammates/">Why AI Teammates</a>
+      <a href="/pricing/">How we work</a>
+      <a href="/blog/">Blog</a>
+      <a href="/download/">Download</a>
+      <a href="https://demo.agentworkshq.com/" target="_blank" rel="noreferrer">Try the demo</a>
+      <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero left">
+      <div class="wrap">
+        <p class="kicker">Why AI Teammates &middot; Building an AI-Native Company</p>
+        <h1>Your people use AI. <span class="dim">Your company still doesn&rsquo;t.</span></h1>
+        <p class="lede">Most companies bought AI seats and expected company-wide acceleration. Instead, know-how stayed trapped on solo laptops, experts became human Slack routers, and security teams got zero governance over what agents touch.</p>
+
+        <div class="mf-def">
+          <p class="mf-def-k">Plain Definition</p>
+          <p>An <strong>AI-native company</strong> turns the agents its best people build into <strong>24/7 AI Teammates</strong> &mdash; governed roles that own repeatable work across departments, run inside your own VPC with scoped secrets and MCP controls, and get smarter every week.</p>
+        </div>
+
+        <nav class="mf-toc" aria-label="On this page">
+          <a href="#why">01 &middot; 4 Reasons Solo AI Stalls</a>
+          <a href="#misconceptions">02 &middot; 3 Misconceptions</a>
+          <a href="#principles">03 &middot; 5 Principles</a>
+          <a href="#governance">04 &middot; Governance, Secrets, MCP &amp; Logging</a>
+          <a href="#start">05 &middot; Start With AgentWorks</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="pd-section pd-section-alt" id="why">
+      <div class="wrap">
+        <div class="pd-sec-head reveal">
+          <p class="kicker">01 &middot; The Problem</p>
+          <h2>Four reasons solo AI seats <span class="dim">don&rsquo;t accelerate a company.</span></h2>
+          <p>Individual productivity rose, yet work between teams still moves at manual handoff speed.</p>
+        </div>
+
+        <div class="mf-stack">
+          <article class="mf-row reveal">
+            <div>
+              <span class="mf-num">Reason 01 &middot; Siloed Work</span>
+              <h3>People got faster; the company didn&rsquo;t</h3>
+              <p>Every other tool went collaborative &mdash; email to Slack, local files to shared docs, static mocks to live canvases. AI pulled teams backward into private, single-player chat tabs.</p>
+              <p>Whatever an engineer, analyst, or ops lead figures out stays locked in one browser or terminal session by default, and stops the moment their laptop closes.</p>
+            </div>
+            <div class="mf-diag">
+              <div class="mf-diag-head"><span>Today &middot; Single-Player AI</span><span class="mf-pill is-warn">4 closed rooms</span></div>
+              <div class="mf-diag-rows">
+                <div class="mf-drow is-bad"><span>DevOps Laptop &middot; Claude Code</span><small>Offline at 6 PM</small></div>
+                <div class="mf-drow is-bad"><span>Backend Laptop &middot; Codex CLI</span><small>Private history</small></div>
+                <div class="mf-drow is-bad"><span>PM Browser &middot; Chat tab</span><small>Zero repo context</small></div>
+                <div class="mf-drow is-bad"><span>Ops Laptop &middot; Local scripts</span><small>No audit log</small></div>
+              </div>
+              <div class="mf-diag-foot">Result: 4 AI subscriptions, zero shared company capability.</div>
+            </div>
+          </article>
+
+          <article class="mf-row reveal">
+            <div>
+              <span class="mf-num">Reason 02 &middot; Human Bottlenecks</span>
+              <h3>Your best experts became human routers</h3>
+              <p>A senior engineer or DevOps lead spends weeks teaching their local agent how deployments, billing rules, and edge cases really work. Nobody else can tap into it.</p>
+              <p>So every question from QA, support, product, or leadership still lands in that person&rsquo;s Slack DMs &mdash; turning high-leverage builders into full-time message relays.</p>
+            </div>
+            <div class="mf-diag">
+              <div class="mf-diag-head"><span>Slack DM Queue &middot; Senior Engineer</span><span class="mf-pill is-warn">Deep work broken</span></div>
+              <div class="mf-diag-rows">
+                <div class="mf-drow is-bad"><span>Support: &ldquo;Why did EU tax fail on #882?&rdquo;</span><small>Pinged Alex</small></div>
+                <div class="mf-drow is-bad"><span>QA: &ldquo;Can you restart staging?&rdquo;</span><small>Pinged Alex</small></div>
+                <div class="mf-drow is-bad"><span>PM: &ldquo;Did PR #418 change coupon rules?&rdquo;</span><small>Pinged Alex</small></div>
+              </div>
+              <div class="mf-diag-foot">Alex&rsquo;s local agent already knows all three answers.</div>
+            </div>
+          </article>
+
+          <article class="mf-row reveal">
+            <div>
+              <span class="mf-num">Reason 03 &middot; Context Tax</span>
+              <h3>Every handoff pays a context tax</h3>
+              <p>One person works with Claude Code on a fix, pastes a summary into Slack, a teammate pastes that into Codex, and someone else updates Jira by hand. Every copy-paste strips away the reasoning, edge cases, and past decisions.</p>
+              <p>Next week, a new teammate hits the exact same issue and pays to figure it out from scratch.</p>
+            </div>
+            <div class="mf-diag">
+              <div class="mf-diag-head"><span>Manual Relay Chain</span><span class="mf-pill is-warn">Context lost each hop</span></div>
+              <div class="mf-diag-rows">
+                <div class="mf-drow"><span>1. Alice&rsquo;s Claude Code finds root cause</span><small>Full context</small></div>
+                <div class="mf-drow"><span>2. Pasted 3-line summary into Slack</span><small>Edge cases dropped</small></div>
+                <div class="mf-drow is-bad"><span>3. Bob pastes into Codex &amp; re-debugs</span><small>2 hrs wasted</small></div>
+              </div>
+              <div class="mf-diag-foot">Repeatable work stays stuck in people&rsquo;s heads instead of compounding.</div>
+            </div>
+          </article>
+
+          <article class="mf-row reveal">
+            <div>
+              <span class="mf-num">Reason 04 &middot; Unmanaged Access</span>
+              <h3>Real actions require org-wide security, secrets &amp; MCP governance</h3>
+              <p>AI moved from answering questions to touching production systems: GitHub, AWS, billing, CRM, Slack, and internal databases. Letting unmanaged laptop agents hold personal logins and pasted <code>.env</code> tokens creates shadow IT and accidental leaks.</p>
+              <p>Security teams cannot approve company-wide AI without centralized <strong>secret management</strong>, <strong>MCP management</strong>, <strong>approval gates</strong>, and <strong>audit logging</strong>.</p>
+            </div>
+            <div class="mf-diag is-dark">
+              <div class="mf-diag-head"><span>Unmanaged Laptop vs Governed VPC</span><span class="mf-pill is-warn">Security gap</span></div>
+              <div class="mf-diag-rows">
+                <div class="mf-drow is-bad"><span>Personal Gmail / Slack logins + local .env keys</span><small>Unscoped access</small></div>
+                <div class="mf-drow is-bad"><span>Any MCP server installed per laptop</span><small>No review</small></div>
+                <div class="mf-drow is-good"><span>4-scope Vault + admin-approved MCPs + full log</span><small>Governed</small></div>
+              </div>
+              <div class="mf-diag-foot">Governance is what unlocks real company-wide AI adoption.</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pd-section" id="misconceptions">
+      <div class="wrap">
+        <div class="pd-sec-head reveal">
+          <p class="kicker">02 &middot; Common Misconceptions</p>
+          <h2>Why the obvious workarounds <span class="dim">fall short in real companies.</span></h2>
+        </div>
+
+        <div class="pd-gap-grid reveal">
+          <div class="pd-gap-col">
+            <div class="pd-gap-num">01</div>
+            <h3>&ldquo;Can&rsquo;t we just share a CLAUDE.md file?&rdquo;</h3>
+            <p>Static Markdown docs go stale the week they&rsquo;re written. They cannot hold scoped company credentials, cannot execute approved actions, cannot be asked by PMs or support in Slack, and never learn from real questions.</p>
+          </div>
+          <div class="pd-gap-col">
+            <div class="pd-gap-num">02</div>
+            <h3>&ldquo;Isn&rsquo;t our enterprise chat plan enough?&rdquo;</h3>
+            <p>Team chat seats only share billing and prompt templates. Context stays trapped in private threads, there is no 24/7 operational role, no centralized MCP or Vault governance, and no cross-CLI control.</p>
+          </div>
+          <div class="pd-gap-col">
+            <div class="pd-gap-num">03</div>
+            <h3>&ldquo;Must devs leave laptops for cloud sandboxes?&rdquo;</h3>
+            <p>Forcing engineers to abandon their local Claude Code or Codex setups and re-enter keys, skills, and repos into a cloud bot kills adoption in one session. Let builders build locally, then move working agents online in one click.</p>
+          </div>
+        </div>
+
+        <div class="mf-table-wrap reveal">
+          <table class="mf-table">
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th>Solo AI Chat Seats</th>
+                <th>Static CLAUDE.md / Docs</th>
+                <th class="is-aw">24/7 AI Teammates</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Usable by the whole team</td>
+                <td>Trapped in private tabs</td>
+                <td>Devs only; ignored by ops/GTM</td>
+                <td class="is-aw">Anyone asks via Web, Slack, Linear, or CLI</td>
+              </tr>
+              <tr>
+                <td>Secret &amp; MCP management</td>
+                <td>Local keys &amp; personal logins</td>
+                <td>Cannot hold keys or run tools</td>
+                <td class="is-aw">4-scope Vault + admin-governed MCPs</td>
+              </tr>
+              <tr>
+                <td>Real company actions</td>
+                <td>Manual copy-paste or risky local shell</td>
+                <td>Text only &mdash; cannot act</td>
+                <td class="is-aw">Real pipelines &amp; tools with 1-click Needs-you sign-off</td>
+              </tr>
+              <tr>
+                <td>Logging &amp; audit trail</td>
+                <td>Fragmented across personal accounts</td>
+                <td>None</td>
+                <td class="is-aw">Every run, tool call, approval &amp; model cost logged</td>
+              </tr>
+              <tr>
+                <td>Improves over time</td>
+                <td>Repeats the same mistakes</td>
+                <td>Rots unless manually edited</td>
+                <td class="is-aw">Compounds in Memory, Skills &amp; Git-backed Brain</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="pd-section pd-section-alt" id="principles">
+      <div class="wrap">
+        <div class="pd-sec-head reveal">
+          <p class="kicker">03 &middot; Five Principles</p>
+          <h2>How AI-native companies <span class="dim">actually run with AI Teammates.</span></h2>
+          <p>Five practical rules designed for zero migration friction and real enterprise trust.</p>
+        </div>
+
+        <div class="mf-stack">
+          <article class="mf-row reveal">
+            <div>
+              <span class="mf-num">Principle 01</span>
+              <h3>Build local, run online in one click</h3>
+              <p>Never ask people to rebuild working setups from scratch. Keep the coding CLIs they already love on their Mac, then turn any working agent into a 24/7 AI Teammate inside your VPC in one click.</p>
+              <ul class="mf-pts">
+                <li>Files (GitHub or direct upload), skills, memory, Knowledge Bases, dashboards, and schedules travel automatically.</li>
+                <li>First share generates a plain-English Identity Card and hides internal sub-agent complexity.</li>
+              </ul>
+            </div>
+            <div class="mf-diag">
+              <div class="mf-diag-head"><span>Zero Migration Friction</span><span class="mf-pill is-ok">1-Click Run Online</span></div>
+              <div class="mf-diag-rows">
+                <div class="mf-drow"><span>Local Mac Agent (Claude / Codex / Cursor)</span><small>Space setup</small></div>
+                <div class="mf-drow is-mid"><span>Run Online &rarr; auto-writes online rules</span><small>Zero wizards</small></div>
+                <div class="mf-drow is-good"><span>24/7 DevOps AI Teammate on your VPC</span><small>Identity Card live</small></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="mf-row reveal">
+            <div>
+              <span class="mf-num">Principle 02</span>
+              <h3>People are not routers</h3>
+              <p>A person should never be pinged on Slack for an answer an AI Teammate already knows. Share an AI Teammate with specific people, teams, or the whole company &mdash; without exposing its Space&rsquo;s files or secrets.</p>
+              <ul class="mf-pts">
+                <li>Non-technical teams ask from Web, Slack, or Linear; engineers ask directly from their local coding CLI.</li>
+                <li>Smaller teams run specialized AI Teammates across DevOps, QA, Support, Finance, and GTM.</li>
+              </ul>
+            </div>
+            <div class="mf-diag">
+              <div class="mf-diag-head"><span>One AI Teammate &middot; Every Surface</span><span class="mf-pill is-info">No Slack bottleneck</span></div>
+              <div class="mf-diag-rows">
+                <div class="mf-drow is-good"><span>Slack #support &rarr; Billing AI Teammate</span><small>Cited PR #418</small></div>
+                <div class="mf-drow is-good"><span>Linear ENG-412 &rarr; Billing AI Teammate</span><small>Live status</small></div>
+                <div class="mf-drow is-good"><span>Sam&rsquo;s Codex CLI &rarr; Billing AI Teammate</span><small>Schema rules</small></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="mf-row reveal">
+            <div>
+              <span class="mf-num">Principle 03</span>
+              <h3>Protect deep work without losing live context</h3>
+              <p>Two clear ways to work with an agent: <strong>Collaborate (Pair)</strong> live when building together in a clean chat-first view, and <strong>Ask</strong> when you just need answers or approved actions.</p>
+              <ul class="mf-pts">
+                <li>Teammates pull up-to-date context and past decisions without interrupting maintainers&rsquo; working threads.</li>
+                <li>Space files, Vault secrets, MCP configs, and schedules stay hidden from collaborators and callers.</li>
+              </ul>
+            </div>
+            <div class="mf-diag">
+              <div class="mf-diag-head"><span>Two Clear Modes</span><span class="mf-pill is-info">Collaborate vs Ask</span></div>
+              <div class="mf-diag-rows">
+                <div class="mf-drow is-mid"><span><strong>Collaborate (Pair)</strong> &middot; Live shared work</span><small>Chat-first view</small></div>
+                <div class="mf-drow is-good"><span><strong>Ask 24/7</strong> &middot; Answers &amp; approved actions</span><small>Deep work intact</small></div>
+                <div class="mf-drow"><span>Space files, Vault &amp; MCP setup</span><small>Maintainer-only</small></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="mf-row reveal">
+            <div>
+              <span class="mf-num">Principle 04</span>
+              <h3>Safe actions, never all-or-nothing access</h3>
+              <p>Companies shouldn&rsquo;t have to choose between an unsafe bot with raw credentials and a useless chat toy. Online AI Teammates run strictly on Space-scoped Vault credentials and approved MCPs &mdash; never personal logins.</p>
+              <ul class="mf-pts">
+                <li>Company rules in <code>TEAM_INSTRUCTIONS.md</code> guide every agent automatically.</li>
+                <li>Risky deploys, merges, refunds, or outward sends pause for 1-click <strong>Needs-you</strong> lead approval.</li>
+              </ul>
+            </div>
+            <div class="mf-diag is-dark">
+              <div class="mf-diag-head"><span>Needs You &middot; Human Sign-Off</span><span class="mf-pill is-ok">Attributed</span></div>
+              <div class="mf-diag-rows">
+                <div class="mf-drow"><span>Action: Restart staging checkout service</span><small>Space Vault</small></div>
+                <div class="mf-drow is-mid"><span>Requested by: Maya (QA) via Slack</span><small>Paused</small></div>
+                <div class="mf-drow is-good"><span>Approved by: Alex (DevOps Lead)</span><small>Logged &amp; ran</small></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="mf-row reveal">
+            <div>
+              <span class="mf-num">Principle 05</span>
+              <h3>Every question makes the company smarter</h3>
+              <p>When a teammate corrects an agent or answers a tricky edge case, that knowledge should stick for the whole company &mdash; not vanish when a tab closes.</p>
+              <ul class="mf-pts">
+                <li>Short facts live in <strong>Memory</strong>, repeatable procedures update <strong>Skills</strong>, and shared org knowledge lives in Git-backed <strong>Brain</strong>.</li>
+                <li>Each week, your AI Teammates handle more repeatable work with fewer escalations.</li>
+              </ul>
+            </div>
+            <div class="mf-diag">
+              <div class="mf-diag-head"><span>Compounding Knowledge Loop</span><span class="mf-pill is-ok">Improves weekly</span></div>
+              <div class="mf-diag-rows">
+                <div class="mf-drow"><span>Short facts &amp; settled rules</span><small>&rarr; Memory</small></div>
+                <div class="mf-drow is-mid"><span>Repeatable fixes &amp; runbooks</span><small>&rarr; Skills</small></div>
+                <div class="mf-drow is-good"><span>Shared team &amp; company docs</span><small>&rarr; Git Brain</small></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pd-section" id="governance">
+      <div class="wrap">
+        <div class="pd-sec-head reveal">
+          <p class="kicker">04 &middot; Enterprise Non-Negotiables</p>
+          <h2>Governance, security, secrets, MCPs &amp; logging &mdash; <span class="dim">built in from day one.</span></h2>
+          <p>Enterprise AI fails security review when governance is bolted on later. Every deployment must answer five questions a year from now: <strong>which AI Teammate ran, who asked, who approved, what secrets and MCP tools it touched, and what it cost.</strong></p>
+        </div>
+
+        <div class="mf-audit-banner reveal">
+          <div class="mf-diag-head"><span>Sample Enterprise Audit Record &middot; Retained Inside Your VPC</span><span class="mf-pill is-ok">Verified &amp; Logged</span></div>
+          <div class="mf-audit-grid">
+            <div class="mf-audit-cell"><span>AI Teammate &amp; Runtime</span><b>DevOps Teammate &middot; VPC Linux Sandbox</b></div>
+            <div class="mf-audit-cell"><span>Requester &amp; Approver</span><b>Requested: Maya (QA) &middot; Approved: Alex</b></div>
+            <div class="mf-audit-cell"><span>Vault Secrets Used</span><b>AWS_STAGING (injected at runtime; 0 leaked)</b></div>
+            <div class="mf-audit-cell"><span>MCP Tools Checked</span><b>github.create_deploy (allowed) &middot; prod_db (blocked)</b></div>
+            <div class="mf-audit-cell"><span>Execution Log</span><b>14 steps &middot; full diff &amp; tool-call transcript saved</b></div>
+            <div class="mf-audit-cell"><span>Spend Attribution</span><b>$0.19 &middot; Engineering / Checkout Space</b></div>
+          </div>
+        </div>
+
+        <div class="pd-sec-matrix reveal">
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">01 &middot; Governance &amp; Approvals</div>
+            <h3>Company rules &amp; human sign-off</h3>
+            <p>Encode compliance, security, and deploy rules once in <code>TEAM_INSTRUCTIONS.md</code>. Outward messages, payments, PR merges, and sensitive actions pause for human <strong>Needs-you</strong> sign-off by default, with clear per-person and per-team access scopes.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">02 &middot; Secret Management (Vault)</div>
+            <h3>4-scope Vault &mdash; zero raw keys</h3>
+            <p>Separate <strong>Personal, Team, Project, and Company</strong> vaults with strict admin isolation. Selected keys inject at run time as <code>SECRET_&lt;NAME&gt;</code> env vars or via server-side <code>$SECRET_NAME</code> browser typing &mdash; never pasted into prompts, files, or logs, and online AI Teammates never use personal logins. <a href="/vault/">Explore Vault &rarr;</a></p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">03 &middot; MCP Management</div>
+            <h3>Central allow-lists &amp; tool review</h3>
+            <p>Connect remote MCP servers once or import Mac setups in one click. Tool access starts <strong>off by default</strong>, scoped per team, server, or individual tool with input rules &mdash; and any newly added or changed MCP tool is held for admin review before agents can call it.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">04 &middot; Audit Logging &amp; Spend Control</div>
+            <h3>Full run logs &amp; cost attribution</h3>
+            <p>Every step, tool call, approval decision, and model cost is logged inside your own database by person, project, provider, and AI Teammate. Per-message spend and step caps stop runaway loops, and there is no analytics or tracking sent out of the app.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">05 &middot; OS-Level Sandboxing</div>
+            <h3>Clear execution boundaries per OS</h3>
+            <p>On Linux VPC servers, Landlock and namespaces limit each agent strictly to granted project folders. On macOS, <code>sandbox-exec</code> protects AgentWorks&rsquo; own data folders and blocks app scripting (<code>open</code>, <code>osascript</code>, Apple Events) while keeping local builds fast.</p>
+          </div>
+          <div class="pd-sec-cell">
+            <div class="pd-sec-label">06 &middot; Provider-Agnostic &amp; VPC-Owned</div>
+            <h3>Any CLI, any model &mdash; zero lock-in</h3>
+            <p>Run Claude Code, Codex, Cursor, Antigravity, Pi, or any model provider side by side using the subscriptions you already pay for. Every AI Teammate, workflow, and Git-backed Brain stays 100% inside your own VPC.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap faq-grid">
+        <div class="reveal">
+          <p class="kicker">FAQ</p>
+          <h2 class="h2">Questions, <span class="dim">answered.</span></h2>
+        </div>
+        <div class="faq reveal">
+          <details open><summary>What is an AI-native company?</summary><p>A company that moves past buying solo AI chat seats and builds 24/7 AI Teammates that own repeatable work across departments, run inside company governance and Vault guardrails, and improve every week from real usage.</p></details>
+          <details><summary>Why aren&#x27;t shared CLAUDE.md files or chat seats enough?</summary><p>Static Markdown files go stale quickly, cannot hold scoped company credentials or execute real actions, cannot be reached by PMs or support in Slack or Linear, and never improve from incoming questions. Shared chat plans still leave sessions siloed on individual laptops.</p></details>
+          <details><summary>Do developers have to stop using local coding CLIs like Claude Code or Codex?</summary><p>No. Forcing builders off their local setups kills adoption. Engineers build locally in Claude Code, Codex, Cursor, Antigravity, or Pi, then move any working agent onto the company server in one click with Run Online.</p></details>
+          <details><summary>How do governance, secret management, MCP management, and logging work together?</summary><p>Every online AI Teammate runs inside your VPC using Space-scoped 4-scope Vault secrets (never personal Gmail or Slack logins), off-by-default MCP tool grants with admin review on new tools, 1-click Needs-you approvals on risky actions, and full audit logging of requester, approver, tools used, and model cost.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="start">
+      <div class="wrap">
+        <h2>This is why we built AgentWorks. <span class="dim">Build an AI-native company inside your VPC.</span></h2>
+        <p>Book a 30-minute architecture call for a four-week rollout with your first department, or explore how the platform works.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-ghost" href="/platform/">How AgentWorks works</a>
+          <a class="btn btn-ghost" href="/vault/">Vault, MCP &amp; Security</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/"><img src="/assets/brand/agentworks-logo.svg" alt="" width="30" height="30"><span>AgentWorks</span></a>
+          <p class="blurb">Build an AI-native company with 24/7 AI Teammates. Turn the coding agents your team already runs into shared, governed capability inside your own VPC.</p>
+        </div>
+        <div>
+          <h2 class="fh">Solutions</h2>
+          <ul>
+            <li><a href="/solutions/sales/">GTM Ops</a></li>
+            <li><a href="/solutions/support/">Customer support</a></li>
+            <li><a href="/solutions/finance/">Finance & billing</a></li>
+            <li><a href="/solutions/shopify/">Shopify Ops</a></li>
+            <li><a href="/solutions/marketing/">Marketing & growth</a></li>
+            <li><a href="/solutions/growth/">Growth & Customer Analytics</a></li>
+            <li><a href="/solutions/engineering/">Engineering Ops</a></li>
+            <li><a href="/agents/">Premade agents</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="fh">Platform</h2>
+          <ul>
+            <li><a href="/ai-teammates/">Why AI Teammates</a></li>
+            <li><a href="/platform/">How it works</a></li>
+            <li><a href="/agentbridge/">AgentBridge</a></li>
+            <li><a href="/brain/">Brain</a></li>
+            <li><a href="/vault/">Vault</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="fh">Resources</h2>
+          <ul>
+            <li><a href="/download/">Download</a></li>
+            <li><a href="/pricing/">How we work</a></li>
+            <li><a href="/docs/">Docs</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/harness-engineering/">Harness engineering</a></li>
+            <li><a href="/llms.txt">llms.txt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="fh">Company</h2>
+          <ul>
+            <li><a href="/about/">About</a></li>
+            <li><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a></li>
+            <li><a href="https://x.com/manish_iitg" target="_blank" rel="noreferrer">X / Twitter</a></li>
+            <li><a href="https://in.linkedin.com/in/manishiitg" target="_blank" rel="noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 XTECH, India · Enterprise self-hosted in your VPC · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a> · <button type="button" class="footer-link-btn" data-aw-cookie-settings>Cookie settings</button></p>
+        <p>Runs on your own infrastructure · Works with the AI plans you already pay for.</p>
+      </div>
+    </div>
+  </footer>
+  <div class="aw-consent" role="dialog" aria-label="Cookie settings" data-aw-consent hidden>
+    <p>We use an X (Twitter) ad cookie to see which ads bring people here. OK? <a href="/privacy/">Privacy policy</a></p>
+    <div class="aw-consent-actions">
+      <button type="button" class="aw-consent-btn" data-aw-consent-choice="yes">Accept</button>
+      <button type="button" class="aw-consent-btn" data-aw-consent-choice="no">No thanks</button>
+    </div>
+  </div>
+  <script src="/launch.js?v=launch95"></script>
+  <script src="/analytics.js?v=1"></script>
+  <script src="/x-pixel.js?v=2"></script>
+</body>
+</html>

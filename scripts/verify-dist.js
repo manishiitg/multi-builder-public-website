@@ -37,6 +37,7 @@ const requiredFiles = [
   'download/index.html',
   'vault/index.html',
   'agentbridge/index.html',
+  'ai-teammates/index.html',
   'blog/index.html',
   'blog/feed.xml',
   'blog/harness-engineering-explained/index.html',
@@ -108,6 +109,16 @@ const pageExpectations = [
     title: 'AgentWorks - Build an AI-Native Company with 24/7 AI Teammates',
     h1: 'Build an AI-native company with 24/7 AI Teammates.',
     canonical: 'https://agentworkshq.com/',
+    ogImage: 'assets/og/agentworks-home-og.jpg',
+    allowTallSections: true
+  },
+  {
+    name: 'ai-teammates',
+    file: 'ai-teammates/index.html',
+    route: '/ai-teammates/',
+    title: 'Why AI Teammates - Building an AI-Native Company | AgentWorks',
+    h1: 'Your people use AI. Your company still doesn’t.',
+    canonical: 'https://agentworkshq.com/ai-teammates/',
     ogImage: 'assets/og/agentworks-home-og.jpg',
     allowTallSections: true
   },

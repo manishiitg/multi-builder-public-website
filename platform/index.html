@@ -32,7 +32,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=workforce1">
-  <link rel="stylesheet" href="/launch.css?v=launch94">
+  <link rel="stylesheet" href="/launch.css?v=launch95">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -165,6 +165,7 @@
           <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="platform-menu" data-drop-btn>Platform <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
           <div class="nav-panel" id="platform-menu"><a class="pm-all" href="/platform/">How it works <span aria-hidden="true">→</span></a><div class="pm-cols"><div class="pm-col"><a class="pm-item" href="/agentbridge/" title="Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M11.5 19a4.5 4.5 0 0 1 9 0"/></svg></span><span><b>AgentBridge</b><small>Connect every coding & online agent</small></span></a><a class="pm-item" href="/brain/" title="Company knowledge and skills for every agent."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span><span><b>Brain</b><small>Shared knowledge for every agent</small></span></a><a class="pm-item" href="/vault/" title="Secrets, tool access and OS-level sandboxing."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4M16 12h4M12 4v4M12 16v4"/><rect x="8" y="8" width="8" height="8" rx="2"/></svg></span><span><b>Vault</b><small>Secrets, MCP rules & isolation</small></span></a><a class="pm-item" href="/agents/" title="Ready agents for common work to start from."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Premade agents</b><small>Ready agents to start from</small></span></a></div></div></div>
         </div>
+        <a href="/ai-teammates/">Why AI Teammates</a>
         <a href="/pricing/">How we work</a>
         <a href="/blog/">Blog</a>
       </nav>
@@ -191,6 +192,7 @@
       <a class="sub" href="/brain/">Brain</a>
       <a class="sub" href="/vault/">Vault</a>
       <a class="sub" href="/agents/">Premade agents</a>
+      <a href="/ai-teammates/">Why AI Teammates</a>
       <a href="/pricing/">How we work</a>
       <a href="/blog/">Blog</a>
       <a href="/download/">Download</a>
@@ -378,29 +380,29 @@
     <section class="pd-section pd-section-alt" id="readiness">
       <div class="wrap">
         <div class="pd-sec-head reveal">
-          <p class="kicker">Enterprise Readiness</p>
-          <h2>Nothing to replace. <span class="dim">Full control over spend and security.</span></h2>
+          <p class="kicker">Enterprise Governance, Security &amp; Logging</p>
+          <h2>Secret management, MCP controls &amp; audit logs. <span class="dim">Inside your own VPC.</span></h2>
         </div>
         <div class="pd-sec-matrix reveal">
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">01 &middot; Existing Stack</div>
-            <h3>Works inside the tools you already own</h3>
-            <p>Jira, Notion, Google Docs and Sheets, Slack, WhatsApp, GitHub and any internal MCP server stay in place. AgentWorks connects them once in the Team kit.</p>
+            <div class="pd-sec-label">01 &middot; MCP Management</div>
+            <h3>Central allow-lists &amp; tool review</h3>
+            <p>Connect Jira, Notion, Google Workspace, Slack, GitHub, and internal MCP servers once. Access starts off by default per team or tool with input rules, and new or changed MCP tools wait for admin review.</p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">02 &middot; Cost Control</div>
-            <h3>Cap runaway turns &amp; lower AI spend</h3>
-            <p>Set per-message dollar or step caps that pause runaway loops automatically, inspect quota bars and switch accounts in one click with <code>/limits</code>, watch live run costs in the Agent Process Monitor, and route routine jobs to lower-cost models.</p>
+            <div class="pd-sec-label">02 &middot; Secret Management (Vault)</div>
+            <h3>4-scope Vault &amp; zero personal logins</h3>
+            <p>Personal, Team, Project, and Company secrets stay isolated and inject at run time as <code>SECRET_&lt;NAME&gt;</code> env vars or server-side <code>$SECRET_NAME</code> browser typing. Online AI Teammates never run on personal Gmail or Slack logins. <a href="/vault/">Vault &amp; Security &rarr;</a></p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">03 &middot; Security &amp; Privacy</div>
-            <h3>Isolated execution on your servers</h3>
-            <p>Runs inside your own VPC or on-prem servers with OS-level workspace boundaries, scoped Vault secrets, and no analytics or tracking in the app. <a href="/vault/">Read security architecture &rarr;</a></p>
+            <div class="pd-sec-label">03 &middot; Logging &amp; Spend Control</div>
+            <h3>Full audit trail &amp; per-message caps</h3>
+            <p>Every step, tool call, approval decision, and model cost is logged inside your own database. Cap runaway turns per message, switch accounts in one click with <code>/limits</code>, and run with no analytics or tracking in the app.</p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">04 &middot; Ownership</div>
-            <h3>Human approvals &amp; zero lock-in</h3>
-            <p>Outward messages, payments and code merges wait for human approval by default. Every AI Teammate, workflow, and Knowledge Base stays inside your own infrastructure with zero vendor lock-in.</p>
+            <div class="pd-sec-label">04 &middot; Governance &amp; VPC Ownership</div>
+            <h3>Human approvals, OS sandbox &amp; zero lock-in</h3>
+            <p>Outward messages, payments, merges, and sensitive actions wait for human <strong>Needs-you</strong> sign-off by default. Linux Landlock and macOS <code>sandbox-exec</code> enforce OS boundaries inside your own VPC. <a href="/ai-teammates/#governance">Why governance matters &rarr;</a></p>
           </div>
         </div>
       </div>
@@ -463,6 +465,7 @@
         <div>
           <h2 class="fh">Platform</h2>
           <ul>
+            <li><a href="/ai-teammates/">Why AI Teammates</a></li>
             <li><a href="/platform/">How it works</a></li>
             <li><a href="/agentbridge/">AgentBridge</a></li>
             <li><a href="/brain/">Brain</a></li>
@@ -503,7 +506,7 @@
       <button type="button" class="aw-consent-btn" data-aw-consent-choice="no">No thanks</button>
     </div>
   </div>
-  <script src="/launch.js?v=launch94"></script>
+  <script src="/launch.js?v=launch95"></script>
   <script src="/analytics.js?v=1"></script>
   <script src="/x-pixel.js?v=2"></script>
 </body>

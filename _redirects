@@ -9,6 +9,7 @@
 /bullpen /agentbridge/ 301
 /bullpen/index.html /agentbridge/ 301
 /agentbridge /agentbridge/ 301
+/ai-teammates /ai-teammates/ 301
 /about /about/ 301
 /brain /brain/ 301
 /docs/workflow/browser_automation/ https://github.com/manishiitg/agentworks/blob/main/docs/core/browser.md 301
