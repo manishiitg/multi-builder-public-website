@@ -52,7 +52,7 @@ In either app, ask it to show the agents you can reach and send one short messag
 
 ## Muse Code
 
-For **Muse Code**, use the [AgentWorks Muse Code installation guide](https://github.com/manishiitg/agentworks/tree/main/plugins/muse). It requires a current AgentWorks CLI on the same computer, Python 3, and a Muse Code release with native Monitor support. Update the CLI before enabling the plugin: an older CLI can make the required tool server fail at startup.
+For **Muse Code**, use the [AgentWorks Muse Code installation guide](https://github.com/manishiitg/agentworks-plugins/tree/main/plugins/muse). It requires a current AgentWorks CLI on the same computer, Python 3, and a Muse Code release with native Monitor support. Update the CLI before enabling the plugin: an older CLI can make the required tool server fail at startup.
 
 Review the installed plugin's hooks and tool server, approve them yourself, restart Muse Code, and start a new chat after an update. In that chat use:
 

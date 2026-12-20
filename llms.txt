@@ -48,7 +48,7 @@ AgentWorks deploys inside your own VPC or on-prem servers (macOS desktop app for
 ## Important Product Links
 
 - [Free agent tools catalog](https://agentworkshq.com/free-tools/): Sourced free API tiers, trial credits and a read-only discovery MCP.
-- [Latest macOS release](https://github.com/manishiitg/agentworks/releases/latest): Current public release and installer artifacts (Apple Silicon & Intel).
+- [Latest macOS release](https://github.com/manishiitg/agentworks-releases/releases/latest): Current public release and installer artifacts (Apple Silicon & Intel).
 - [Repository docs](https://github.com/manishiitg/agentworks/tree/main/docs): Full implementation documentation.
 - [Deployment docs](https://github.com/manishiitg/agentworks/tree/main/deploy): One-command Linux server installer, VM and self-hosting docs.
 - [Secrets docs](https://github.com/manishiitg/agentworks/blob/main/docs/core/secrets.md): How secrets are stored and reach work.
