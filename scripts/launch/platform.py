@@ -1,24 +1,25 @@
 # /platform/: how AgentWorks works, on one page.
 # Goals, Flows, LLM Gateway, Crews and Studio pages are retired and redirect here.
 PLATFORM_PARTS=[
-  ('01 · Multiplayer AI','Unified Team Workspace &amp; Safe Shipping','One workspace per team where company rules (<code>TEAM_INSTRUCTIONS.md</code>), skills, 1-click Team Commands, MCP tools, Vault access, and shared Brain memory are ready on join. Share any working agent (Only me, Agent only, Full chat, live <b>Chat together</b>), ship safely through your real CI/CD via an online Review &amp; Deploy agent with <code>Needs you</code> approvals, and stay aligned via <b>Catch me up</b> and <b>Ask the team</b>.',None),
-  ('02 · Always-On','Bots, Dashboards &amp; Mobile Companion','Turn any online agent and its project or workflow functions into a company Bot anyone can ask without joining the project, and share live dashboards and Artifacts by link like a Drive file. With <b>Mobile Companion</b>, approve plans, check your cross-project <code>Needs you</code> inbox, inspect diffs, and get Web Push alerts for your local Mac or server agents &mdash; no cloud sandbox needed.',None),
-  ('03 · Continuity','Workflows &amp; Continue online','Save repeatable work as versioned Python workflows with typed inputs, schedules, Watchers and Webhooks, with run logs and costs. Move any Mac chat to your company server with Continue online so work keeps running 24/7.',None),
+  ('01 · AI Teammates','1-Click Run Online &amp; Identity Cards','Turn any local Mac agent into a 24/7 <b>AI Teammate</b> in one click &mdash; moving files, skills, memory, Knowledge Bases, dashboards, and schedules onto your VPC with zero setup wizards. Share an AI Teammate with specific people, teams, or the whole company behind a plain-English Identity Card without exposing Space files, Vault secrets, or internal sub-agent workers.',None),
+  ('02 · Collaborate &amp; Ask','Live Pairing, Ask &amp; Mobile Companion','Pair live inside one shared chat when building together (with a clean chat-first view for collaborators), or let anyone ask a 24/7 AI Teammate from Web, Slack, Linear, or their own local coding CLI. With <b>Mobile Companion</b>, approve <code>Needs you</code> cards, inspect diffs, and get Web Push alerts for local Mac and server agents.',None),
+  ('03 · Safe Shipping','Company Rules, Real CI/CD &amp; Workflows','Encode rules once in <code>TEAM_INSTRUCTIONS.md</code>, ship through Jenkins, GitHub Actions, Vercel, AWS, or your CRM using 1-click Team Commands and an always-on Review &amp; Deploy agent with <code>Needs you</code> lead sign-off, and save repeatable work as versioned Python workflows with schedules, Watchers, and Webhooks.',None),
   ('04 · Multi-Vendor','AgentBridge &amp; Cross-model /review','Connect the coding agents your team already runs (Claude Code, Codex, Cursor, Antigravity, Pi, or our own agent with any model). Run <code>/review</code> (&ldquo;Review with&hellip;&rdquo;) on any reply or Plan card to spin up an isolated fork on a different model, pick structured <code>Must fix</code>, <code>Risk</code>, or <code>Suggestion</code> findings, and send them back in one click.','/agentbridge/'),
   ('05 · Engineering','Developer-grade workspace','Track parallel agents in the live <b>Agent Process Monitor</b> (running/waiting counts, live cost, stuck-loop alerts, one-click Stop), cap runaway turns with per-message spend/step limits and <code>/limits</code> account switching, batch inline diff comments across Changes &amp; PRs, inspect localhost apps in the built-in <b>Preview</b> &amp; live browser, and keep multi-repo worktrees, Watch &amp; fix PRs, unified Plan mode, Simple Backup for non-git projects, and <code>/btw</code>.',None),
-  ('06 · Knowledge','Brain','Company knowledge and skills written once in Markdown folders, with folder-level view/edit permissions, version history and Git backup, read by every agent and MCP client.','/brain/'),
-  ('07 · Security','Vault &amp; Isolation','4-scope secrets (Personal, Team, Project, Company), admin isolation, 1-click MCP import, $SECRET_NAME browser login without exposing values, and operating-system workspace sandboxing.','/vault/'),
+  ('06 · Knowledge','Brain &amp; Compounding Skills','Shared company knowledge, Memory, and skills in structured Markdown folders with folder-level view/edit permissions, version history, and Git backup &mdash; read by every AI Teammate and MCP client so know-how compounds over time.','/brain/'),
+  ('07 · Security','Space-Scoped Vault &amp; Isolation','4-scope secrets (Personal, Team, Project, Company), admin isolation, 1-click MCP import, $SECRET_NAME browser login without exposing values, zero personal logins on online AI Teammates, and operating-system workspace sandboxing.','/vault/'),
   ('08 · Library','Premade agents','Ready-made starting agents for sales, support, finance, Shopify, marketing, analytics and engineering that adapt to your company&rsquo;s tools and policies.','/agents/'),
 ]
 PLATFORM_FAQ=[
-  ("Do we have to replace Jira, Notion or Slack?","No. Your tools stay where they are. Agents work inside them through MCP servers, Slack, WhatsApp, Gmail/Google Workspace and a real browser (logged-in Chrome over CDP or headless), connected once in the Team kit."),
+  ("How is an AI Teammate different from sharing a CLAUDE.md file?","A static Markdown or CLAUDE.md file goes stale quickly, cannot hold scoped company credentials or take real action, cannot be reached by non-technical teammates in Slack or Linear, and never improves from incoming questions. An AI Teammate is a live 24/7 role inside your VPC with Space-scoped Vault tools, human Needs-you approvals on risky actions, and shared Memory, Skills, and Brain."),
+  ("Do we have to replace Jira, Notion or Slack?","No. Your tools stay where they are. AI Teammates work inside them through MCP servers, Slack, WhatsApp (local Mac), Linear, Gmail/Google Workspace and a real browser (logged-in Chrome over CDP or headless)."),
   ("Is it only for engineering teams?","No. PMs, QA, Ops, GTM, Sales, support, finance, and engineering share the same company network. Everyone builds tools, pages, and workflows safely with shared company rules, Vault secrets, and 1-click Team Commands—while developers keep multi-repo worktrees, pull requests, terminals and their coding CLIs."),
   ("How can non-dev teams build and deploy safely without creating shadow IT?","In Team › Kit ('How this team builds & ships'), your company encodes rules once in TEAM_INSTRUCTIONS.md, shares approved MCP tools and Vault secrets so non-devs never handle raw cloud or CI keys, adds 1-click Team Commands for checking policies or shipping without git or YAML, and runs an always-on online Review & Deploy agent that deploys through your real CI/CD (Jenkins, GitHub Actions, Vercel, AWS, CRM) and sends Needs-you approval cards to leads before production."),
   ("Which AI tools and models does it support?","Claude Code, Codex, Cursor, Antigravity, Pi, Claude Cowork and our own agent with any model (OpenAI, Anthropic, Gemini, open or self-hosted models). Manage personal, company and Mac AI accounts in one place with /limits quota bars, one-click account switching, and cross-model /review."),
   ("Can one AI model review another model's plan or reply?","Yes. Run /review or click Review with… on any reply or Plan card. AgentWorks opens an isolated fork on a different connected model (for example Codex auditing Claude's plan or vice versa), returns selectable Must fix, Risk and Suggestion findings, and sends the ones you pick back to the chat in one click."),
   ("How do we prevent runaway turns and monitor parallel agents?","Set a per-message dollar or step limit (via the Mode menu or keyboard shortcut) so runaway loops pause automatically, and open the top-bar Agent Process Monitor (running · waiting) to see live step text, turn counts, cost, stuck-loop alerts and one-click Stop across every parallel agent."),
   ("Can I approve local Mac agents from my phone without a cloud sandbox?","Yes. Mobile Companion connects directly to your local Mac agents (and joined Team members' own Mac agents) with a cross-project Needs you inbox, Active runs, Chat, Changes diff view, recently finished turns and Web Push notifications."),
-  ("How does AgentWorks handle security and data residency?","AgentWorks runs inside your own VPC or on-premise servers. Workspace boundaries are enforced at the operating-system level, secrets stay inside Vault across four scopes, and there is no analytics or tracking in the app. Full details are on our Vault & Security page."),
+  ("How does AgentWorks handle security and data residency?","AgentWorks runs inside your own VPC or on-premise servers. Workspace boundaries are enforced at the operating-system level, secrets stay inside Vault across four scopes, online AI Teammates never use personal logins, and there is no analytics or tracking in the app. Full details are on our Vault & Security page."),
   ("Can we self-host it inside our own VPC?","Yes. Install the Mac app (Apple Silicon or Intel) for local work and stand up a 24/7 company Linux server inside your own VPC with one command. We also offer a four-week done-with-you rollout for your first department."),
   ("Can an agent send something or merge code on its own?","Not unless you allow it. Outward emails, messages, payments and pull-request merges wait for a person by default. Watch & fix PRs makes a PR merge-ready, then stops for a human to merge."),
 ]
@@ -31,13 +32,13 @@ def _parts(items):
 platform_body=f'''  <main id="main">
     <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">Platform &middot; Multiplayer AI &amp; Multiple CLIs</p>
-        <h1>Multiplayer AI across every CLI <span class="dim">and one unified team workspace.</span></h1>
-        <p class="lede">Start on day one by running Claude Code, Codex, Cursor, Antigravity, and Pi side by side &mdash; inside a unified team workspace where relevant skills, tools, shared memory, and teammates&rsquo; live agent context and decisions are ready the moment anyone joins.</p>
+        <p class="kicker">Platform &middot; AI-Native Company &middot; 24/7 AI Teammates</p>
+        <h1>From solo laptop agents <span class="dim">to 24/7 AI Teammates in one click.</span></h1>
+        <p class="lede">Two plain concepts replace complex bot platforms: a <strong>Space</strong> where your team builds and stores setup (files, Vault secrets, MCPs, skills, Brain), and an <strong>AI Teammate</strong> anyone you choose can reach 24/7 from Web, Slack, Linear, or their own coding CLI &mdash; inside your own VPC.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
-          <a class="pd-text-link" href="{INSTALL}">Download &amp; self-host &rarr;</a>
+          <a class="pd-text-link" href="{INSTALL}">Self-host in your VPC &rarr;</a>
         </div>
       </div>
     </section>
@@ -67,8 +68,8 @@ platform_body=f'''  <main id="main">
               <span class="pd-video-tag">02 &middot; Multiplayer AI &amp; Teams</span>
               <span class="pd-video-dur">48s &middot; 1080p</span>
             </div>
-            <h3>Unified Team Workspace &amp; Shared Context</h3>
-            <p>Shared skills, tools, Vault, and Brain ready on join, deep context from shared agents, cross-team handoffs to 24/7 Bots, and Catch me up digests.</p>
+            <h3>Unified Team Workspace &amp; AI Teammates</h3>
+            <p>Shared skills, Vault tools, and Brain ready on join, deep context from shared agents, 1-click Run Online into 24/7 AI Teammates, and Catch me up digests.</p>
             <div class="pd-video-frame">
               <video controls playsinline preload="metadata" width="1920" height="1080" poster="/assets/video/agentworks-teams-multiplayer-poster.jpg?v=hf2" aria-label="AgentWorks Multiplayer AI and Teams video">
                 <source src="/assets/video/agentworks-teams-multiplayer.mp4?v=hf2" type="video/mp4">
@@ -82,25 +83,25 @@ platform_body=f'''  <main id="main">
     <section class="pd-section pd-section-alt" id="how">
       <div class="wrap">
         <div class="pd-sec-head reveal">
-          <p class="kicker">Why Multiplayer AI</p>
-          <h2>One unified workspace. Deep shared context. <span class="dim">Faster handoffs.</span></h2>
-          <p>Turn individual CLI subscriptions into compounding team leverage without re-configuring every laptop or adding status meetings.</p>
+          <p class="kicker">Two Plain Concepts &middot; AI Teammates</p>
+          <h2>Build once on your laptop. <span class="dim">Accelerate the whole company.</span></h2>
+          <p>Turn the coding agents your people already use into durable company capability &mdash; without rebuilding setups in another cloud tool or interrupting experts on Slack.</p>
         </div>
         <div class="pd-gap-grid reveal">
           <div class="pd-gap-col">
             <div class="pd-gap-num">01</div>
-            <h3>Unified workspace &amp; live shared context</h3>
-            <p>Relevant skills, MCP tools, and Brain memory are already shared in the team workspace. When agents are shared (Agent only, Full chat, or live <b>Chat together</b>), teammates pull exact reasoning and past decisions straight from each other&rsquo;s sessions.</p>
+            <h3>1-click Run Online (zero setup friction)</h3>
+            <p>Move any local Claude Code, Codex, Cursor, Antigravity, or Pi agent onto your company server in one click. Files (GitHub or direct upload), skills, memory, Brain, dashboards, and schedules move automatically with a plain-English Identity Card.</p>
           </div>
           <div class="pd-gap-col">
             <div class="pd-gap-num">02</div>
-            <h3>Hand work across teams without waiting</h3>
-            <p>Agents delegate work with structured status across laptops, terminals and servers, while daily <b>Catch me up</b> digests and <b>Ask the team</b> give leaders visibility without status pings.</p>
+            <h3>Collaborate (Pair) or Ask from anywhere</h3>
+            <p>Share an AI Teammate with specific people, teams, or the whole company without exposing Space files or keys. Pair live in a clean chat-first view, or let teammates ask 24/7 from Web, Slack, Linear, or their own local coding CLI.</p>
           </div>
           <div class="pd-gap-col">
             <div class="pd-gap-num">03</div>
-            <h3>Every CLI, controlled &amp; online 24/7</h3>
-            <p>Mix Claude Code, Codex, Cursor, Antigravity, and Pi with cross-model <code>/review</code>, spend caps and Process Monitor, then move chats to your server with <b>Continue online</b> and company <b>Bots</b>.</p>
+            <h3>Internal guardrails &amp; compounding know-how</h3>
+            <p>AI Teammates run strictly on Space-scoped Vault credentials (never personal logins), pause on risky actions for <b>Needs-you</b> lead sign-off, and compound company knowledge across Memory, Skills, and Git-backed Brain.</p>
           </div>
         </div>
       </div>
@@ -222,5 +223,5 @@ platform_body=f'''  <main id="main">
     </section>
   </main>
 '''
-pages['platform/index.html']=head('How AgentWorks Works - Multiplayer AI Across Multiple CLIs & Unified Team Workspaces','Run Claude Code, Codex, Cursor, Antigravity, and Pi side by side inside a unified team workspace with shared skills, tools, deep context and decisions from teammates\' agents, Catch me up digests, spend caps, and 24/7 company Bots on your servers.','/platform/',og='agentworks-product-og.jpg',extra_ld=ld(faq_ld(PLATFORM_FAQ),BC('How it works','/platform/')))+header('platform')+platform_body+footer()
-SITEMAP_EXTRA=globals().get('SITEMAP_EXTRA',[])+[('/platform/','2026-12-06')]
+pages['platform/index.html']=head('How AgentWorks Works - 24/7 AI Teammates & Enterprise Self-Hosted Platform','Turn the coding agents your team already runs (Claude Code, Codex, Cursor, Antigravity, Pi) into 24/7 AI Teammates in one click inside your own VPC — with Space-scoped Vault guardrails, Needs-you approvals, live Pairing, and compounding Brain knowledge.','/platform/',og='agentworks-product-og.jpg',extra_ld=ld(faq_ld(PLATFORM_FAQ),BC('How it works','/platform/')))+header('platform')+platform_body+footer()
+SITEMAP_EXTRA=globals().get('SITEMAP_EXTRA',[])+[('/platform/','2026-12-20')]

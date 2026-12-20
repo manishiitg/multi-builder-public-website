@@ -59,8 +59,8 @@ def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
 
 # Platform pages: one "How it works" page plus the parts that keep their own page.
 # Goals, Flows, LLM Gateway, Crews and Studio are retired and redirect to /platform/.
-PRODUCT=[('/platform/','How it works','Share your agent, pair in live chats, and keep company agents running online—with any AI tool or model.','connect'),
-         ('/agentbridge/','AgentBridge','Connect Claude Code, Codex, Cursor, Antigravity and online agents on one network.','bullpen'),
+PRODUCT=[('/platform/','How it works','Turn local agents into 24/7 AI Teammates in one click, pair live, and govern every tool inside your own VPC.','connect'),
+         ('/agentbridge/','AgentBridge','Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network.','bullpen'),
          ('/brain/','Brain','Company knowledge and skills for every agent.','brain'),
          ('/vault/','Vault','Secrets, tool access and OS-level sandboxing.','gateway'),
          ('/agents/','Premade agents','Ready agents for common work to start from.','crew')]
@@ -68,7 +68,7 @@ PRODUCT=[('/platform/','How it works','Share your agent, pair in live chats, and
 PRODUCT_PAGES=[(h,t,d) for h,t,d,i in PRODUCT]
 # One short line per menu item (the long description stays for cards and tooltips).
 MENU_SHORT={
- '/platform/':'Team, Bots, Workflows, Sandbox', '/agentbridge/':'Connect every coding & online agent',
+ '/platform/':'AI Teammates, Spaces, Workflows, Vault', '/agentbridge/':'Connect every coding & online agent',
  '/brain/':'Shared knowledge for every agent', '/vault/':'Secrets, MCP rules & isolation', '/agents/':'Ready agents to start from',
  '/solutions/sales/':'Follow up every lead', '/solutions/shopify/':'Orders, returns, stock',
  '/solutions/support/':'Fast, safe first replies', '/solutions/finance/':'Invoices and payments',
