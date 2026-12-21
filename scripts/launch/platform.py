@@ -38,8 +38,8 @@ platform_body=f'''  <main id="main">
         <p class="lede">Not unsupervised black-box bots, unowned swarms, or walled gardens &mdash; <strong>cross-provider Human + AI Teammates</strong>. People keep their personal agents (Claude Code, Codex, Cursor, ChatGPT, or any MCP client), plugged into three plain concepts inside your VPC: a <strong>Space</strong> for setup (files, Vault secrets, MCPs, skills, Brain), human-owned <strong>AI Teammates</strong> (with unified Mac &amp; Online isolated Asks), and shared <strong>Goals &amp; Tasks</strong> coordinated across multiple teammates with 1-click <code>Needs you</code> sign-off.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
-          <a class="pd-text-link" href="{INSTALL}">Self-host in your VPC &rarr;</a>
+          <a class="btn btn-ghost" href="{INSTALL}">Self-host in your VPC</a>
+          <a class="pd-text-link" href="/ai-teammates/">Why AI Teammates &rarr;</a>
         </div>
       </div>
     </section>

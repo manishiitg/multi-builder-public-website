@@ -51,7 +51,7 @@ body=f'''  <main id="main" data-tpl-filter>
           <p>Tell us the piece of work your team passes around by hand. We build the agents for it with your people.</p>
           <div class="cta-actions">
             <a class="btn btn-primary" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
-            <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
+            <a class="btn btn-ghost" href="{INSTALL}">Self-host in your VPC</a>
           </div>
         </div>
       </div>

@@ -10,8 +10,7 @@ CAL=CAL_URL
 GH_RELEASES='https://github.com/manishiitg/agentworks-releases'
 GH=GH_RELEASES
 INSTALL='/download/'
-# The demo; its own sign-in screen shows the shared login (owner 2026-10-26).
-DEMO='https://demo.agentworkshq.com/'
+# Demo server (demo.agentworkshq.com) was retired on 2026-12-21; keep user-facing CTAs on /download/ and Book a call.
 V='launch97'
 
 def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
@@ -127,7 +126,6 @@ def header(active=None):
       </nav>
       <div class="header-actions">
         <a class="link" href="{INSTALL}">Download</a>
-        <a class="link" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
         <a class="btn btn-primary btn-sm" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
         <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle><span></span><span></span><span></span></button>
       </div>
@@ -140,7 +138,6 @@ def header(active=None):
 {mplat}
 {mlinks}
       <a href="{INSTALL}">Download</a>
-      <a href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
       <a class="btn btn-primary" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
     </div>
   </header>

@@ -46,4 +46,4 @@ Teach a skill once in the shared Team kit or Brain, and every teammate's agent i
 | Does this require a vendor cloud? | No. AgentWorks is self-hosted: run locally on Mac and deploy the 24/7 server on Ubuntu/Debian Linux inside your own VPC. |
 
 Install the Mac app (Apple Silicon or Intel) or self-host the Team server free on Ubuntu/Debian Linux with one command — or book a four-week done-with-you rollout. Continue online moves a local session and branch to your own Linux Team server, so work keeps running 24/7 after the laptop closes.  
-[Try it in the demo](https://demo.agentworkshq.com/) · [Download](/download/) · [Explore AgentBridge](/agentbridge/)
+[Book a call](/pricing/) · [Download](/download/) · [Explore AgentBridge](/agentbridge/)

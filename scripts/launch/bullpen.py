@@ -21,7 +21,7 @@ body=f'''  <main id="main">
         <p class="lede">Run Claude Code, Codex, Cursor, Antigravity, and Pi side by side from day one &mdash; with cross-model <code>/review</code>, per-message spend caps, a live Process Monitor, and Mobile Companion. Then share agents across your team so teammates pull deep context and decisions directly from each other&rsquo;s sessions and 24/7 online Bots.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
+          <a class="btn btn-ghost" href="{INSTALL}">Self-host in your VPC</a>
           <a class="btn btn-ghost" href="#how">How it works</a>
         </div>
       </div>

@@ -49,4 +49,4 @@ For work that repeats, AgentWorks agents stay online and run it on a schedule, a
 
 Pick a process your team already understands. When a run disappoints, fix the unclear instruction, missing input or failed step the evidence points to.
 
-[Try it in the demo](https://demo.agentworkshq.com/) · [See how it works](/platform/)
+[Self-host AgentWorks](/download/) · [See how it works](/platform/)

@@ -17,8 +17,8 @@ body=f'''  <main id="main">
         <p class="lede">Build an AI-native company with 24/7 AI Teammates across every CLI and department. Start with a four-week done-with-you rollout inside your own VPC&mdash;or have your engineering team self-host directly on macOS and Linux.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
-          <a class="pd-text-link" href="{INSTALL}">Download &amp; self-host &rarr;</a>
+          <a class="btn btn-ghost" href="{INSTALL}">Download &amp; self-host</a>
+          <a class="pd-text-link" href="/platform/">See how it works &rarr;</a>
         </div>
       </div>
     </section>
@@ -59,7 +59,7 @@ body=f'''  <main id="main">
             </div>
             <div class="pd-work-actions">
               <a class="btn btn-ghost" href="{INSTALL}">Self-host &amp; install guide</a>
-              <a class="pd-text-link" href="{DEMO}" target="_blank" rel="noreferrer">Try the live demo &rarr;</a>
+              <a class="pd-text-link" href="/platform/">See how AgentWorks works &rarr;</a>
             </div>
           </div>
         </div>

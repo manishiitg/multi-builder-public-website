@@ -48,4 +48,4 @@ That is the useful part of a harness: your team can open the work and inspect it
 
 Before adding another agent, check that the existing one has what it needs to do the job and leave a useful result.
 
-[Try it in the demo](https://demo.agentworkshq.com/) · [Explore the AgentWorks harness](/harness-engineering/)
+[Self-host AgentWorks](/download/) · [Explore the AgentWorks harness](/harness-engineering/)

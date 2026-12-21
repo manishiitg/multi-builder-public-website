@@ -25,7 +25,7 @@ harness_body=f'''  <main id="main">
         <p class="lede">An AI agent is a model plus a harness: the instructions, tools, checks and records around it. The model decides how well it can think. The harness decides whether it does the job every day. AgentWorks is where your company builds, shares and improves that harness, so the agents your people already use work the same way for everyone.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="{DEMO}" target="_blank" rel="noreferrer">Try the demo</a>
+          <a class="btn btn-ghost" href="{INSTALL}">Self-host in your VPC</a>
         </div>
       </div>
     </section>
