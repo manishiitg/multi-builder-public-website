@@ -42,6 +42,14 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "How do multiple AI Teammates coordinate on Goals & Tasks without acting like chaotic swarms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each project holds shared Goals & Tasks on a Kanban board. Every Goal has an owner AI Teammate, collaborating teammates appear automatically from linked tasks, chat headers show a progress ring for active Goals, daily check-ins and linked Schedules/Watchers keep work moving, per-message spend/step caps prevent runaway loops, and outward drafts or risky actions wait for 1-click human Needs-you sign-off."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How is an AI Teammate different from sharing a CLAUDE.md file?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -205,7 +213,7 @@
       <div class="wrap">
         <p class="kicker">Platform &middot; AI-Native Company &middot; Human + AI Teammates</p>
         <h1>From solo laptop agents <span class="dim">to 24/7 AI Teammates in one click.</span></h1>
-        <p class="lede">Not unsupervised black-box bots or walled gardens &mdash; <strong>cross-provider Human + AI Teammates</strong>. People keep their personal agents (Claude Code, Codex, Cursor, ChatGPT, or any MCP client), plugged into two plain concepts inside your VPC: a <strong>Space</strong> for setup (files, Vault secrets, MCPs, skills, Brain) and a human-owned <strong>AI Teammate</strong> reachable 24/7 with 1-click <code>Needs you</code> sign-off and live takeover.</p>
+        <p class="lede">Not unsupervised black-box bots, unowned swarms, or walled gardens &mdash; <strong>cross-provider Human + AI Teammates</strong>. People keep their personal agents (Claude Code, Codex, Cursor, ChatGPT, or any MCP client), plugged into three plain concepts inside your VPC: a <strong>Space</strong> for setup (files, Vault secrets, MCPs, skills, Brain), human-owned <strong>AI Teammates</strong> (with unified Mac &amp; Online isolated Asks), and shared <strong>Goals &amp; Tasks</strong> coordinated across multiple teammates with 1-click <code>Needs you</code> sign-off.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="https://demo.agentworkshq.com/" target="_blank" rel="noreferrer">Try the demo</a>
@@ -335,18 +343,18 @@
         <div class="pd-sec-matrix reveal">
           <div class="pd-sec-cell">
             <div class="pd-sec-label">01 · AI Teammates</div>
-            <h3>1-Click Run Online &amp; Identity Cards</h3>
-            <p>Turn any local Mac agent into a 24/7 <b>AI Teammate</b> in one click &mdash; moving files, skills, memory, Knowledge Bases, dashboards, and schedules onto your VPC with zero setup wizards. Share an AI Teammate with specific people, teams, or the whole company behind a plain-English Identity Card without exposing Space files, Vault secrets, or internal sub-agent workers.</p>
+            <h3>1-Click Run Online &amp; Shared Owners</h3>
+            <p>Turn any local Mac agent into a 24/7 <b>AI Teammate</b> in one click &mdash; moving files, skills, memory, Knowledge Bases, dashboards, and schedules onto your VPC with zero setup wizards. AI Teammates appear in one top-level left-menu list, with a plain-English Identity Card and scoped shared-owner collaborator controls (stop, approve, queue, steer) without exposing Space files or secrets.</p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">02 · Collaborate &amp; Ask</div>
-            <h3>Live Pairing, Ask &amp; Mobile Companion</h3>
-            <p>Pair live inside one shared chat when building together (with a clean chat-first view for collaborators), or let anyone ask a 24/7 AI Teammate from Web, Slack, Linear, or their own local coding CLI. With <b>Mobile Companion</b>, approve <code>Needs you</code> cards, inspect diffs, and get Web Push alerts for local Mac and server agents.</p>
+            <h3>Unified Mac &amp; Online Asks + Mobile</h3>
+            <p>One unified Ask &amp; Collaborate model works identically on Mac and 24/7 online agents: pair live in the same chat when building together, or let teammates and their agents ask in isolated Ask threads (with a 1-line count while you work and full catch-up after a break). Approve <code>Needs you</code> cards, inspect diffs, and get Web Push alerts from <b>Mobile Companion</b>.</p>
           </div>
           <div class="pd-sec-cell">
-            <div class="pd-sec-label">03 · Safe Shipping</div>
-            <h3>Company Rules, Real CI/CD &amp; Workflows</h3>
-            <p>Encode rules once in <code>TEAM_INSTRUCTIONS.md</code>, ship through Jenkins, GitHub Actions, Vercel, AWS, or your CRM using 1-click Team Commands and an always-on Review &amp; Deploy agent with <code>Needs you</code> lead sign-off, and save repeatable work as versioned Python workflows with schedules, Watchers, and Webhooks.</p>
+            <div class="pd-sec-label">03 · Goals &amp; Tasks</div>
+            <h3>Coordinated Multi-Agent Teams &amp; CI/CD</h3>
+            <p>Organize multiple specialized AI Teammates around shared <b>Goals &amp; Tasks</b> &mdash; with an owner teammate per Goal, live progress rings in the chat header, daily check-ins, linked Schedules &amp; Watchers, a shared Kanban board, held drafts for review, and real CI/CD deploys (Jenkins, GitHub Actions, Vercel, AWS, CRM) gated by <code>Needs you</code> sign-off.</p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">04 · Cross-Provider</div>
@@ -360,8 +368,8 @@
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">06 · Knowledge</div>
-            <h3>Brain &amp; Compounding Skills</h3>
-            <p>Shared company knowledge, Memory, and skills in structured Markdown folders with folder-level view/edit permissions, version history, and Git backup &mdash; read by every AI Teammate and MCP client so know-how compounds over time.</p><p class="pd-sec-foot"><a href="/brain/">Explore Brain &amp; Compounding Skills &rarr;</a></p>
+            <h3>Unified Memory, Skills, Brain &amp; Review &amp; Tidy</h3>
+            <p>Durable facts auto-save to agent <code>MEMORY.md</code> with a 1-line note, shared <b>Skills</b> and Git-backed <b>Brain</b> folders require 1-click human approval, and weekly <b>Review &amp; tidy</b> cards batch lessons from real Asks into one <code>Approve all / Pick / Skip</code> decision.</p><p class="pd-sec-foot"><a href="/brain/">Explore Unified Memory, Skills, Brain &amp; Review &amp; Tidy &rarr;</a></p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">07 · Security</div>
@@ -415,7 +423,8 @@
           <h2 class="h2">Questions, <span class="dim">answered.</span></h2>
         </div>
         <div class="faq reveal">
-          <details open><summary>How is an AI Teammate different from sharing a CLAUDE.md file?</summary><p>A static Markdown or CLAUDE.md file goes stale quickly, cannot hold scoped company credentials or take real action, cannot be reached by non-technical teammates in Slack or Linear, and never improves from incoming questions. An AI Teammate is a live 24/7 role inside your VPC with Space-scoped Vault tools, human Needs-you approvals on risky actions, and shared Memory, Skills, and Brain.</p></details>
+          <details open><summary>How do multiple AI Teammates coordinate on Goals &amp; Tasks without acting like chaotic swarms?</summary><p>Each project holds shared Goals &amp; Tasks on a Kanban board. Every Goal has an owner AI Teammate, collaborating teammates appear automatically from linked tasks, chat headers show a progress ring for active Goals, daily check-ins and linked Schedules/Watchers keep work moving, per-message spend/step caps prevent runaway loops, and outward drafts or risky actions wait for 1-click human Needs-you sign-off.</p></details>
+          <details><summary>How is an AI Teammate different from sharing a CLAUDE.md file?</summary><p>A static Markdown or CLAUDE.md file goes stale quickly, cannot hold scoped company credentials or take real action, cannot be reached by non-technical teammates in Slack or Linear, and never improves from incoming questions. An AI Teammate is a live 24/7 role inside your VPC with Space-scoped Vault tools, human Needs-you approvals on risky actions, and shared Memory, Skills, and Brain.</p></details>
           <details><summary>Do we have to replace Jira, Notion or Slack?</summary><p>No. Your tools stay where they are. AI Teammates work inside them through MCP servers, Slack, WhatsApp (local Mac), Linear, Gmail/Google Workspace and a real browser (logged-in Chrome over CDP or headless).</p></details>
           <details><summary>Is it only for engineering teams?</summary><p>No. PMs, QA, Ops, GTM, Sales, support, finance, and engineering share the same company network. Everyone builds tools, pages, and workflows safely with shared company rules, Vault secrets, and 1-click Team Commands—while developers keep multi-repo worktrees, pull requests, terminals and their coding CLIs.</p></details>
           <details><summary>How can non-dev teams build and deploy safely without creating shadow IT?</summary><p>In Team › Kit (&#x27;How this team builds &amp; ships&#x27;), your company encodes rules once in TEAM_INSTRUCTIONS.md, shares approved MCP tools and Vault secrets so non-devs never handle raw cloud or CI keys, adds 1-click Team Commands for checking policies or shipping without git or YAML, and runs an always-on online Review &amp; Deploy agent that deploys through your real CI/CD (Jenkins, GitHub Actions, Vercel, AWS, CRM) and sends Needs-you approval cards to leads before production.</p></details>

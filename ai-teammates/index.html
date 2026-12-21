@@ -100,10 +100,18 @@
         },
         {
           "@type": "Question",
-          "name": "How is a Human + AI Teammate different from a fully autonomous bot?",
+          "name": "How is a Human + AI Teammate different from an autonomous bot or agent swarm?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Unsupervised autonomous bots run without a clear owner, drift silently, and create unacceptable production risk. Every AgentWorks AI Teammate has a human owner steering it in their Main Thread, answers safe questions 24/7, pauses for 1-click Needs-you approval before risky actions, can be watched or interrupted live at any time, and only persists lessons humans approve via /learn."
+            "text": "Unowned autonomous bots and chaotic agent swarms run without a clear owner, burn tokens blindly, drift silently, and create unacceptable production risk. Every AgentWorks AI Teammate has human owners and collaborators steering it, coordinates with sibling teammates on shared Goals & Tasks with progress rings and daily check-ins, answers isolated Ask threads on Mac and Online, pauses for 1-click Needs-you sign-off before risky actions or held drafts, and only changes Skills or Brain with 1-click human approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does a team of multiple AI Teammates work toward shared Goals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each project can hold multiple shared Goals & Tasks with a Linear-style Kanban board. Every Goal has an owner AI Teammate, collaborating teammates appear automatically on linked tasks, chat headers show a live progress ring when an agent owns or contributes to active Goals, daily check-ins and linked Schedules/Watchers keep momentum moving, and humans approve held drafts or steer anytime via Ask AI."
           }
         },
         {
@@ -178,7 +186,7 @@
 
         <div class="mf-def">
           <p class="mf-def-k">Plain Definition</p>
-          <p>An <strong>AI-native company</strong> doesn&rsquo;t lock people into a single walled-garden bot or turn loose unsupervised black-box agents. People keep their <strong>personal agents</strong> (Claude Code, Codex, Cursor, ChatGPT, or any MCP client) and pair them with <strong>Human + AI Teammates</strong> &mdash; governed 24/7 roles owned, steered, and approved by your experts inside your own VPC.</p>
+          <p>An <strong>AI-native company</strong> doesn&rsquo;t lock people into a walled-garden bot or unleash unowned agent swarms. People keep their <strong>personal agents</strong> (Claude Code, Codex, Cursor, ChatGPT, or any MCP client) and pair them with coordinated teams of <strong>Human + AI Teammates</strong> &mdash; governed 24/7 roles driving shared <strong>Goals &amp; Tasks</strong> inside your own VPC, with 1-click human sign-off on risky actions.</p>
         </div>
 
         <nav class="mf-toc" aria-label="On this page">
@@ -296,8 +304,8 @@
           </div>
           <div class="pd-gap-col">
             <div class="pd-gap-num">03</div>
-            <h3>&ldquo;Why not deploy fully autonomous bots?&rdquo;</h3>
-            <p>Unsupervised black-box bots run without a human owner, silently drift, fail security review, and force engineers off their local setups. Real adoption comes from <strong>Human + AI Teammates</strong> &mdash; built locally, owned by an expert, interruptible live, and gated by 1-click sign-off before risky actions.</p>
+            <h3>&ldquo;Why not unleash autonomous bots or swarms?&rdquo;</h3>
+            <p>Unowned black-box bots and chaotic swarms burn tokens without clear owners, drift silently, fail enterprise security review, and force builders off their local setups. Real leverage comes from <strong>coordinated teams of Human + AI Teammates</strong> &mdash; owned by experts, driving shared <strong>Goals &amp; Tasks</strong>, interruptible live, and gated by 1-click sign-off before risky actions.</p>
           </div>
         </div>
 
@@ -307,7 +315,7 @@
               <tr>
                 <th>Capability</th>
                 <th>Solo AI Chat Seats</th>
-                <th>Unsupervised Autonomous Bots</th>
+                <th>Unowned Bots / Swarms</th>
                 <th class="is-aw">Human + AI Teammates</th>
               </tr>
             </thead>
@@ -316,13 +324,19 @@
                 <td>Human ownership &amp; control</td>
                 <td>Private per laptop</td>
                 <td>No clear owner; black-box drift</td>
-                <td class="is-aw">Owned by an expert; steer or interrupt live</td>
+                <td class="is-aw">Owned &amp; shared by experts; steer or interrupt live</td>
+              </tr>
+              <tr>
+                <td>Multi-agent &amp; shared Goals</td>
+                <td>One prompt at a time; zero tracking</td>
+                <td>Chaotic token burn; unowned outcomes</td>
+                <td class="is-aw">Coordinated teammates on shared Goals &amp; Tasks with progress rings &amp; daily check-ins</td>
               </tr>
               <tr>
                 <td>Usable by the whole team</td>
                 <td>Trapped in private tabs</td>
                 <td>High setup friction; ignored by teams</td>
-                <td class="is-aw">Anyone asks via Web, Slack, Linear, or CLI</td>
+                <td class="is-aw">Isolated Ask threads (Mac &amp; Online) via Web, Slack, Linear, or CLI</td>
               </tr>
               <tr>
                 <td>Secret &amp; MCP management</td>
@@ -334,13 +348,13 @@
                 <td>Real company actions</td>
                 <td>Manual copy-paste or risky shell</td>
                 <td>Unreviewed changes in production</td>
-                <td class="is-aw">Instant answers; 1-click Needs-you sign-off before risky actions</td>
+                <td class="is-aw">Held drafts &amp; 1-click Needs-you sign-off before risky actions</td>
               </tr>
               <tr>
                 <td>Logging &amp; learning</td>
                 <td>Fragmented; repeats mistakes</td>
                 <td>Opaque runs; unsupervised drift</td>
-                <td class="is-aw">Full run &amp; cost log; human-curated /learn into Memory, Skills &amp; Brain</td>
+                <td class="is-aw">Full run &amp; cost log; auto-saved Memory + weekly 1-click Review &amp; tidy for Skills &amp; Brain</td>
               </tr>
             </tbody>
           </table>
@@ -400,20 +414,20 @@
 
           <article class="mf-row reveal">
             <div>
-              <span class="mf-num">Principle 03</span>
-              <h3>People are not routers</h3>
-              <p>A person should never be pinged on Slack for an answer an AI Teammate already knows. Share an AI Teammate with specific people, teams, or the whole company &mdash; without exposing its Space&rsquo;s files or secrets.</p>
+              <span class="mf-num">Principle 03 &middot; Multi-Agent Goals</span>
+              <h3>Coordinated teams &mdash; not human routers or chaotic swarms</h3>
+              <p>A person shouldn&rsquo;t be pinged on Slack for an answer an AI Teammate already knows &mdash; and companies shouldn&rsquo;t unleash unowned swarms without shared accountability. Multiple specialized AI Teammates hold shared <strong>Goals &amp; Tasks</strong> together, message each other directly, and run parallel work with spend caps.</p>
               <ul class="mf-pts">
-                <li>Non-technical teams ask from Web, Slack, or Linear; engineers ask directly from their local coding CLI.</li>
-                <li>Smaller teams run specialized AI Teammates across DevOps, QA, Support, Finance, and GTM.</li>
+                <li>Each Goal has an owner AI Teammate, a live progress ring in the chat header, daily check-ins, linked Schedules &amp; Watchers, and a shared Kanban board.</li>
+                <li>Non-technical teams ask from Web, Slack, or Linear; engineers ask directly from their personal coding CLI.</li>
               </ul>
             </div>
             <div class="mf-diag">
-              <div class="mf-diag-head"><span>One AI Teammate &middot; Every Surface</span><span class="mf-pill is-info">No Slack bottleneck</span></div>
+              <div class="mf-diag-head"><span>Shared Goals &amp; Multi-Agent Team</span><span class="mf-pill is-info">Coordinated</span></div>
               <div class="mf-diag-rows">
-                <div class="mf-drow is-good"><span>Slack #support &rarr; Billing AI Teammate</span><small>Cited PR #418</small></div>
-                <div class="mf-drow is-good"><span>Linear ENG-412 &rarr; Billing AI Teammate</span><small>Live status</small></div>
-                <div class="mf-drow is-good"><span>Sam&rsquo;s Codex CLI &rarr; Billing AI Teammate</span><small>Schema rules</small></div>
+                <div class="mf-drow is-good"><span>Goal: Cut checkout p95 &lt; 250ms &middot; Ring 72%</span><small>Daily check-in</small></div>
+                <div class="mf-drow is-mid"><span>DevOps Teammate &harr; QA Teammate &harr; GTM</span><small>Agent-to-agent</small></div>
+                <div class="mf-drow is-good"><span>Slack / Linear / Codex CLI &rarr; Ask anytime</span><small>No Slack router</small></div>
               </div>
             </div>
           </article>
@@ -421,19 +435,19 @@
           <article class="mf-row reveal">
             <div>
               <span class="mf-num">Principle 04</span>
-              <h3>Protect deep work without losing live context</h3>
-              <p>Two clear ways to work with an agent: <strong>Collaborate (Pair)</strong> live when building together in a clean chat-first view, and <strong>Ask</strong> when you just need answers or approved actions.</p>
+              <h3>Protect deep work across Mac &amp; Online</h3>
+              <p>One unified Ask &amp; Collaborate model works identically for 24/7 online AI Teammates and agents on a person&rsquo;s Mac: <strong>Collaborate</strong> live as shared owners (stop, approve, queue, steer), and <strong>Ask</strong> in isolated threads that never block or pollute Main Chat.</p>
               <ul class="mf-pts">
-                <li>Teammates pull up-to-date context and past decisions without interrupting maintainers&rsquo; working threads.</li>
-                <li>Space files, Vault secrets, MCP configs, and schedules stay hidden from collaborators and callers.</li>
+                <li>While you&rsquo;re working, Asks show as a quiet 1-line count; after a break, you get a clean Q&amp;A catch-up.</li>
+                <li>Space files, Vault secrets, MCP configs, and other agents stay isolated from callers and collaborators.</li>
               </ul>
             </div>
             <div class="mf-diag">
-              <div class="mf-diag-head"><span>Two Clear Modes</span><span class="mf-pill is-info">Collaborate vs Ask</span></div>
+              <div class="mf-diag-head"><span>Unified Mac &amp; Online Model</span><span class="mf-pill is-info">Collaborate vs Ask</span></div>
               <div class="mf-diag-rows">
-                <div class="mf-drow is-mid"><span><strong>Collaborate (Pair)</strong> &middot; Live shared work</span><small>Chat-first view</small></div>
-                <div class="mf-drow is-good"><span><strong>Ask 24/7</strong> &middot; Answers &amp; approved actions</span><small>Deep work intact</small></div>
-                <div class="mf-drow"><span>Space files, Vault &amp; MCP setup</span><small>Maintainer-only</small></div>
+                <div class="mf-drow is-mid"><span><strong>Collaborate</strong> &middot; Shared-owner controls</span><small>Steer &amp; approve</small></div>
+                <div class="mf-drow is-good"><span><strong>Isolated Ask</strong> &middot; Mac &amp; Online threads</span><small>1-line count</small></div>
+                <div class="mf-drow"><span>Space files, Vault &amp; other agents</span><small>Isolated</small></div>
               </div>
             </div>
           </article>
@@ -442,7 +456,7 @@
             <div>
               <span class="mf-num">Principle 05</span>
               <h3>Human + AI &mdash; never autonomous black boxes</h3>
-              <p>Companies shouldn&rsquo;t choose between runaway autonomous bots with raw credentials and useless chat toys. Every AI Teammate has a human owner, runs strictly on Space-scoped Vault credentials and approved MCPs, and can be watched or interrupted live at any moment.</p>
+              <p>Companies shouldn&rsquo;t choose between runaway autonomous bots with raw credentials and useless chat toys. Every AI Teammate has human owners, runs strictly on Space-scoped Vault credentials and approved MCPs, holds outward drafts for review, and can be watched or interrupted live at any moment.</p>
               <ul class="mf-pts">
                 <li>Company rules in <code>TEAM_INSTRUCTIONS.md</code> guide every agent automatically.</li>
                 <li>Safe questions answer 24/7; risky deploys, merges, refunds, or outward sends pause for 1-click <strong>Needs-you</strong> human sign-off.</li>
@@ -462,18 +476,18 @@
             <div>
               <span class="mf-num">Principle 06</span>
               <h3>Human-curated learning that compounds</h3>
-              <p>AI Teammates never silently rewrite company rules on their own. When a teammate corrects an agent or solves a tricky edge case, a human promotes the lesson once &mdash; and the whole company keeps it.</p>
+              <p>AI Teammates never silently rewrite company procedures on their own. Durable facts save straight to agent <strong>Memory</strong> with a 1-line note, while updates to shared <strong>Skills</strong> and Git-backed <strong>Brain</strong> wait for 1-click human approval.</p>
               <ul class="mf-pts">
-                <li>Short facts live in <strong>Memory</strong>, repeatable procedures update <strong>Skills</strong>, and shared org knowledge lives in Git-backed <strong>Brain</strong>.</li>
-                <li>Each week, your Human + AI Teammates handle more repeatable work with zero silent drift.</li>
+                <li>Weekly <strong>Review &amp; tidy</strong> notices batch lessons from real Asks and Goal runs into one clean <code>Approve all / Pick / Skip</code> card.</li>
+                <li>Each week, your Human + AI Teammates hit more Goals with fewer escalations and zero silent drift.</li>
               </ul>
             </div>
             <div class="mf-diag">
-              <div class="mf-diag-head"><span>Compounding Knowledge Loop</span><span class="mf-pill is-ok">Improves weekly</span></div>
+              <div class="mf-diag-head"><span>Unified Memory &amp; Weekly Review</span><span class="mf-pill is-ok">Zero silent drift</span></div>
               <div class="mf-diag-rows">
-                <div class="mf-drow"><span>Short facts &amp; settled rules</span><small>&rarr; Memory</small></div>
-                <div class="mf-drow is-mid"><span>Repeatable fixes &amp; runbooks</span><small>&rarr; Skills</small></div>
-                <div class="mf-drow is-good"><span>Shared team &amp; company docs</span><small>&rarr; Git Brain</small></div>
+                <div class="mf-drow"><span>Short facts &amp; pointers</span><small>Auto-saved &rarr; Memory</small></div>
+                <div class="mf-drow is-mid"><span>Repeatable runbooks &amp; procedures</span><small>1-click &rarr; Skills</small></div>
+                <div class="mf-drow is-good"><span>Weekly Review &amp; tidy from Asks</span><small>Approve all / Pick / Skip</small></div>
               </div>
             </div>
           </article>
@@ -546,7 +560,8 @@
           <details open><summary>What is an AI-native company?</summary><p>A company that moves past buying solo AI chat seats and builds 24/7 AI Teammates that own repeatable work across departments, run inside company governance and Vault guardrails, and improve every week from real usage.</p></details>
           <details><summary>Why aren&#x27;t shared CLAUDE.md files or chat seats enough?</summary><p>Static Markdown files go stale quickly, cannot hold scoped company credentials or execute real actions, cannot be reached by PMs or support in Slack or Linear, and never improve from incoming questions. Shared chat plans still leave sessions siloed on individual laptops.</p></details>
           <details><summary>Do developers have to stop using their personal Claude Code, Codex, Cursor, or other AI apps?</summary><p>No. AgentWorks is cross-provider by design (Bring Your Own Agent). Engineers keep their personal Claude Code, Codex, Cursor, Antigravity, or Pi — even directly in their own terminal via agentworks attach — while business teams can connect from Slack, Linear, ChatGPT, Claude, or any MCP client. Every personal agent plugs into the same company AI Teammates, Vault, and Brain.</p></details>
-          <details><summary>How is a Human + AI Teammate different from a fully autonomous bot?</summary><p>Unsupervised autonomous bots run without a clear owner, drift silently, and create unacceptable production risk. Every AgentWorks AI Teammate has a human owner steering it in their Main Thread, answers safe questions 24/7, pauses for 1-click Needs-you approval before risky actions, can be watched or interrupted live at any time, and only persists lessons humans approve via /learn.</p></details>
+          <details><summary>How is a Human + AI Teammate different from an autonomous bot or agent swarm?</summary><p>Unowned autonomous bots and chaotic agent swarms run without a clear owner, burn tokens blindly, drift silently, and create unacceptable production risk. Every AgentWorks AI Teammate has human owners and collaborators steering it, coordinates with sibling teammates on shared Goals &amp; Tasks with progress rings and daily check-ins, answers isolated Ask threads on Mac and Online, pauses for 1-click Needs-you sign-off before risky actions or held drafts, and only changes Skills or Brain with 1-click human approval.</p></details>
+          <details><summary>How does a team of multiple AI Teammates work toward shared Goals?</summary><p>Each project can hold multiple shared Goals &amp; Tasks with a Linear-style Kanban board. Every Goal has an owner AI Teammate, collaborating teammates appear automatically on linked tasks, chat headers show a live progress ring when an agent owns or contributes to active Goals, daily check-ins and linked Schedules/Watchers keep momentum moving, and humans approve held drafts or steer anytime via Ask AI.</p></details>
           <details><summary>How do governance, secret management, MCP management, and logging work together?</summary><p>Every online AI Teammate runs inside your VPC using Space-scoped 4-scope Vault secrets (never personal Gmail or Slack logins), off-by-default MCP tool grants with admin review on new tools, 1-click Needs-you approvals on risky actions, and full audit logging of requester, approver, tools used, and model cost.</p></details>
         </div>
       </div>
