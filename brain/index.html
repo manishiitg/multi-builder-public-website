@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AgentWorks Brain - Shared Company Knowledge for Every AI Agent</title>
-  <meta name="description" content="Brain is one shared place for your company's skills, notes and facts. Write it once, share it by folder, and every agent on the team and every connected AI reads the same knowledge, with history and backup.">
+  <meta name="description" content="Brain connects your AI agents to the decisions, runbooks and policies in your own GitHub repositories. Attach once; every agent on the team reads the same knowledge.">
   <meta name="theme-color" content="#f4f1ea">
   <meta name="color-scheme" content="light">
   <meta name="application-name" content="AgentWorks">
   <meta property="og:title" content="AgentWorks Brain - Shared Company Knowledge for Every AI Agent">
-  <meta property="og:description" content="Brain is one shared place for your company's skills, notes and facts. Write it once, share it by folder, and every agent on the team and every connected AI reads the same knowledge, with history and backup.">
+  <meta property="og:description" content="Brain connects your AI agents to the decisions, runbooks and policies in your own GitHub repositories. Attach once; every agent on the team reads the same knowledge.">
   <meta property="og:url" content="https://agentworkshq.com/brain/">
   <meta property="og:site_name" content="AgentWorks">
   <meta property="og:type" content="website">
@@ -19,7 +19,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AgentWorks Brain - Shared Company Knowledge for Every AI Agent">
-  <meta name="twitter:description" content="Brain is one shared place for your company's skills, notes and facts. Write it once, share it by folder, and every agent on the team and every connected AI reads the same knowledge, with history and backup.">
+  <meta name="twitter:description" content="Brain connects your AI agents to the decisions, runbooks and policies in your own GitHub repositories. Attach once; every agent on the team reads the same knowledge.">
   <meta name="twitter:image" content="https://agentworkshq.com/assets/og/agentworks-product-og.jpg">
   <meta name="twitter:creator" content="@manish_iitg">
   <link rel="canonical" href="https://agentworkshq.com/brain/">
@@ -32,7 +32,7 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=workforce1">
-  <link rel="stylesheet" href="/launch.css?v=launch97">
+  <link rel="stylesheet" href="/launch.css?v=launch98">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,7 +70,7 @@
           "name": "What goes in Brain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Skills (how to do a task), notes (what happened or was decided), facts (specific statements) and sources (the original document or a link to it). They are plain Markdown entries in nested folders, like Engineering/Payments/Checkout."
+            "text": "The written knowledge your team already keeps: decisions, runbooks, policies, architecture notes and how-tos. Brain reads the Markdown and text files (.md, .mdx and .txt) in the GitHub repositories you attach. Use any folder layout you like."
           }
         },
         {
@@ -78,7 +78,7 @@
           "name": "Who can read and change it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Whoever you give a folder to. Access is set per folder and inherited by the folders inside it—choosing who can view, edit, or manage access. An agent can only touch the folders that the person it runs as can."
+            "text": "Whoever GitHub says can. Repository permissions on GitHub are the only access list, and each person's own GitHub access is checked. There is no second set of roles to manage in AgentWorks."
           }
         },
         {
@@ -86,7 +86,7 @@
           "name": "Can I undo a change?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Every entry keeps its history, and each change records who made it and why. Edits use a version check, so two agents can't silently overwrite each other."
+            "text": "Yes. Brain is a normal GitHub repository, so every edit is a commit or pull request with an author, a review and a history you can revert."
           }
         },
         {
@@ -94,7 +94,7 @@
           "name": "Where is it stored, and is it backed up?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On your AgentWorks server as Markdown files. You can connect a private Git repository and publish a backup yourself: commit the versions you choose, then push."
+            "text": "In your own GitHub repositories. AgentWorks keeps a local copy in sync so agents can read and search it quickly, on a Mac or on your server."
           }
         },
         {
@@ -102,15 +102,15 @@
           "name": "Which agents can use it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Your team's agents on AgentWorks, and any MCP client, such as Claude Code, through the same connection. Each project chooses how much Brain it gets: none, read, read and write, or only chosen folders."
+            "text": "Your team's agents in AgentWorks, and Claude Code and Codex chats connected to it. Attach a repository to one project, to a Team, or to the whole organization, and agents there pick it up. You can also keep a private one for yourself."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I share skills and context for Claude Code across my team?",
+          "name": "How do I share knowledge for Claude Code across my team?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Put the skills and notes in a Brain folder and give the folder to your team. Their AgentWorks agents and any MCP client, such as Claude Code, then use the same entries, so you teach once and every teammate's agent inherits it. Each entry keeps its history."
+            "text": "Put the notes in a GitHub repository and attach it to your Team. Every teammate's agent, including connected Claude Code chats, then reads the same files, so you explain something once. Reusable skills are shared separately, as skills and plugins."
           }
         },
         {
@@ -118,15 +118,15 @@
           "name": "Does it search by meaning?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not today. Search finds the exact text you type and shows the matching lines. Organizing entries into folders and tags is what makes things easy to find."
+            "text": "No. Search matches words and ranks results by section, so clear headings help. Agents also open and read the files directly, the way they read code."
           }
         },
         {
           "@type": "Question",
-          "name": "Do agents learn on their own?",
+          "name": "Do agents write to it on their own?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "They write to Brain when a project is set to read and write and the work calls for it, or when you ask. You decide per project. Nothing is saved from a chat unless an agent saves it."
+            "text": "They ask first. An agent can draft a note or a fix, show you the exact text and the repository, and save it as a commit or pull request once you agree."
           }
         },
         {
@@ -134,7 +134,7 @@
           "name": "Can I edit it by hand?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Browse, search and read it in the app, and use the Brain chat to manage access and backup. Content is changed by agents and clients, so a person tells an agent what to add or fix."
+            "text": "Yes. Edit on GitHub, in your editor or through a pull request, as you do today. The change reaches your agents on the next sync."
           }
         }
       ]
@@ -155,7 +155,7 @@
         </div>
         <div class="nav-drop is-current" data-drop>
           <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="platform-menu" data-drop-btn>Platform <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
-          <div class="nav-panel" id="platform-menu"><a class="pm-all" href="/platform/">How it works <span aria-hidden="true">→</span></a><div class="pm-cols"><div class="pm-col"><a class="pm-item" href="/agentbridge/" title="Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M11.5 19a4.5 4.5 0 0 1 9 0"/></svg></span><span><b>AgentBridge</b><small>Connect every coding & online agent</small></span></a><a class="pm-item" href="/brain/" title="Company knowledge and skills for every agent."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span><span><b>Brain</b><small>Shared knowledge for every agent</small></span></a><a class="pm-item" href="/vault/" title="Secrets, tool access and OS-level sandboxing."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4M16 12h4M12 4v4M12 16v4"/><rect x="8" y="8" width="8" height="8" rx="2"/></svg></span><span><b>Vault</b><small>Secrets, MCP rules & isolation</small></span></a><a class="pm-item" href="/agents/" title="Ready agents for common work to start from."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Premade agents</b><small>Ready agents to start from</small></span></a></div></div></div>
+          <div class="nav-panel" id="platform-menu"><a class="pm-all" href="/platform/">How it works <span aria-hidden="true">→</span></a><div class="pm-cols"><div class="pm-col"><a class="pm-item" href="/agentbridge/" title="Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M11.5 19a4.5 4.5 0 0 1 9 0"/></svg></span><span><b>AgentBridge</b><small>Connect every coding & online agent</small></span></a><a class="pm-item" href="/brain/" title="Your GitHub knowledge, read by every agent."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span><span><b>Brain</b><small>Shared knowledge for every agent</small></span></a><a class="pm-item" href="/vault/" title="Secrets, tool access and folder limits."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4M16 12h4M12 4v4M12 16v4"/><rect x="8" y="8" width="8" height="8" rx="2"/></svg></span><span><b>Vault</b><small>Secrets, MCP rules & isolation</small></span></a><a class="pm-item" href="/agents/" title="Ready agents for common work to start from."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Premade agents</b><small>Ready agents to start from</small></span></a></div></div></div>
         </div>
         <a href="/ai-teammates/">Why AI Teammates</a>
         <a href="/pricing/">How we work</a>
@@ -195,7 +195,7 @@
       <div class="wrap">
         <p class="kicker">Brain &middot; Shared company knowledge</p>
         <h1>Share what your team knows <span class="dim">with every agent you choose.</span></h1>
-        <p class="lede">Today each agent starts from zero, and company know-how sits in heads, chat threads and copies on laptops. Brain is one governed place for your team&rsquo;s skills, notes and facts. Write it once, grant folders to the people and agents who need them, and every connected AI reads the same source of truth.</p>
+        <p class="lede">Each agent starts from zero while company know-how sits in heads, chat threads and laptops. Brain connects your agents to knowledge you keep in your own GitHub repositories. Attach a repository once, and your team&rsquo;s agents read and search the same decisions, runbooks and policies.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="#uses">See use cases</a>
@@ -206,18 +206,18 @@
     <section class="section-tight">
       <div class="wrap">
         <div class="goal-pair">
-          <div class="explainer reveal" aria-label="Example Brain folders">
-            <p class="explainer-title"><span>Brain</span><span>Company / Engineering</span></p>
-            <div class="row"><div class="grow">Payments / Checkout / deployment<small>How we deploy and roll back checkout</small></div><span class="tag tag-goal">Skill</span></div>
-            <div class="row"><div class="grow">Payments / Checkout / architecture<small>Services and how they connect</small></div><span class="tag">Note</span></div>
-            <div class="row"><div class="grow">Payments / production-database<small>Production uses PostgreSQL</small></div><span class="tag">Fact</span></div>
-            <div class="row"><div class="grow">Payments / design-document<small>Link to the original design</small></div><span class="tag">Source</span></div>
+          <div class="explainer reveal" aria-label="Example Brain repository">
+            <p class="explainer-title"><span>Brain</span><span>example-co / engineering-notes</span></p>
+            <div class="row"><div class="grow">runbooks / checkout-deploy.md<small>How we deploy and roll back checkout</small></div><span class="tag tag-goal">Runbook</span></div>
+            <div class="row"><div class="grow">architecture / checkout.md<small>Services and how they connect</small></div><span class="tag">Notes</span></div>
+            <div class="row"><div class="grow">decisions / production-database.md<small>Why production uses PostgreSQL</small></div><span class="tag">Decision</span></div>
+            <div class="row"><div class="grow">README.md<small>What this repository covers</small></div><span class="tag">Map</span></div>
           </div>
           <div class="explainer ask-demo reveal" aria-label="Example: an agent reading Brain">
             <p class="explainer-title"><span>In Claude Code</span><span>Reading from Brain</span></p>
             <p class="ask-msg you">How do we roll back a bad checkout deploy?</p>
-            <p class="ask-tool">Read <b>Engineering / Payments / Checkout / deployment</b> from Brain</p>
-            <p class="ask-msg them"><b>Roll back to the last tagged release,</b> then check the payment queue before reopening traffic. The steps are in the team's deployment skill; I followed version 4.</p>
+            <p class="ask-tool">Read <b>runbooks / checkout-deploy.md</b> from Brain</p>
+            <p class="ask-msg them"><b>Roll back to the last tagged release,</b> then check the payment queue before reopening traffic. The steps are in the team's checkout runbook.</p>
           </div>
         </div>
         <p class="muted center-row">Illustrative example.</p>
@@ -235,42 +235,42 @@
             <h3>Onboarding</h3>
             <p class="uc-route"><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" fill="#D97757" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></span>New hire's Claude Code</span><span class="uc-arr" aria-hidden="true">→</span><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span>Brain</span></p>
             <p class="ask-msg you">How do I run the app locally?</p>
-            <p class="ask-tool">Read <b>Engineering / Onboarding / local-setup</b></p>
+            <p class="ask-tool">Read <b>onboarding / local-setup.md</b></p>
             <p class="ask-msg them">Clone, copy the sample env file, run make dev. Ask for VPN first.</p>
           </li>
           <li class="ucx reveal">
             <h3>Support answers</h3>
             <p class="uc-route"><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>Support agent</span><span class="uc-arr" aria-hidden="true">→</span><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span>Brain</span></p>
             <p class="ask-msg you">Can this customer get a refund after 40 days?</p>
-            <p class="ask-tool">Read <b>Support / Policies / refunds</b></p>
+            <p class="ask-tool">Read <b>policies / refunds.md</b></p>
             <p class="ask-msg them">No. The policy is 30 days. Offer store credit instead.</p>
           </li>
           <li class="ucx reveal">
             <h3>Security policy</h3>
             <p class="uc-route"><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>Ops agent</span><span class="uc-arr" aria-hidden="true">→</span><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span>Brain</span></p>
             <p class="ask-msg you">Which tools are approved for customer data?</p>
-            <p class="ask-tool">Read <b>Security / Policies / data-handling</b></p>
+            <p class="ask-tool">Read <b>policies / data-handling.md</b></p>
             <p class="ask-msg them">CRM and Helpdesk through Vault only. No exports to personal drives.</p>
           </li>
           <li class="ucx reveal">
-            <h3>Agents save what they learn</h3>
-            <p class="uc-route"><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3"/></svg></span>Your workspace</span><span class="uc-arr" aria-hidden="true">→</span><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span>Brain</span></p>
-            <p class="ask-msg you">Remember: staging needs the VPN.</p>
-            <p class="ask-tool">Wrote <b>Engineering / Notes / staging-access</b></p>
-            <p class="ask-msg them">Saved to Engineering / Notes, with your name on it.</p>
+            <h3>Save what you learn</h3>
+            <p class="uc-route"><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3"/></svg></span>Your agent</span><span class="uc-arr" aria-hidden="true">→</span><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span>Brain</span></p>
+            <p class="ask-msg you">Add to Brain: staging needs the VPN.</p>
+            <p class="ask-tool">Drafted <b>onboarding / staging-access.md</b></p>
+            <p class="ask-msg them">Here is the note. Save it to engineering-notes as a pull request?</p>
           </li>
           <li class="ucx reveal">
-            <h3>One skill for everyone</h3>
+            <h3>Past decisions</h3>
             <p class="uc-route"><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.503.131 1.891 5.678a.84.84 0 0 0-.42.726v11.188c0 .3.162.575.42.724l9.609 5.55a1 1 0 0 0 .998 0l9.61-5.55a.84.84 0 0 0 .42-.724V6.404a.84.84 0 0 0-.42-.726L12.497.131a1.01 1.01 0 0 0-.996 0M2.657 6.338h18.55c.263 0 .43.287.297.515L12.23 22.918c-.062.107-.229.064-.229-.06V12.335a.59.59 0 0 0-.295-.51l-9.11-5.257c-.109-.063-.064-.23.061-.23"/></svg></span>Cursor</span><span class="uc-arr" aria-hidden="true">→</span><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span>Brain</span></p>
-            <p class="ask-msg you">Get the release checklist skill.</p>
-            <p class="ask-tool">Fetched <b>release-checklist</b> · version 3</p>
-            <p class="ask-msg them">Installed version 3 from Engineering / Skills.</p>
+            <p class="ask-msg you">Why did we move off the old queue?</p>
+            <p class="ask-tool">Read <b>decisions / job-queue.md</b></p>
+            <p class="ask-msg them">Retries were lost during deploys. Decided in March; the note links the pull request.</p>
           </li>
           <li class="ucx reveal">
             <h3>Keep it tidy</h3>
             <p class="uc-route"><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>You</span><span class="uc-arr" aria-hidden="true">→</span><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span>Brain</span></p>
-            <p class="ask-msg you">/organize</p>
-            <p class="ask-msg them">Merged duplicate notes and grouped them by team. Every move is listed.</p>
+            <p class="ask-msg you">Check the runbooks for anything out of date.</p>
+            <p class="ask-msg them">Two are stale. I drafted the fixes in one pull request for you to review.</p>
           </li>
         </ul>
       </div>
@@ -281,13 +281,13 @@
       <div class="wrap">
         <div class="section-head reveal">
           <p class="kicker">How it works</p>
-          <h2>Folders, roles and one connection. <span class="dim">Used by every agent.</span></h2>
+          <h2>Your GitHub repositories. <span class="dim">Read by every agent.</span></h2>
         </div>
         <ol class="loop reveal">
-          <li><h3>Organize in folders</h3><p>Skills, notes, facts and sources, as Markdown in nested folders.</p></li>
-          <li><h3>Grant by folder</h3><p>Choose per folder who can read, who can edit and who manages access.</p></li>
-          <li><h3>Connect your agents</h3><p>Every agent on the team and any MCP client read the same Brain.</p></li>
-          <li><h3>Keep it safe</h3><p>History on every entry, and backup to your own Git repository.</p></li>
+          <li><h3>Pick a repository</h3><p>Use one you already have, or start a new private one. Any folder layout works.</p></li>
+          <li><h3>Attach it</h3><p>To one project, a Team or the whole organization. GitHub permissions decide who can read it.</p></li>
+          <li><h3>Agents read and search</h3><p>A synced local copy lets agents open files and find the right section fast.</p></li>
+          <li><h3>Improve it in the open</h3><p>Edits are commits and pull requests, with authors, review and history on GitHub.</p></li>
         </ol>
       </div>
     </section>
@@ -299,15 +299,15 @@
           <h2 class="h2">Brain, <span class="dim">answered.</span></h2>
         </div>
         <div class="faq">
-          <details open><summary>What goes in Brain?</summary><p>Skills (how to do a task), notes (what happened or was decided), facts (specific statements) and sources (the original document or a link to it). They are plain Markdown entries in nested folders, like Engineering/Payments/Checkout.</p></details>
-          <details><summary>Who can read and change it?</summary><p>Whoever you give a folder to. Access is set per folder and inherited by the folders inside it—choosing who can view, edit, or manage access. An agent can only touch the folders that the person it runs as can.</p></details>
-          <details><summary>Can I undo a change?</summary><p>Yes. Every entry keeps its history, and each change records who made it and why. Edits use a version check, so two agents can&#x27;t silently overwrite each other.</p></details>
-          <details><summary>Where is it stored, and is it backed up?</summary><p>On your AgentWorks server as Markdown files. You can connect a private Git repository and publish a backup yourself: commit the versions you choose, then push.</p></details>
-          <details><summary>Which agents can use it?</summary><p>Your team&#x27;s agents on AgentWorks, and any MCP client, such as Claude Code, through the same connection. Each project chooses how much Brain it gets: none, read, read and write, or only chosen folders.</p></details>
-          <details><summary>How do I share skills and context for Claude Code across my team?</summary><p>Put the skills and notes in a Brain folder and give the folder to your team. Their AgentWorks agents and any MCP client, such as Claude Code, then use the same entries, so you teach once and every teammate&#x27;s agent inherits it. Each entry keeps its history.</p></details>
-          <details><summary>Does it search by meaning?</summary><p>Not today. Search finds the exact text you type and shows the matching lines. Organizing entries into folders and tags is what makes things easy to find.</p></details>
-          <details><summary>Do agents learn on their own?</summary><p>They write to Brain when a project is set to read and write and the work calls for it, or when you ask. You decide per project. Nothing is saved from a chat unless an agent saves it.</p></details>
-          <details><summary>Can I edit it by hand?</summary><p>Browse, search and read it in the app, and use the Brain chat to manage access and backup. Content is changed by agents and clients, so a person tells an agent what to add or fix.</p></details>
+          <details open><summary>What goes in Brain?</summary><p>The written knowledge your team already keeps: decisions, runbooks, policies, architecture notes and how-tos. Brain reads the Markdown and text files (.md, .mdx and .txt) in the GitHub repositories you attach. Use any folder layout you like.</p></details>
+          <details><summary>Who can read and change it?</summary><p>Whoever GitHub says can. Repository permissions on GitHub are the only access list, and each person&#x27;s own GitHub access is checked. There is no second set of roles to manage in AgentWorks.</p></details>
+          <details><summary>Can I undo a change?</summary><p>Yes. Brain is a normal GitHub repository, so every edit is a commit or pull request with an author, a review and a history you can revert.</p></details>
+          <details><summary>Where is it stored, and is it backed up?</summary><p>In your own GitHub repositories. AgentWorks keeps a local copy in sync so agents can read and search it quickly, on a Mac or on your server.</p></details>
+          <details><summary>Which agents can use it?</summary><p>Your team&#x27;s agents in AgentWorks, and Claude Code and Codex chats connected to it. Attach a repository to one project, to a Team, or to the whole organization, and agents there pick it up. You can also keep a private one for yourself.</p></details>
+          <details><summary>How do I share knowledge for Claude Code across my team?</summary><p>Put the notes in a GitHub repository and attach it to your Team. Every teammate&#x27;s agent, including connected Claude Code chats, then reads the same files, so you explain something once. Reusable skills are shared separately, as skills and plugins.</p></details>
+          <details><summary>Does it search by meaning?</summary><p>No. Search matches words and ranks results by section, so clear headings help. Agents also open and read the files directly, the way they read code.</p></details>
+          <details><summary>Do agents write to it on their own?</summary><p>They ask first. An agent can draft a note or a fix, show you the exact text and the repository, and save it as a commit or pull request once you agree.</p></details>
+          <details><summary>Can I edit it by hand?</summary><p>Yes. Edit on GitHub, in your editor or through a pull request, as you do today. The change reaches your agents on the next sync.</p></details>
         </div>
       </div>
     </section>
@@ -315,7 +315,7 @@
     <section class="cta">
       <div class="wrap">
         <h2>Start with what everyone keeps asking. <span class="dim">Put it in Brain.</span></h2>
-        <p>We set up Brain with your team: pick the first folders, move in the notes people ask about most, and connect your agents.</p>
+        <p>We set up Brain with your team: pick the first repository, add the notes people ask about most, and connect your agents.</p>
         <div class="cta-actions">
           <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="/platform/">How it works</a>
@@ -380,7 +380,7 @@
       </div>
     </div>
   </footer>
-  <script src="/launch.js?v=launch97"></script>
+  <script src="/launch.js?v=launch98"></script>
   <script src="/analytics.js?v=1"></script>
 </body>
 </html>

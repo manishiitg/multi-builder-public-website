@@ -11,7 +11,7 @@ GH_RELEASES='https://github.com/manishiitg/agentworks-releases'
 GH=GH_RELEASES
 INSTALL='/download/'
 # Demo server (demo.agentworkshq.com) was retired on 2026-12-21; keep user-facing CTAs on /download/ and Book a call.
-V='launch97'
+V='launch98'
 
 def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
     url='https://agentworkshq.com'+path
@@ -61,8 +61,8 @@ def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
 # Goals, Flows, LLM Gateway, Crews and Studio are retired and redirect to /platform/.
 PRODUCT=[('/platform/','How it works','Turn local agents into 24/7 AI Teammates in one click, pair live, and govern every tool inside your own VPC.','connect'),
          ('/agentbridge/','AgentBridge','Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network.','bullpen'),
-         ('/brain/','Brain','Company knowledge and skills for every agent.','brain'),
-         ('/vault/','Vault','Secrets, tool access and OS-level sandboxing.','gateway'),
+         ('/brain/','Brain','Your GitHub knowledge, read by every agent.','brain'),
+         ('/vault/','Vault','Secrets, tool access and folder limits.','gateway'),
          ('/agents/','Premade agents','Ready agents for common work to start from.','crew')]
 # The platform pages, for cross-links between them.
 PRODUCT_PAGES=[(h,t,d) for h,t,d,i in PRODUCT]

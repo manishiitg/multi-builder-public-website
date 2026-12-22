@@ -1,7 +1,7 @@
 # Legal pages: /privacy/, /terms/, /refunds/. Plain-language drafts; have them reviewed before taking payments.
 COMPANY='XTECH'
 CONTACT='manish@agentworkshq.com'
-UPDATED='20 December 2026'
+UPDATED='22 December 2026'
 from partials import PAYPAL_SUBSCRIBE
 BILLING_DATA=('payments are processed by PayPal. We receive your name, email and payment status, never your card or bank details.' if PAYPAL_SUBSCRIBE
   else 'payments are handled by our payment provider, which acts as merchant of record. We do not store card numbers.')
@@ -42,7 +42,7 @@ PRIVACY=[
  ('AI providers', '<p>AgentWorks runs AI agents on your own AI plan (for example Anthropic, OpenAI, Google or Cursor). Prompts and content your agents send to those providers are handled under your agreement with them and their policies.</p>'),
  ('Other service providers', '<p>We use a small number of providers to run the service, such as cloud hosting, website analytics (PostHog), email delivery, payment processing and the connectors you choose to enable (for example Slack, WhatsApp or Gmail). They process data only as needed to provide their part of the service.</p>'),
  ('Retention and deletion', '<p>We keep account and workspace data for as long as your account is active. After you cancel, you can export your data, and we delete it within 30 days unless the law requires us to keep it longer. Call notes are kept for as long as they are useful for our relationship with you.</p>'),
- ('Security', '<p>Secrets are encrypted and injected only at run time, agents run inside an operating-system sandbox (Linux Landlock limits agents to granted folders; macOS sandbox-exec protects AgentWorks&rsquo; own data folders and blocks app scripting while leaving the rest of your home folder reachable), and every run is logged. No system is perfectly secure, and we will tell you promptly if a breach affects your data.</p>'),
+ ('Security', '<p>Secrets are encrypted and injected only at run time, on servers the operating system limits agents to the folders they are granted, and runs are logged. On your own Mac, coding CLIs run with your own access, as they do in Terminal. No system is perfectly secure, and we will tell you promptly if a breach affects your data.</p>'),
  ('Your rights', f'<p>You can ask us to access, correct, export or delete your personal data, or object to how we use it, by writing to <a href="mailto:{CONTACT}">{CONTACT}</a>. We respond within 30 days. You may also complain to your local data protection authority. For India, this includes your rights under the Digital Personal Data Protection Act, 2023.</p>'),
  ('Changes', '<p>If we change this policy in a way that matters, we will update the date above and, for customers, tell you by email before the change takes effect.</p>'),
 ]
@@ -53,7 +53,7 @@ TERMS=[
  ('The service', '<p>AgentWorks lets your team&rsquo;s AI agents work together, hand work to each other and to people, and run routine jobs, using your connected tools and your own AI plan. We onboard customers by hand and may change or improve features over time. We will not remove a core feature you are paying for without reasonable notice.</p>'),
  ('Your account', '<p>You are responsible for the accounts you create, for keeping credentials safe, and for what happens under your workspace. Tell us promptly if you suspect unauthorized access.</p>'),
  ('Your AI plan and connected tools', '<p>Agents run on AI subscriptions and API keys you provide, and act through tools you connect (such as Slack, WhatsApp, Gmail, MCP servers or websites). Those providers bill you directly and their terms apply to your use of them. You are responsible for having the right to connect them and to let agents act in them.</p>'),
- ('Agent actions and approvals', '<p>AI agents can make mistakes. You choose how much each agent or workflow may do on its own, and outward actions such as sending messages ask for your approval by default. You are responsible for reviewing outputs and for actions you approve or allow agents to take automatically.</p>'),
+ ('Agent actions and approvals', '<p>AI agents can make mistakes. You choose how much each agent or workflow may do on its own and which steps wait for your approval. You are responsible for reviewing outputs and for actions you approve or allow agents to take automatically.</p>'),
  ('Acceptable use', '<p>You must not use the service to break the law, infringe others\' rights, send spam, access systems without authorization, run security tests against targets you are not authorized to test, or harm the service or other customers. We may suspend a workspace that puts the service or others at risk, and will tell you why.</p>'),
  ('Your data', '<p>You own the data in your workspace. You give us permission to process it only to provide and support the service for you. Our <a href="/privacy/">Privacy Policy</a> explains how we handle it. You can export your data at any time while your account is active.</p>'),
  ('Fees and billing', '<p>Fees, if any, are set in your agreement with us. Prices can change with at least 30 days\' notice before your next billing period, unless your agreement says otherwise. Refunds are covered by our <a href="/refunds/">Refund Policy</a>.</p>'),

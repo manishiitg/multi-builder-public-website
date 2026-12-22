@@ -1,47 +1,36 @@
----
-video: crew-slack
----
+# Talk to your agents in Slack
 
-# Talk to your crew in Slack
+**What you'll do:** connect Slack once, have an agent watch a channel, and choose whether it drafts replies for you or answers by itself.
 
-**What you'll do:** mention your crew in a channel, get the answer in a thread, and approve work without leaving Slack.
-
-Your crew lives in Slack like a teammate. It only responds when mentioned, it keeps each job in its own thread, and anything that needs your decision shows up in the thread as an approval.
-
-![A Slack thread where a crew member reports progress and asks for approval](/assets/docs/guides/slack-thread.webp)
+You set this up by asking. The agent that knows the work follows the channel you name and answers there as you, so teammates get help without leaving Slack.
 
 ## Steps
 
-1. **Connect Slack once.** Open the workflow's Integrations → Slack tab and set up its bot — paste the two tokens from your Slack app — or use the shared bot. (On a custom deployment we do this with you on the call.) Then invite the bot to any channel, or message it directly.
-2. **Mention the crew to start a job.** In the channel, write something like "@Ava chase the Acme invoice and report back." The @mention matters — the crew ignores ordinary channel chatter and only answers mentions.
-3. **Follow the thread.** The crew replies in a thread under your message with progress, evidence, and questions. Each job stays in its own thread, so a busy channel never mixes two jobs together.
-4. **Approve from the thread.** When the crew needs a decision — a plan to approve, an email to send, a change to make — it asks in the thread. Reply `approve` to let it continue, or describe what to do differently.
-5. **Follow up with another mention.** To steer a running job, @mention the crew again inside the thread. It remembers the thread history, so "use the shorter template this time" just works.
-
-![The workflow's Slack setup in the app: its own bot or the shared bot, with token fields](/assets/docs/guides/slack-setup.webp)
+1. **Connect Slack.** In your project, open the Slack panel and choose **Use Slack as me**, then sign in with Slack. If your company hasn't connected Slack yet, an administrator does it once in Organization → Sign-in apps.
+2. **Ask the agent to watch a channel.** In its chat, write something like "Watch #support and answer questions about orders." You can also give it a direct message or a single thread.
+3. **Say how it should reply.** "Draft replies for me to approve" keeps every answer in your chat until you send it. "Reply by itself" posts the answers as you. Start with drafts, then switch when you trust it.
+4. **Narrow it down.** Tell it what to skip or pick up: "only when I'm mentioned", "ignore bot messages", "only questions about refunds".
+5. **Change or stop it any time.** Ask "what are you watching in Slack?" and tell it to pause, change or stop.
 
 ## What happens next
 
-Routine jobs stop needing you. The agents run them on schedule, post short status updates to the channel, and only thread you when something needs approval or goes off track. You can raise an agent's limits when you trust it.
+New messages reach the agent within about a minute. When the company's @AgentWorks app has been added to the channel, they arrive right away. The agent reads the thread, does the work, and either posts the reply or shows you the draft.
 
 ## FAQs
 
-**Does the crew read the whole channel?**
-No. It responds to @mentions and reads the thread it is working in, within strict limits. It never acts on conversations it wasn't invited into.
+**Who does the reply come from?**
+You. The agent replies with your Slack account, so use drafts first if you want to read each answer before it goes out.
+
+**Does it read all of Slack?**
+It watches only the channels, messages and threads you name. It can also look things up in Slack for you when you ask, using what your own account can see.
+
+**Can I message @AgentWorks directly?**
+Yes, once an administrator has installed the company app. Send it a direct message. In channels it stays quiet, and the agent watching the channel answers.
 
 **Can it message me first?**
-Yes. Scheduled updates, finished jobs, and approvals come to you — in the channel thread for the job, or by DM if you set that up. You never have to go looking for status.
+Yes. Ask it to message you when a job finishes or when something needs you. Questions that need your decision also appear as Needs-you cards in the app and on your phone.
 
-**What can it do from Slack?**
-Anything you allow: research, drafts, file updates, tool actions, and sending messages — each gated by your approval settings. Outward-facing actions always ask first at the default level.
-
-**Two of us share a channel. Whose job is it?**
-Whoever mentioned the crew. Each thread is one job with its own history, so teammates can run separate jobs in the same channel without interference.
-
-**What words approve or reject?**
-`approve`, `yes`, `go`, `lgtm` and friends approve; `reject`, `no`, `stop`, `cancel` and friends reject. Anything else you write is feedback the crew works with — "use the shorter template" just steers it.
-
-**Can different channels have different setups?**
-Yes. Each channel gets its own route to the workflow, with its own setup and permissions. Invite the bot per channel and configure what it may do there; reads stay scoped to the channel's route.
+**Can different channels have different agents?**
+Yes. Ask each agent to watch the channels it should handle.
 
 *Need help? [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu) and we'll connect Slack with you.*

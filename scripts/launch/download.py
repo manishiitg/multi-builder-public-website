@@ -16,7 +16,7 @@ download_body=f'''  <main id="main">
       <div class="wrap">
         <p class="kicker">Download &amp; Self-Host &middot; macOS &amp; Linux</p>
         <h1>Get AgentWorks. <span class="dim">On your Mac or Linux server.</span></h1>
-        <p class="lede">Evaluate locally on macOS or stand up a private company Linux server inside your own VPC in one command. OS-sandboxed, with no analytics or tracking in the app.</p>
+        <p class="lede">Evaluate locally on macOS or stand up a private company Linux server inside your own VPC in one command, with no analytics or tracking in the app.</p>
       </div>
     </section>
 
@@ -49,8 +49,8 @@ download_body=f'''  <main id="main">
           <h2>Run it yourself, <span class="dim">or set up your first team with us.</span></h2>
         </div>
         <ul class="control">
-          <li class="reveal"><h3>Self-hosted VPC architecture</h3><p>Deploy inside your own AWS, GCP, Hetzner, or on-prem Linux infrastructure with Vault secret isolation and OS-level sandboxing.</p><p><a href="/vault/">Read security architecture</a></p></li>
-          <li class="reveal"><h3>Done-with-you team setup</h3><p>In four weeks we deploy AgentWorks on your servers, connect your tools in Team kit and Vault, and build your first team&rsquo;s agents with your people.</p><p><a href="/pricing/">See how we work</a></p></li>
+          <li class="reveal"><h3>Self-hosted VPC architecture</h3><p>Deploy inside your own AWS, GCP, Hetzner, or on-prem Linux infrastructure with Vault for secrets and agents limited to their granted folders.</p><p><a href="/vault/">Read security architecture</a></p></li>
+          <li class="reveal"><h3>Done-with-you team setup</h3><p>In four weeks we deploy AgentWorks on your servers, connect your tools and Vault, and build your first team&rsquo;s agents with your people.</p><p><a href="/pricing/">See how we work</a></p></li>
         </ul>
       </div>
     </section>
@@ -80,4 +80,4 @@ download_body=f'''  <main id="main">
   </main>
 '''
 DL_LD={"@type":"WebPage","name":"Download and Self-host AgentWorks","url":"https://agentworkshq.com/download/","isPartOf":{"@id":"https://agentworkshq.com/#website"}}
-pages['download/index.html']=head('Download & Self-Host AgentWorks - Mac App & Linux VPC Server','Install AgentWorks on macOS (Apple Silicon & Intel) or self-host on any Ubuntu/Debian Linux server inside your own VPC. OS-sandboxed, no analytics or tracking in the app.','/download/',extra_ld=ld(DL_LD,BC('Download','/download/'),faq_ld(FAQ_DOWNLOAD)))+header()+download_body+footer()
+pages['download/index.html']=head('Download & Self-Host AgentWorks - Mac App & Linux VPC Server','Install AgentWorks on macOS (Apple Silicon & Intel) or self-host on any Ubuntu/Debian Linux server inside your own VPC, with no analytics or tracking in the app.','/download/',extra_ld=ld(DL_LD,BC('Download','/download/'),faq_ld(FAQ_DOWNLOAD)))+header()+download_body+footer()

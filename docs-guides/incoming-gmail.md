@@ -1,38 +1,34 @@
-# Give your project an email address
+# Let an agent watch your Gmail
 
-**What you'll do:** give a Crew, workflow, or Code its own email address, so emailing it starts (or continues) a chat there.
+**What you'll do:** have an online agent notice the emails that matter, bring them to your chat, and draft the replies.
 
-Each project gets a stable address such as `you+agent-<id>@yourdomain.com`. It lands in your existing mailbox — no new account or mail server. Every email conversation becomes its own chat under that project; replying in the same email thread continues the same chat.
+You tell the agent what to look for in plain words. It checks new mail, ignores the rest, and starts work only when something matches.
+
+## Before you start
+
+- The agent needs to be **online** (use **Run online** if it lives on your Mac).
+- Gmail is connected with read access. See [Connect Gmail and control what it sends](gmail.md).
 
 ## Steps
 
-1. **Ask the Builder to set it up.** In the project's chat, ask for an incoming email address. The Email panes only show status — the Builder does the configuration.
-2. **Connect your mailbox if asked.** Incoming mail needs Gmail read access on a connected account. You complete Google's consent yourself; the Builder never sees your login.
-3. **Email the address once it reads Ready.** Send from your own email address — only the project owner's mail is accepted. Verify one chat appears under the project.
-4. **Reply to continue.** Answer in the same email thread and the same chat continues. A separate email conversation starts a separate chat.
-
-To pause, ask the Builder to disable the address. Mail sent while disabled never triggers work later, and re-enabling starts fresh.
-
-## What gets processed
-
-| Accepted | Ignored |
-|---|---|
-| Mail from your own address | Mail from anyone else |
-| Authenticated mail (sender domain verified) | Auto-replies, mailing lists, spam, trash |
-| New mail arriving after setup | Anything older than the current window |
-
-An address never shares your private chats, files, logins, tools, or budget. If replies are on, the response goes back to you — only ever to you, never to CC.
+1. **Ask for the watch.** In the agent's chat: "Watch my Gmail for supplier invoices and tell me when one arrives."
+2. **Say what matters.** Name the senders, subjects or labels to pick up, and anything to skip, such as newsletters.
+3. **Say what to do.** For example: "Summarize it, check it against the purchase order, and draft a reply."
+4. **Try it.** Send yourself a matching email. It appears in the chat, with the summary and the draft.
+5. **Change or stop it any time.** Ask "what are you watching?" and tell it to change, pause or stop.
 
 ## FAQs
 
-**What can I attach?**
-Files up to 20 MiB total per email (20 files max). They land in the project's uploads folder and are named in the chat. Email bodies over 256 KiB are skipped.
+**Does it go through my old mail?**
+No. It starts with mail that arrives after you set it up.
 
-**Something didn't trigger — where do I look?**
-Open Recent email activity on the project. Every delivery shows its state and reason: received, running, completed, rejected, failed, or uncertain.
+**What reaches the chat?**
+Only what the agent picks out of a matching email. Mail that doesn't match never reaches the chat.
 
-**What does "uncertain" mean?**
-The run was interrupted — for example a restart mid-send. Look at the saved chat and your Sent folder before resending: replaying a half-run email can repeat real side effects. Failed sends are never retried automatically.
+**Will it reply by itself?**
+It drafts replies for you to send. Sending from Gmail is off until you turn it on.
 
-**Can I filter which emails get processed?**
-Yes — ask the Builder. Filters only ever narrow what gets processed: a sender allowlist (exact addresses or whole `@domains`), subject or body keywords (every phrase must match, or match-any-of lists), attachments required or excluded, new threads only, and an opt-in for automated notifications from your allowed senders. Filtered-out mail stays visible in Recent email activity with its reason, and clearing filters never replays skipped mail.
+**Can one agent watch Gmail and Slack?**
+Yes. Ask for both in the same chat.
+
+*Need help? [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu) and we'll set it up with you.*

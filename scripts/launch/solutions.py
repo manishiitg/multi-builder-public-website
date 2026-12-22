@@ -79,9 +79,9 @@ def _sol_page(u):
         </div>
         <ol class="loop reveal">
           <li><h3>Build with company rules</h3><p>Anyone on the team builds tools, pages or workflows with their agent&mdash;following shared company rules (<code>TEAM_INSTRUCTIONS.md</code>), skills and Vault-protected tools automatically, without handling raw cloud or CI keys.</p></li>
-          <li><h3>Check &amp; ship in one click</h3><p>1-click Team Commands let non-dev teammates run policy checks, previews or safe deploys without learning git, YAML or Jenkins.</p></li>
-          <li><h3>Real pipelines, human approvals</h3><p>An always-on review &amp; deploy agent runs through your company&rsquo;s real tools (GitHub Actions, Jenkins, Vercel, AWS or your CRM) and sends <strong>Needs-you</strong> approval cards to leads before anything goes live.</p></li>
-          <li><h3>Keep it running &amp; visible</h3><p>Routine jobs run 24/7 on your servers while Catch me up and Ask the team show everyone where work stands without status pings.</p></li>
+          <li><h3>Check &amp; ship without git</h3><p>Shared commands let non-dev teammates run policy checks, previews or safe deploys without learning git, YAML or Jenkins.</p></li>
+          <li><h3>Real pipelines, human approvals</h3><p>An always-on review &amp; deploy agent runs through your company&rsquo;s real tools (GitHub Actions, Jenkins, Vercel, AWS or your CRM) and sends <strong>Needs-you</strong> approval cards to leads at the steps you choose.</p></li>
+          <li><h3>Keep it running &amp; visible</h3><p>Routine jobs run 24/7 on your servers and anyone can ask an agent where work stands instead of pinging a person.</p></li>
         </ol>
       </div>
     </section>

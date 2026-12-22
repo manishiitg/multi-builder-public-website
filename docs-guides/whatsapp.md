@@ -1,44 +1,33 @@
----
-video: crew-whatsapp
----
+# Talk to your agents on WhatsApp
 
-# Talk to your crew on WhatsApp
+**What you'll do:** link WhatsApp once with a QR code, then message your agents from your phone.
 
-**What you'll do:** pair WhatsApp once with a QR code, then message your crew like a colleague and approve work from your phone.
-
-WhatsApp reaches the same agents as everywhere else — they know your work, your rules, and your approvals. Pairing connects one phone per workspace user, and stays connected until you remove it.
+WhatsApp works with the Mac app: your Mac holds the link, so keep it on and online. The agents are the same ones you use in the app, with the same files, tools and rules.
 
 ![WhatsApp pairing in the app: scan the QR code to link a device (code blurred here)](/assets/docs/guides/whatsapp-pair.webp)
 
 ## Steps
 
-1. **Pair once.** Open the workflow's Integrations → WhatsApp tab and choose Open. A QR code appears — scan it with the WhatsApp app on your phone, the same way you pair WhatsApp Web. If pairing ever lapses, refresh and scan a fresh code.
-2. **Ask for status.** Message the crew number in plain words: "Where are we on the Acme invoice?" or "What did you finish today?" You get a short answer with the evidence behind it.
-3. **Approve from chat.** When the crew needs a decision, it messages you with the question and the context. Reply `approve` to let it continue, or describe what to do differently — your reply goes straight back into the job.
-4. **Hand a job back when you want it.** Ask the crew to pause and summarize — "pause this and give me a handover summary" — and it stops, writes up where things stand, and waits. Nothing continues without you.
-
-## What happens next
-
-WhatsApp becomes your pocket view of the team's work: progress notes arrive as jobs complete, and approvals wait for a one-word reply. For longer work — reviewing a plan, reading a full report — the message points you to the app, where everything is laid out.
+1. **Link your phone.** In the Mac app, ask your agent to connect WhatsApp. A QR code appears. On your phone open WhatsApp → Linked Devices → Link a device, and scan it.
+2. **Choose an agent.** In WhatsApp, open the chat with yourself and send `@list`. Pick one of the agents you see.
+3. **Chat normally.** Ask "Where are we on the Acme invoice?" or "What did you finish today?" and the answer comes back in the same chat.
+4. **Answer its questions.** When the agent needs a decision, reply in plain words: tell it to go ahead, or what to do differently.
 
 ## FAQs
 
 **Which number do I message?**
-The number you paired during setup. It belongs to your workspace, so everyone you add to the workspace reaches the same crew through it.
+Your own. You talk to your agents in the "message yourself" chat of the phone you linked.
 
-**Does it read my personal chats?**
-No. It only sees the conversation with the paired number — your other chats are never visible to it.
+**Can my teammates use my link?**
+No. Each person links their own phone to their own app.
 
-**Can it send messages on my behalf?**
-Only with your approval at the default level. Outward-facing sends always ask first; you can raise that limit per agent when you trust it.
+**What happens when my Mac is off?**
+WhatsApp messages wait until it is back. For work that runs around the clock, put the agent online and reach it from the web or Slack.
 
-**What if I lose my phone?**
-Remove the session in Integrations → WhatsApp. The agents keep your work and history; pair the new phone with a fresh QR code and carry on.
+**How do I switch to another agent?**
+Send `@list` again and choose a different one.
 
-**How do I end a chat and start fresh?**
-WhatsApp has no threads, so say it in words: `done`, `new session`, or `stop` ends the current chat. Anything after that starts clean.
+**How do I disconnect?**
+Ask your agent to disconnect WhatsApp, or remove the device in WhatsApp → Linked Devices. This unlinks your phone from all your projects.
 
-**What words approve or reject?**
-`approve`, `yes`, `go`, `lgtm` and friends approve; `reject`, `no`, `stop`, `cancel` and friends reject. Anything else you write is feedback the crew works with.
-
-*Need help? [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu) and we'll pair WhatsApp with you.*
+*Need help? [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu) and we'll link WhatsApp with you.*

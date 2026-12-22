@@ -420,13 +420,28 @@ function assertDeployPayload() {
   }
 
   const llmsFull = readDist('llms-full.txt');
-  for (const phrase of ['Complete Product and Documentation Context', 'Talk to your crew in Slack', 'agentworks-releases/releases/latest']) {
+  // Claims that stopped being true (owner, 2026-12-22): none may come back on any public page.
+  const outdatedClaims = [/sandbox-exec/i, /never (?:use|run on|personal) (?:personal )?(?:Gmail|logins)/i, /zero personal logins/i, /Agent Process Monitor/i, /Ask the team\b/i, /Chat together/i, /Team kit/i, /Team Commands/i, /held for admin review/i, /\/organize/i];
+  const publicText = [];
+  const collectText = dir => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) collectText(full);
+      else if (/\.(html|md|txt)$/.test(entry.name)) publicText.push(full);
+    }
+  };
+  collectText(dist);
+  for (const file of publicText) {
+    const text = fs.readFileSync(file, 'utf8');
+    for (const claim of outdatedClaims) if (claim.test(text)) fail(`${path.relative(dist, file)} repeats an outdated claim: ${claim}`);
+  }
+  for (const phrase of ['Complete Product and Documentation Context', 'Talk to your agents in Slack', 'agentworks-releases/releases/latest']) {
     if (!llmsFull.includes(phrase)) fail(`llms-full.txt missing ${phrase}`);
   }
   if (privateRepoRe.test(llmsFull)) fail('llms-full.txt links private manishiitg/agentworks repo');
 
   const sitemap = readDist('sitemap.xml');
-  for (const route of ['/', '/platform/', '/brain/', '/pricing/', '/agents/', '/solutions/shopify/', '/docs/', '/docs/guides/slack/']) {
+  for (const route of ['/', '/platform/', '/ai-teammates/', '/brain/', '/pricing/', '/agents/', '/solutions/shopify/', '/docs/', '/docs/guides/slack/']) {
     if (!sitemap.includes(`<loc>${siteOrigin}${route}</loc>`)) fail(`sitemap missing ${route}`);
   }
   for (const route of ['/docs/guides/', '/docs/developers/', '/docs/overview/', '/docs/core/', '/docs/core/browser/', '/docs/workflow/', '/docs/multiagent/', '/docs/getting-started/', '/docs/getting-started/first-workflow/', '/docs/workflow/auto_improvement_framework/', '/docs/relay/', '/docs/security/']) {
@@ -667,8 +682,8 @@ async function assertRenderedPages() {
     }
     const docsArticleRoutes = [
       { route: '/docs/guides/connect-agentbridge/', h1: 'Connect your AI app to AgentWorks', name: 'guide connect-agentbridge' },
-      { route: '/docs/guides/slack/', h1: 'Talk to your crew in Slack', name: 'guide slack' },
-      { route: '/docs/guides/whatsapp/', h1: 'Talk to your crew on WhatsApp', name: 'guide whatsapp' }
+      { route: '/docs/guides/slack/', h1: 'Talk to your agents in Slack', name: 'guide slack' },
+      { route: '/docs/guides/whatsapp/', h1: 'Talk to your agents on WhatsApp', name: 'guide whatsapp' }
     ];
     for (const viewport of docsReaderViewports) {
       for (const article of docsArticleRoutes) {

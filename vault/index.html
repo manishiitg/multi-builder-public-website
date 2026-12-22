@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AgentWorks Vault & Sandbox - Control Every Tool, Secret and Folder</title>
-  <meta name="description" content="4-scope Vault secrets (Personal, Team, Project, Company), MCP access rules, $SECRET browser typing, OS-level sandboxing, and no analytics or tracking in the app.">
+  <title>AgentWorks Vault & Security - Control Every Tool, Secret and Folder</title>
+  <meta name="description" content="4-scope Vault secrets (Personal, Team, Project, Company), MCP access rules, $SECRET browser typing, folder limits for agents on your Linux server, and no analytics or tracking in the app.">
   <meta name="theme-color" content="#f4f1ea">
   <meta name="color-scheme" content="light">
   <meta name="application-name" content="AgentWorks">
-  <meta property="og:title" content="AgentWorks Vault & Sandbox - Control Every Tool, Secret and Folder">
-  <meta property="og:description" content="4-scope Vault secrets (Personal, Team, Project, Company), MCP access rules, $SECRET browser typing, OS-level sandboxing, and no analytics or tracking in the app.">
+  <meta property="og:title" content="AgentWorks Vault & Security - Control Every Tool, Secret and Folder">
+  <meta property="og:description" content="4-scope Vault secrets (Personal, Team, Project, Company), MCP access rules, $SECRET browser typing, folder limits for agents on your Linux server, and no analytics or tracking in the app.">
   <meta property="og:url" content="https://agentworkshq.com/vault/">
   <meta property="og:site_name" content="AgentWorks">
   <meta property="og:type" content="website">
@@ -18,8 +18,8 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AgentWorks Vault & Sandbox - Control Every Tool, Secret and Folder">
-  <meta name="twitter:description" content="4-scope Vault secrets (Personal, Team, Project, Company), MCP access rules, $SECRET browser typing, OS-level sandboxing, and no analytics or tracking in the app.">
+  <meta name="twitter:title" content="AgentWorks Vault & Security - Control Every Tool, Secret and Folder">
+  <meta name="twitter:description" content="4-scope Vault secrets (Personal, Team, Project, Company), MCP access rules, $SECRET browser typing, folder limits for agents on your Linux server, and no analytics or tracking in the app.">
   <meta name="twitter:image" content="https://agentworkshq.com/assets/og/agentworks-product-og.jpg">
   <meta name="twitter:creator" content="@manish_iitg">
   <link rel="canonical" href="https://agentworkshq.com/vault/">
@@ -32,14 +32,14 @@
   <link rel="manifest" href="/site.webmanifest">
   <link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=workforce1">
-  <link rel="stylesheet" href="/launch.css?v=launch97">
+  <link rel="stylesheet" href="/launch.css?v=launch98">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
-      "name": "AgentWorks Vault & Sandbox",
+      "name": "AgentWorks Vault & Security",
       "url": "https://agentworkshq.com/vault/",
       "isPartOf": {
         "@id": "https://agentworkshq.com/#website"
@@ -76,7 +76,7 @@
           "name": "Is Vault included in self-hosted enterprise deployments?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. 4-scope Vault, OS-level sandboxing, and company guardrails are built into AgentWorks—whether your team self-hosts inside your VPC or rolls out with us."
+            "text": "Yes. 4-scope Vault, folder limits for agents on your Linux server, and company rules are built into AgentWorks—whether your team self-hosts inside your VPC or rolls out with us."
           }
         },
         {
@@ -105,10 +105,10 @@
         },
         {
           "@type": "Question",
-          "name": "Does the AgentWorks app send telemetry or login files home?",
+          "name": "Does the AgentWorks app send usage data or login files home?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. There are zero tracking or crash-reporting SDKs in the app, nothing is sent to agentworkshq.com, and login files stay on your machine unless you explicitly move them to your own server."
+            "text": "No. There is no tracking or crash-reporting in the app, nothing is sent to agentworkshq.com, and login files stay on your machine unless you explicitly move them to your own server."
           }
         }
       ]
@@ -129,7 +129,7 @@
         </div>
         <div class="nav-drop is-current" data-drop>
           <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="platform-menu" data-drop-btn>Platform <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
-          <div class="nav-panel" id="platform-menu"><a class="pm-all" href="/platform/">How it works <span aria-hidden="true">→</span></a><div class="pm-cols"><div class="pm-col"><a class="pm-item" href="/agentbridge/" title="Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M11.5 19a4.5 4.5 0 0 1 9 0"/></svg></span><span><b>AgentBridge</b><small>Connect every coding & online agent</small></span></a><a class="pm-item" href="/brain/" title="Company knowledge and skills for every agent."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span><span><b>Brain</b><small>Shared knowledge for every agent</small></span></a><a class="pm-item" href="/vault/" title="Secrets, tool access and OS-level sandboxing."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4M16 12h4M12 4v4M12 16v4"/><rect x="8" y="8" width="8" height="8" rx="2"/></svg></span><span><b>Vault</b><small>Secrets, MCP rules & isolation</small></span></a><a class="pm-item" href="/agents/" title="Ready agents for common work to start from."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Premade agents</b><small>Ready agents to start from</small></span></a></div></div></div>
+          <div class="nav-panel" id="platform-menu"><a class="pm-all" href="/platform/">How it works <span aria-hidden="true">→</span></a><div class="pm-cols"><div class="pm-col"><a class="pm-item" href="/agentbridge/" title="Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M11.5 19a4.5 4.5 0 0 1 9 0"/></svg></span><span><b>AgentBridge</b><small>Connect every coding & online agent</small></span></a><a class="pm-item" href="/brain/" title="Your GitHub knowledge, read by every agent."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span><span><b>Brain</b><small>Shared knowledge for every agent</small></span></a><a class="pm-item" href="/vault/" title="Secrets, tool access and folder limits."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4M16 12h4M12 4v4M12 16v4"/><rect x="8" y="8" width="8" height="8" rx="2"/></svg></span><span><b>Vault</b><small>Secrets, MCP rules & isolation</small></span></a><a class="pm-item" href="/agents/" title="Ready agents for common work to start from."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Premade agents</b><small>Ready agents to start from</small></span></a></div></div></div>
         </div>
         <a href="/ai-teammates/">Why AI Teammates</a>
         <a href="/pricing/">How we work</a>
@@ -169,7 +169,7 @@
       <div class="wrap">
         <p class="kicker">Vault &amp; Security &middot; Tool access, secrets &amp; isolation</p>
         <h1>Control every tool, secret and folder <span class="dim">your team&rsquo;s agents touch.</span></h1>
-        <p class="lede">When everyone&rsquo;s agents work on one company network, security has to be built in from day one. Vault governs MCP tools and 4-scope secrets (Personal, Team, Project, Company), OS-level sandboxing enforces granted-folder limits on Linux servers and protects AgentWorks data and app scripting on macOS, and there is no analytics or tracking in the app.</p>
+        <p class="lede">When everyone&rsquo;s agents work on one company network, security has to be built in from day one. Vault governs MCP tools and 4-scope secrets (Personal, Team, Project, Company), your Linux server limits each agent to the folders it is granted, and there is no analytics or tracking in the app.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu" target="_blank" rel="noreferrer">Book a call</a>
           <a class="btn btn-ghost" href="/download/">Download &amp; self-host</a>
@@ -204,10 +204,10 @@
             <p class="uc-out">Refused and recorded</p>
           </li>
           <li class="ucx reveal">
-            <h3>Rule on inputs</h3>
+            <h3>Shared agent, hidden key</h3>
             <p class="uc-route"><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></span>ChatGPT</span></p>
-            <ol class="uc-steps"><li class="uc-st det">jira · create_ticket, project FIN</li><li class="uc-st cond">Rule: project must be SUP</li><li class="uc-st no">Input not allowed</li></ol>
-            <p class="uc-out">Refused, with the reason</p>
+            <ol class="uc-steps"><li class="uc-st det">Asks a shared AI Teammate for a sales report</li><li class="uc-st ok">It uses the CRM key its owner connected</li></ol>
+            <p class="uc-out">Report returned; the key is never shown</p>
           </li>
           <li class="ucx reveal">
             <h3>Browser secret typing</h3>
@@ -216,10 +216,10 @@
             <p class="uc-out">Signed in; raw password never in prompts or logs</p>
           </li>
           <li class="ucx reveal">
-            <h3>New tool appears</h3>
+            <h3>A tool changes</h3>
             <p class="uc-route"><span class="uc-who"><span class="net-ic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>Server update</span></p>
-            <ol class="uc-steps"><li class="uc-st det">Server adds delete_repo</li><li class="uc-st cond">Held for admin review</li></ol>
-            <p class="uc-out">Nobody can call it until approved</p>
+            <ol class="uc-steps"><li class="uc-st det">github · create_issue gets a new field</li><li class="uc-st ok">New version saved</li></ol>
+            <p class="uc-out">The change is on record for admins</p>
           </li>
           <li class="ucx reveal">
             <h3>Isolated personal vault</h3>
@@ -234,9 +234,9 @@
       <div class="wrap">
         <div class="section-head reveal">
           <p class="kicker">How it works</p>
-          <h2>Connect once. <span class="dim">Sandbox and check every call.</span></h2>
+          <h2>Connect once. <span class="dim">Check and log every call.</span></h2>
         </div>
-        <ol class="loop reveal"><li><h3>Connect or import MCPs once</h3><p>Connect remote MCP servers as an admin, or import existing MCP servers from Claude Code, Codex, Cursor, Antigravity and Claude Desktop with one click on your Mac. Connecting gives nobody access yet.</p></li><li><h3>Scope keys cleanly</h3><p>Keys live in four clear places: Personal (only you), Team, Project, or Company. Server admins manage company keys only; personal, Team and project vaults stay isolated.</p></li><li><h3>Inject at run time—even in the browser</h3><p>Selected keys are injected at run time as SECRET_&lt;NAME&gt; environment variables in shells and scripts—never into prompts, project files, or AgentWorks logs—and the browser tool substitutes $SECRET_NAME on the server so portal passwords stay out of prompts and tool arguments.</p></li><li><h3>Sandbox &amp; record every call</h3><p>On Linux servers, Landlock limits each agent to its granted folders; on macOS, sandbox-exec protects AgentWorks data folders and blocks app scripting while leaving the rest of your home folder reachable. Every tool call is checked and logged.</p></li></ol>
+        <ol class="loop reveal"><li><h3>Connect or import MCPs once</h3><p>Connect remote MCP servers as an admin, or import existing MCP servers from Claude Code, Codex, Cursor, Antigravity and Claude Desktop with one click on your Mac. Connecting gives nobody access yet.</p></li><li><h3>Scope keys cleanly</h3><p>Keys live in four clear places: Personal (only you), Team, Project, or Company. Server admins manage company keys only; personal, Team and project vaults stay isolated.</p></li><li><h3>Inject at run time—even in the browser</h3><p>Selected keys are injected at run time as SECRET_&lt;NAME&gt; environment variables in shells and scripts—never into prompts, project files, or AgentWorks logs—and the browser tool substitutes $SECRET_NAME on the server so portal passwords stay out of prompts and tool arguments.</p></li><li><h3>Limit folders &amp; record every call</h3><p>On your Linux server, Landlock limits each agent to its granted folders. On a person&#x27;s own Mac, coding CLIs run with that person&#x27;s own access, as they do in Terminal. Calls through Vault are checked and logged.</p></li></ol>
       </div>
     </section>
 
@@ -247,7 +247,7 @@
           <h2>Built for your security review. <span class="dim">From day one.</span></h2>
           <p class="lede">Book an architecture call to review Vault, MCP access rules, and VPC deployment with your security team.</p>
         </div>
-        <ul class="pb-list reveal"><li>One connection for Claude, ChatGPT, Cursor, Antigravity and your team&#x27;s agents</li><li>4 secret scopes: Personal, Team, Project and Company</li><li>Tier 1 isolation: server admins manage company keys only; personal/Team vaults stay private</li><li>1-click import of existing MCP servers on Mac</li><li>Off-by-default tool access per group, server or single tool with input rules</li><li>New or changed tools held for admin review</li><li>$SECRET_NAME browser typing without exposing raw passwords in prompts or logs</li><li>OS-level sandboxing (Linux Landlock limits agents to granted folders; macOS sandbox-exec protects AgentWorks data and blocks app scripting) and no analytics or tracking in the app</li><li>A record of every tool call, with the person and the agent</li></ul>
+        <ul class="pb-list reveal"><li>One connection for Claude, ChatGPT, Cursor, Antigravity and your team&#x27;s agents</li><li>4 secret scopes: Personal, Team, Project and Company</li><li>Tier 1 isolation: server admins manage company keys only; personal/Team vaults stay private</li><li>1-click import of existing MCP servers on Mac</li><li>Off-by-default tool access: admins decide which teams can use which tools</li><li>Tool changes versioned and logged</li><li>$SECRET_NAME browser typing without exposing raw passwords in prompts or logs</li><li>Agents limited to their granted folders on your Linux server (Landlock)</li><li>No analytics or tracking in the app</li><li>A record of every tool call, with the person and the agent</li></ul>
       </div>
     </section>
 
@@ -258,11 +258,11 @@
           <h2 class="h2">Questions, <span class="dim">answered.</span></h2>
         </div>
         <div class="faq">
-          <details open><summary>Is Vault included in self-hosted enterprise deployments?</summary><p>Yes. 4-scope Vault, OS-level sandboxing, and company guardrails are built into AgentWorks—whether your team self-hosts inside your VPC or rolls out with us.</p></details>
+          <details open><summary>Is Vault included in self-hosted enterprise deployments?</summary><p>Yes. 4-scope Vault, folder limits for agents on your Linux server, and company rules are built into AgentWorks—whether your team self-hosts inside your VPC or rolls out with us.</p></details>
           <details><summary>Can server admins view or delete my personal or Team keys?</summary><p>No. Server admins manage company keys only. Personal, Team and project vault secrets stay isolated to their owners and admitted members.</p></details>
           <details><summary>How do agents log into websites without seeing passwords?</summary><p>In the built-in browser tool, an agent types a selected Vault key using $SECRET_NAME syntax. The server substitutes the encrypted value at run time so the raw password stays out of prompts, tool arguments and logs.</p></details>
           <details><summary>Can I bring MCP servers I already configured in Claude Code or Cursor?</summary><p>Yes. On your Mac you can list MCP servers configured in Claude Code, Codex, Cursor, Antigravity and Claude Desktop and import the ones you pick into your Vault.</p></details>
-          <details><summary>Does the AgentWorks app send telemetry or login files home?</summary><p>No. There are zero tracking or crash-reporting SDKs in the app, nothing is sent to agentworkshq.com, and login files stay on your machine unless you explicitly move them to your own server.</p></details>
+          <details><summary>Does the AgentWorks app send usage data or login files home?</summary><p>No. There is no tracking or crash-reporting in the app, nothing is sent to agentworkshq.com, and login files stay on your machine unless you explicitly move them to your own server.</p></details>
         </div>
       </div>
     </section>
@@ -270,7 +270,7 @@
     <section class="section">
       <div class="wrap">
         <div class="section-head reveal"><p class="kicker">Also in AgentWorks</p><h2>The rest of the platform.</h2></div>
-        <div class="uc-grid"><a class="uc-link" href="/platform/"><b>How it works</b><span>Turn local agents into 24/7 AI Teammates in one click, pair live, and govern every tool inside your own VPC.</span></a><a class="uc-link" href="/agentbridge/"><b>AgentBridge</b><span>Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network.</span></a><a class="uc-link" href="/brain/"><b>Brain</b><span>Company knowledge and skills for every agent.</span></a><a class="uc-link" href="/agents/"><b>Premade agents</b><span>Ready agents for common work to start from.</span></a></div>
+        <div class="uc-grid"><a class="uc-link" href="/platform/"><b>How it works</b><span>Turn local agents into 24/7 AI Teammates in one click, pair live, and govern every tool inside your own VPC.</span></a><a class="uc-link" href="/agentbridge/"><b>AgentBridge</b><span>Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network.</span></a><a class="uc-link" href="/brain/"><b>Brain</b><span>Your GitHub knowledge, read by every agent.</span></a><a class="uc-link" href="/agents/"><b>Premade agents</b><span>Ready agents for common work to start from.</span></a></div>
       </div>
     </section>
 
@@ -343,7 +343,7 @@
       </div>
     </div>
   </footer>
-  <script src="/launch.js?v=launch97"></script>
+  <script src="/launch.js?v=launch98"></script>
   <script src="/analytics.js?v=1"></script>
 </body>
 </html>

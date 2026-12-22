@@ -21,17 +21,17 @@ const launchV = /V='([^']+)'/.exec(fs.readFileSync(path.join(__dirname, 'launch'
 
 const guidesNav = [
   { group: 'Start here', pages: [
-    { slug: 'slack', label: 'Talk to your agents in Slack', blurb: 'Mention the bot, follow the thread, approve from Slack.' },
-    { slug: 'whatsapp', label: 'Talk to your agents on WhatsApp', blurb: 'Pair once with a QR code, approve from your phone.' },
-    { slug: 'share-browser', label: 'Let your agent use a browser', blurb: 'Its own managed window, or tabs from your Chrome or Edge.' }
+    { slug: 'slack', label: 'Talk to your agents in Slack', blurb: 'Have an agent watch a channel, and choose drafts or automatic replies.' },
+    { slug: 'whatsapp', label: 'Talk to your agents on WhatsApp', blurb: 'Link your phone to the Mac app once, then chat from anywhere.' },
+    { slug: 'share-browser', label: 'Let your agent use a browser', blurb: 'Its own browser, or your signed-in Chrome or Edge.' }
   ] },
   { group: 'Work together', pages: [
     { slug: 'connect-agentbridge', label: 'Connect your AI app', blurb: 'Connect a coding chat, or add hosted tools to ChatGPT.' },
     { slug: 'share-secrets', label: 'Share secrets safely', blurb: 'One API key in Vault that your team\'s agents can use, without pasting it around.' }
   ] },
   { group: 'Connect', pages: [
-    { slug: 'incoming-gmail', label: 'Give your project an email address', blurb: 'Email your agents and continue the chat by reply.' },
-    { slug: 'gmail', label: 'Connect Gmail and control what it sends', blurb: 'Connect your mailbox, grant read or send, and approve every send.' }
+    { slug: 'incoming-gmail', label: 'Let an agent watch your Gmail', blurb: 'It notices the emails that matter and drafts the replies.' },
+    { slug: 'gmail', label: 'Connect Gmail and control what it sends', blurb: 'Connect your mailbox, choose read or send, and start with drafts.' }
   ] },
   { group: 'Guides coming soon', soon: true, pages: [
     { slug: 'invite-teammates', label: 'Invite teammates', blurb: 'Add people, split jobs, share approvals.' },
@@ -437,6 +437,7 @@ const marketingRoutes = [
   { route: '/solutions/growth/', changefreq: 'monthly', priority: '0.8' },
   { route: '/solutions/engineering/', changefreq: 'monthly', priority: '0.8' },
   { route: '/platform/', changefreq: 'monthly', priority: '0.9' },
+  { route: '/ai-teammates/', changefreq: 'monthly', priority: '0.9' },
   { route: '/vault/', changefreq: 'monthly', priority: '0.8' },
   { route: '/about/', changefreq: 'monthly', priority: '0.6' },
   { route: '/brain/', changefreq: 'monthly', priority: '0.8' },

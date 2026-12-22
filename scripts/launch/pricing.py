@@ -1,12 +1,12 @@
 # /pricing/ "How we work": unified page covering 4-week done-with-you rollout + self-hosted enterprise deployment.
 # No published price numbers; fits both enterprise rollouts and teams evaluating internally first.
 FAQ_PRICING=[
- ("What does the four-week team rollout include?","We pick one team and one workflow that currently moves by hand. We deploy AgentWorks on your servers, connect the tools that work touches in the Team kit and Vault, add shared knowledge to Brain, and build the agents alongside your people. At the end your team owns and runs it."),
+ ("What does the four-week team rollout include?","We pick one team and one workflow that currently moves by hand. We deploy AgentWorks on your servers, connect the tools that work touches, with keys in Vault, add shared knowledge to Brain, and build the agents alongside your people. At the end your team owns and runs it."),
  ("What do you charge for?","Done-with-you implementation and rollout on your servers: assessing where work moves by hand and where AI spend goes, setting up your first team in four weeks, connecting your systems, training your people, and optional ongoing run-and-improve support as you expand team by team. Scope and fees are fixed and agreed on a call."),
  ("Can our team self-host AgentWorks inside our own VPC?","Yes. Your engineering team can deploy the 24/7 AgentWorks server on Ubuntu or Debian Linux inside your own cloud VPC or on-prem environment and install the Mac desktop app for builders."),
  ("How does AgentWorks keep AI spend under control?","Three ways: people keep the AI plans they already pay for instead of buying new per-seat AI suites, routine agents run on lower-cost models while judgment tasks use stronger ones, and shared skills and context mean nobody pays to explain the same work twice. We never mark up model costs."),
  ("Do we have to change our tools?","No. Jira, Notion, Google Docs and Sheets, Slack, WhatsApp and your CRM or ERP stay where they are. Agents work inside them through MCP servers and a real browser."),
- ("What happens after the first team?","Add the next department when the first one works—on your own, or with us. Every next team reuses the same Team kit, Brain and Vault, so each rollout starts faster."),
+ ("What happens after the first team?","Add the next department when the first one works—on your own, or with us. Every next team reuses the same tools, Brain and Vault, so each rollout starts faster."),
 ]
 
 body=f'''  <main id="main">
@@ -76,7 +76,7 @@ body=f'''  <main id="main">
           <div class="pd-sec-cell">
             <div class="pd-sec-label">01 &middot; Unified Team Workspace</div>
             <h3>Skills, tools &amp; shared context ready on join</h3>
-            <p>Each team gets one unified workspace where relevant skills, Jira, Notion, Google Workspace, Slack, WhatsApp, GitHub and internal MCP servers are already shared in Team kit &mdash; while shared agents and Brain let teammates pull real context and past decisions without starting from zero.</p>
+            <p>Each team gets one unified workspace where relevant skills, Jira, Notion, Google Workspace, Slack, WhatsApp, GitHub and internal MCP servers are already shared &mdash; while shared agents and Brain let teammates pull real context and past decisions without starting from zero.</p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">02 &middot; Multiple CLIs &amp; Spend Discipline</div>
@@ -86,7 +86,7 @@ body=f'''  <main id="main">
           <div class="pd-sec-cell">
             <div class="pd-sec-label">03 &middot; Governance</div>
             <h3>People stay in charge of key actions</h3>
-            <p>Outward emails, messages, payments and pull-request merges wait for human approval by default. Every run, tool call and model cost is recorded. <a href="/vault/">Security &amp; Vault &rarr;</a></p>
+            <p>You choose which steps wait for a person. Runs, tool calls and model cost are recorded. <a href="/vault/">Security &amp; Vault &rarr;</a></p>
           </div>
           <div class="pd-sec-cell">
             <div class="pd-sec-label">04 &middot; Full Ownership</div>
