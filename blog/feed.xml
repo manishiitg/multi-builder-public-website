@@ -5,6 +5,13 @@
     <link>https://agentworkshq.com/blog/</link>
     <description>Explainers and guides on running a company with AI agents.</description>
     <item>
+      <title>How to run Claude Code, Codex and other coding CLIs side by side, with spend caps, cross-model review and phone approvals</title>
+      <link>https://agentworkshq.com/blog/run-claude-code-codex-side-by-side-spend-caps-review/</link>
+      <guid>https://agentworkshq.com/blog/run-claude-code-codex-side-by-side-spend-caps-review/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Run Claude Code, Codex, Cursor, Antigravity and Pi side by side, cap each message by steps, or by spend on API billing, have another model review the work, and approve local Mac agents from your phone.</description>
+    </item>
+    <item>
       <title>A self-hosted AI agent platform where developers and non-technical teams build and ship safely</title>
       <link>https://agentworkshq.com/blog/self-hosted-ai-agent-platform-for-developers-and-non-technical-teams/</link>
       <guid>https://agentworkshq.com/blog/self-hosted-ai-agent-platform-for-developers-and-non-technical-teams/</guid>

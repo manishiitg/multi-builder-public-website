@@ -302,9 +302,15 @@
   </url>
   <url>
     <loc>https://agentworkshq.com/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://agentworkshq.com/blog/run-claude-code-codex-side-by-side-spend-caps-review/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://agentworkshq.com/blog/self-hosted-ai-agent-platform-for-developers-and-non-technical-teams/</loc>
