@@ -10,6 +10,7 @@ python3 scripts/render-free-tools.py
 cp index.html dist/
 cp 404.html dist/
 cp launch.css dist/
+cp home.css dist/
 cp launch.js dist/
 cp analytics.js dist/
 cp site-header.css dist/
@@ -122,6 +123,7 @@ cp -R pricing dist/pricing
 cp -R agents dist/agents
 cp -R agentbridge dist/agentbridge
 cp -R about dist/about
+cp -R book dist/book
 cp -R brain dist/brain
 cp -R vault dist/vault
 cp -R download dist/download

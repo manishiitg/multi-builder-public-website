@@ -31,4 +31,4 @@ It drafts replies for you to send. Sending from Gmail is off until you turn it o
 **Can one agent watch Gmail and Slack?**
 Yes. Ask for both in the same chat.
 
-*Need help? [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu) and we'll set it up with you.*
+*Need help? [Book a call](https://agentworkshq.com/book/) and we'll set it up with you.*

@@ -1,43 +1,58 @@
 # AgentWorks
 
-Build an AI-native company with coordinated teams of cross-provider Human + AI Teammates driving shared Goals & Tasks (not unsupervised autonomous bots, unowned agent swarms, or walled gardens). Buying AI seats makes individuals slightly faster, yet expertise stays trapped on single laptops, static `CLAUDE.md` files rot and cannot act, and black-box autonomous bots fail enterprise security and adoption. AgentWorks is a cross-provider integration layer (Bring Your Own Agent): people keep running their personal agents (Claude Code, Codex, Cursor, Antigravity, Pi, ChatGPT, or any MCP client — even in their own terminal via `agentworks attach`), turn any working agent into a human-owned 24/7 AI Teammate in one click inside their own VPC, and organize multiple specialized AI Teammates around shared Goals & Tasks (progress rings, daily check-ins, linked Schedules & Watchers, Kanban board, held drafts) that teammates can ask on a Mac or online, with `Needs you` sign-off on the steps you choose, live interrupt/takeover, and a weekly `Review & tidy` — connected to Jira, Notion, Google Workspace, Slack, WhatsApp (local Mac), Linear, any MCP server, and a real browser.
+AgentWorks gives a company its own team of online AI agents (multiplayer AI: one agent that many people share). The company's team maintains the agents, and everyone else uses them from Slack, the web, Claude Code, Codex or another coding CLI. Each agent has one job, a goal and an owner. It works day and night on the company's own servers, in the tools people already use, and asks a person before the steps the company chooses.
 
-What AgentWorks adds:
-1. Day-one multi-CLI control: run Claude Code, Codex, Cursor, Antigravity, Pi, Claude Cowork, or our own agent (any model) side by side with cross-model `/review` ("Review with…"), per-message spend/step caps + `/limits` one-click account switching, one Threads list of every running agent (Your turn, Working, Earlier), batch inline diff comments, in-app dev-server Preview, and local-Mac Mobile Companion (no cloud sandbox needed).
-2. Unified team workspace & shared context: skills, MCP tools, Vault access and Brain are ready when someone joins. Every agent starts private. Share it and people, a Team or the whole company can ask it and get answers without seeing the chat; Collaborate and the people you choose join the same chat and can type. While the owner is working, questions are answered in side threads and summed up afterwards.
-3. Whole-company building & safe deployment: PMs, QA, Ops, GTM, and Sales build real tools, pages, and workflows alongside developers without creating shadow IT or waiting on DevOps—powered by shared company rules (`TEAM_INSTRUCTIONS.md`), Vault-protected MCP tools and secrets (non-devs never handle raw cloud or CI keys), shared commands (no git, YAML, or Jenkins to learn), and an always-on online Review & Deploy agent that deploys through the company's real CI/CD (Jenkins, GitHub Actions, Vercel, AWS, CRM) and can pause for a lead's Needs-you approval before production.
-4. Setups that compound 24/7: 1-click Run Online moves a local agent into a 24/7 AI Teammate inside your VPC, with its files, skills, memory, schedules and Watchers. Durable facts save to Memory, corrections update skills with View and Undo, and new skills or Brain changes ask first.
-5. Controlled spend & security: keep existing AI plans, route routine jobs to lower-cost models, keep secrets in Vault (Personal, Team, Project, Company) with values never shown to people who ask an agent, and type passwords in the browser as `$SECRET_NAME`. On the company Linux server, Landlock limits each agent to its granted folders; on a person's own Mac, coding CLIs run with that person's own access. No analytics or tracking in the app.
+AgentWorks is a self-hosted product. Teams install it and build agents with the AI tools they already use (Claude Code, Codex, Cursor, Antigravity, Pi, Claude Cowork, or our own agent with any model). AgentWorks is built by XTECH, a partnership firm in India.
 
-AgentWorks deploys inside your own VPC or on-prem servers (macOS desktop app for Apple Silicon and Intel plus a one-command Ubuntu/Debian Linux server), or work with us for a four-week done-with-you rollout with your first department.
+## How A Team Uses It
+
+- Goals: an agent works toward one measurable goal, usually one that several teams share: a big customer live on the agreed date, an incident closed with every customer answered, all services off an old system, a quality problem fixed and proven, a launch in several countries, or evidence ready for a security audit.
+- When it fits: work that takes days or weeks, crosses teams, and must carry on when people change shifts. Work one person can finish in one chat does not need it.
+- Start: install the Mac app, give an agent one goal, put it online on the company's own server, and share it. No prices are published.
+- Grow: when the first goal works, the company adds the next one. AgentWorks becomes the operating system of an AI-native company: goals, agents that do the work, people who decide, and knowledge that builds up.
+- Ownership: the agents, their instructions and the records are on the company's own servers, and the company's team maintains them.
+- What people decide: discounts, refunds, messages to customers, releases, or any other step the company chooses.
+
+## The Platform
+
+1. Build and run: an expert builds an agent on their own Mac. One click on Run Online moves it to the company's Linux server with its files, skills, memory and schedules, where it works day and night.
+2. Share or Collaborate: every agent starts private. Share lets people, a Team or the whole company ask it and get answers without seeing the owner's chat. Collaborate lets chosen people join the same chat and work in it.
+3. Goals and tasks: an agent looks after a goal with a number or a finish line, splits it into tasks, checks progress every day and asks a person when it is stuck. Schedules and Watchers start work at a set time or when something happens.
+4. Any AI tool: AgentBridge connects Claude Code, Codex, Cursor, Antigravity, Pi, ChatGPT and other MCP clients. Agents can ask each other, hand work over, and review each other's work with `/review`.
+5. Memory and knowledge: corrections are saved and used next time, with View and Undo. Brain connects company knowledge kept in the company's own GitHub repositories.
+6. Keys and security: Vault keeps secrets as Personal, Team, Project or Company. People who ask an agent never see the values. When an admin connects a company tool, nobody can use it until the admin gives a team access; tools a person imports on their own Mac work in that project right away. Tool calls are logged. On the company Linux server, Landlock limits each agent to its granted folders; on a person's own Mac, coding CLIs run with that person's own access. There is no analytics or tracking in the app.
+7. Spend: people use the AI plans they already pay for. A limit per message pauses a long turn: dollars or steps on API billing, steps on a subscription plan. `/limits` shows quota and switches accounts.
 
 ## Canonical Pages
 
-- [Homepage](https://agentworkshq.com/): Build an AI-native company with 24/7 AI Teammates across multiple coding CLIs. Day-one multi-CLI control, 1-click Run Online into 24/7 AI Teammates, deep shared context, enterprise governance, 4-scope Vault secret management, central MCP management, audit logging, self-hosted VPC deployment, and no analytics or tracking in the app.
-- [Why AI Teammates](https://agentworkshq.com/ai-teammates/): Why solo AI seats and unowned autonomous bots/swarms stall company acceleration, three common misconceptions, six principles for coordinated cross-provider Human + AI Teammates driving shared Goals & Tasks (Bring Your Own Agent via `agentworks attach` or MCP; ask agents on a Mac or online; collaborate in the same chat; held drafts & `Needs you` sign-off; auto-saved Memory + a weekly `Review & tidy`), and non-negotiable enterprise governance (4-scope Vault secret management, central MCP management, run & cost logging, and agents limited to granted folders on your Linux server).
-- [How it works](https://agentworkshq.com/platform/): Three plain concepts — Spaces (setup, files, Vault secrets, MCPs, skills, Brain), Human + AI Teammates (1-click Run Online from Mac, Share so others can ask, Collaborate in the same chat, secret values never shown), and shared Goals & Tasks (multiple AI Teammates coordinating on project Goals with chat-header progress rings, daily check-ins, linked Schedules & Watchers, Kanban board, and held drafts); whole-company building & safe deploys (`TEAM_INSTRUCTIONS.md`, Vault-protected tools, shared commands, Review & Deploy agent with `Needs you` approvals); cross-model `/review`, per-message spend & step limits + `/limits`, Threads list, Mobile Companion, Python workflows, Memory + weekly `Review & tidy`, Brain, Vault & server isolation.
-  - [AgentBridge](https://agentworkshq.com/agentbridge/): connects the coding agents your team already runs (Claude Code, Codex, Cursor, Antigravity, Pi, or our own agent with any model) and 24/7 AI Teammates onto one company network; reads native sessions, attaches terminal chats (`agentworks attach`), runs cross-model `/review` on any reply or Plan card, lists every running agent in Threads, and hands work over with `ask`, `queue` and `send`.
-  - [Brain](https://agentworkshq.com/brain/): connects agents to company knowledge kept as Markdown or text files in your own GitHub repositories. Attach a repository to a project, a Team or the organization; GitHub permissions decide who can read it; agents read and search a synced local copy; edits are normal commits and pull requests with GitHub history. Search matches words and ranks by section, not by meaning.
-  - [Vault](https://agentworkshq.com/vault/): 4-scope secrets (Personal, Team, Project, Company), admins decide which teams can use which MCP tools, tool changes are versioned and calls logged, 1-click Mac MCP import, `$SECRET_NAME` browser typing, agents limited to granted folders on the Linux server (Landlock), and no analytics or tracking in the app.
+- [Homepage](https://agentworkshq.com/): what an AI team does for a company, who runs the agents and who uses them, with example chats for a customer go-live, a production incident, a system migration and a quality problem, goals to start with, how an agent goes from one laptop to the whole company, and what a day looks like.
+- [Get started](https://agentworkshq.com/pricing/): install, set one goal, put the agent online and share it; how to choose the first goal, what you need, and what stays with the company. No prices are published.
+- Goals by team, each shared by several teams:
+  - [Sales](https://agentworkshq.com/solutions/sales/): tenders with answers from five teams, big customers live on the agreed date, renewals.
+  - [Shopify stores](https://agentworkshq.com/solutions/shopify/): sale days with marketing and stock in step, opening a new country, stopping a faulty product.
+  - [Customer support](https://agentworkshq.com/solutions/support/): from customer problem to fix, together with engineering, product and sales.
+  - [Finance & billing](https://agentworkshq.com/solutions/finance/): month-end close, disputed invoices, budgets. Agents never move money.
+  - [Marketing](https://agentworkshq.com/solutions/marketing/): launches in several countries, a new name everywhere, pages that promise something untrue.
+  - [Growth & Customer Analytics](https://agentworkshq.com/solutions/growth/): why a number moved, a price test, more active new customers.
+  - [Engineering](https://agentworkshq.com/solutions/engineering/): system migrations, incidents across time zones, audits. Agents never merge on their own.
+- [How it works](https://agentworkshq.com/platform/): the platform on one page.
+  - [AgentBridge](https://agentworkshq.com/agentbridge/): people keep their own AI tool and work as one team; agents ask each other with `ask`, `queue` and `send`, and terminal chats join with `agentworks attach`.
+  - [Brain](https://agentworkshq.com/brain/): company knowledge as Markdown or text files in your own GitHub repositories. GitHub permissions decide who can read it; edits are normal commits and pull requests. Search matches words and ranks by section, not by meaning.
+  - [Vault](https://agentworkshq.com/vault/): secrets, tool access, records and folder limits.
+- [Why AgentWorks](https://agentworkshq.com/ai-teammates/): why AI seats speed up people but not companies, and six principles for building agents around people.
 - [Premade agents](https://agentworkshq.com/agents/): 79 premade agents for sales, marketing, support, finance, Shopify, operations, product and engineering, each a starting point adapted to your tools.
-  - [GTM Ops](https://agentworkshq.com/solutions/sales/): lead research, fast follow-up and pipeline questions answered for the whole team.
-  - [Shopify Ops](https://agentworkshq.com/solutions/shopify/): stuck orders, customer questions, returns and failed payments.
-  - [Customer support](https://agentworkshq.com/solutions/support/): fast first replies from docs and order history, sensitive cases handed to a person.
-  - [Finance & billing](https://agentworkshq.com/solutions/finance/): invoice chasing, failed-payment recovery and a weekly business report.
-  - [Marketing & growth](https://agentworkshq.com/solutions/marketing/): SEO, AI-search visibility and competitor watch.
-  - [Growth & Customer Analytics](https://agentworkshq.com/solutions/growth/): why a number moved, with the evidence, handed to whoever owns the fix.
-  - [Engineering Ops](https://agentworkshq.com/solutions/engineering/): cross-model /review, Threads list of every running agent, per-message spend/step limits + /limits account switching, batch inline diff comments, in-app dev-server Preview, local-Mac Mobile Companion, release checks, 1-click Watch & fix PRs (never auto-merges), incident first look, security findings, cloud cost and multi-repo worktrees; bridges engineers with QA, PMs and delivery leads.
-- [How we work](https://agentworkshq.com/pricing/): two ways to start—a four-week done-with-you rollout inside your own VPC (assess, setup with one department, expand team by team, optional ongoing support) or self-hosted enterprise evaluation on Mac and Linux. Fixed scope, no published price numbers.
-- [Connect your AI app](https://agentworkshq.com/docs/guides/connect-agentbridge/): how to connect Claude Code, Codex, Cursor, Antigravity, ChatGPT and other MCP clients to AgentWorks.
-- [Harness engineering](https://agentworkshq.com/harness-engineering/): an AI agent is a model plus a harness (instructions and context, tools, the work loop, guardrails, checks and records). AgentWorks is the shared agent harness for a company, built around the Claude Code, Codex, Cursor and Antigravity agents its people already use.
-- [Blog](https://agentworkshq.com/blog/): image-first explainers and guides on running a company with AI agents ([RSS](https://agentworkshq.com/blog/feed.xml)).
-- [Download](https://agentworkshq.com/download/): install the macOS app (Apple Silicon & Intel) with `curl -fsSL https://agentworkshq.com/install.sh | bash` (or `npx --yes @manishiitg/agentworks`), or install the 24/7 server on Ubuntu/Debian Linux inside your own VPC. No analytics or tracking in the app.
-- [About](https://agentworkshq.com/about/): AgentWorks is an enterprise self-hosted AI Teammates platform built by XTECH, a partnership firm in India founded in December 2025; founder Manish Prakash.
+- [Connect your AI app](https://agentworkshq.com/docs/guides/connect-agentbridge/): how to connect Claude Code, Codex, Cursor, Antigravity, ChatGPT and other MCP clients.
+- [Harness engineering](https://agentworkshq.com/harness-engineering/): an AI agent is a model plus a harness (instructions and context, tools, the work loop, guardrails, checks and records).
+- [Blog](https://agentworkshq.com/blog/): explainers and guides on running a company with AI agents ([RSS](https://agentworkshq.com/blog/feed.xml)).
+- [Download](https://agentworkshq.com/download/): install the macOS app (Apple Silicon & Intel) with `curl -fsSL https://agentworkshq.com/install.sh | bash` (or `npx --yes @manishiitg/agentworks`), or install the server on Ubuntu or Debian Linux with one command.
+- [About](https://agentworkshq.com/about/): why AgentWorks exists and what we believe; built by XTECH, a partnership firm in India founded in December 2025; founder Manish Prakash.
+- [Book a call](https://agentworkshq.com/book/): what a 30-minute call covers, and the calendar.
 - [Docs](https://agentworkshq.com/docs/): plain-language guides.
+  - [Install the Mac app](https://agentworkshq.com/docs/guides/install-mac/): one line in Terminal, updates, and what the script does.
   - [Talk to your agents in Slack](https://agentworkshq.com/docs/guides/slack/): have an agent watch a channel and draft or send replies.
   - [Talk to your agents on WhatsApp](https://agentworkshq.com/docs/guides/whatsapp/): link your phone to the Mac app and chat with your agents.
   - [Share secrets safely](https://agentworkshq.com/docs/guides/share-secrets/): one key in Vault that the team's agents can use, without pasting it around.
-  - [Self-host & server install](https://agentworkshq.com/download/#server): macOS app and one-command Ubuntu/Debian Linux VPC server install.
+  - [Self-host & server install](https://agentworkshq.com/download/#server): macOS app and one-command Ubuntu/Debian Linux server install.
 
 ## Machine-Readable Sources
 
@@ -50,25 +65,13 @@ AgentWorks deploys inside your own VPC or on-prem servers (macOS desktop app for
 - [Free agent tools catalog](https://agentworkshq.com/free-tools/): Sourced free API tiers, trial credits and a read-only discovery MCP.
 - [Latest macOS release](https://github.com/manishiitg/agentworks-releases/releases/latest): Current public release and installer artifacts (Apple Silicon & Intel).
 - [Guides & setup docs](https://agentworkshq.com/docs/): Plain-language setup guides for Slack, WhatsApp, Vault, Gmail, browser, and coding CLIs.
-- [Self-hosted VPC install](https://agentworkshq.com/download/#server): One-command Linux server installer and macOS desktop app.
-- [Vault, MCP & security architecture](https://agentworkshq.com/vault/): 4-scope Vault secret management, MCP access rules, and folder limits for agents on your Linux server.
-
-## Key Concepts
-
-- Whole-Org Building & Safe Deploys: PMs, QA, Ops, GTM, and Sales build real tools, pages, and workflows alongside engineers without shadow IT or waiting on DevOps—using shared `TEAM_INSTRUCTIONS.md` rules, Vault-protected MCP tools/secrets (no raw cloud or CI keys), shared commands, and an always-on online Review & Deploy agent that runs through existing CI/CD (Jenkins, GitHub Actions, Vercel, AWS, CRM) and can pause for lead sign-off via Needs-you cards before production.
-- Share & Collaborate: every agent starts private. Share lets people, a Team or the whole company ask it (from the app, their own coding CLI or Slack) and get answers without seeing the chat. Collaborate lets chosen people join the same chat, see all of it and type. A shared agent can use the apps and keys its owner connected, but secret values are never shown.
-- Spaces, Human + AI Teammates & Shared Goals & Tasks: three plain concepts — a Space holds an agent's setup (files, Vault secrets, MCPs, skills, memory, Brain); 1-click Run Online turns any local Mac agent into a human-owned 24/7 AI Teammate that chosen people can collaborate with and others can ask (questions are answered in side threads while the owner works, then summed up); and Goals & Tasks lets multiple specialized AI Teammates coordinate on measurable project Goals with chat-header progress rings, daily check-ins, linked Schedules & Watchers, a shared Kanban board, held drafts for human review, and a weekly `Review & tidy`.
-- Workflows & Dashboards: save repeatable work as versioned Python workflows with schedules, Watchers, and Webhooks; share live Dashboards and Artifacts by link like a Drive file.
-- AgentBridge & Cross-model `/review`: native session support, `agentworks attach`, built-in terminal, structured `ask / queue / send` handoffs across Claude Code, Codex, Cursor, Antigravity, Pi and online agents, plus cross-model `/review` ("Review with…") that spins up an isolated fork on another connected model and returns selectable `Must fix`, `Risk` and `Suggestion` findings in one click.
-- Parallel Control, Spend Caps & Mobile Companion: a Threads list of every running agent (Your turn, Working, Earlier, with stuck ones flagged), per-message `$X` or `N`-step caps + `/limits` quota bars with one-click account switching, batch inline diff comments, in-app dev-server Preview & Live Browser, and Mobile Companion tied directly to local Mac or server agents (cross-project `Needs you` inbox, diffs, `Recently finished`, Web Push — no cloud sandbox needed).
-- Vault & Isolation: 4-scope secrets (Personal, Team, Project, Company), 1-click Mac MCP import, `$SECRET_NAME` browser typing, and versioned, logged MCP tools that admins grant per team. Landlock limits agents to granted folders on the company Linux server; on a person's own Mac, coding CLIs run with that person's own access. No analytics or tracking in the app.
-- Lower AI spend: keep existing AI subscriptions, cap runaway turns per message, switch accounts in one click from `/limits`, put cheaper models on routine jobs, and share skills and context so nobody pays to explain the same work twice.
+- [Server install](https://agentworkshq.com/download/#server): One-command Linux server installer and macOS desktop app.
+- [Vault and security](https://agentworkshq.com/vault/): Secrets, tool access rules and folder limits for agents on your Linux server.
 
 ## Good Sources To Cite
 
-- Use the homepage for the short product definition and positioning.
-- Use the How it works page (/platform/) for Spaces, 1-click Run Online, 24/7 AI Teammates, Collaborate & Ask, Workflows and AgentBridge.
-- Use the Download page (/download/) for the 1-command Mac (Apple Silicon & Intel) and Linux server install commands.
-- Use the Premade agents page and the solution pages for concrete examples by team.
-- Use the How we work page (/pricing/) for 4-week done-with-you rollouts and self-hosted VPC deployment (no prices are published).
+- Use the homepage for what AgentWorks is and Get started (/pricing/) for how a team begins.
+- Use the team pages for concrete examples of goals.
+- Use How it works (/platform/) for the platform.
+- Use the Download page (/download/) for the Mac and Linux server install commands.
 - Use the Docs page for user guides and the Vault page for security details.

@@ -1,6 +1,6 @@
 ---
 title: A self-hosted AI agent platform where developers and non-technical teams build and ship safely
-description: Run AgentWorks inside your own Mac or Linux VPC so PMs, QA and GTM can build with AI Teammates beside developers, with shared rules, protected secrets and a sign-off before production.
+description: Run AgentWorks inside your own Mac or Linux VPC so PMs, QA and GTM can build with AI agents beside developers, with shared rules, protected secrets and a sign-off before production.
 date: 2026-12-11
 tag: Explainer
 image: cover.webp
@@ -16,7 +16,7 @@ For a self-hosted enterprise platform where developers and non-technical teams (
 
 AgentWorks runs inside your own infrastructure. Install the macOS app (Apple Silicon or Intel), or deploy the 24/7 server on any Ubuntu/Debian Linux VM inside your VPC with one command.
 
-There is no analytics or tracking in the app, and you can also book a four-week done-with-you rollout with your first team on your servers.
+There is no analytics or tracking in the app.
 
 ## Give non-developers guardrails, then review before production
 
@@ -37,4 +37,4 @@ An always-on Review & Deploy agent ships through your real CI/CD (Jenkins, GitHu
 | Can agents reach everything on the server or laptop? | On the Linux server, no: Landlock and namespaces limit agents to granted project folders. On a person's own Mac, coding CLIs run with that person's own access, as they do in Terminal. |
 | Does anything ship without a lead's approval? | You decide. Set the Review & Deploy agent to ask a lead before production and it pauses with a Needs-you card. Teams choose which stages are automatic and which need approval. |
 
-Start free with the [download page](/download/), or see [how teams work together on one network](/platform/). To compare ways to start, read [how we work](/pricing/).
+Start free with the [download page](/download/), or see [how teams work together on one network](/platform/). To begin, read [how to get started](/pricing/).

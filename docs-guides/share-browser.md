@@ -35,4 +35,4 @@ Open Chrome or Edge on that computer and it reconnects. If it doesn't, choose **
 **Can I take over in the middle?**
 Yes. You can click and type in the Browser panel while the agent works. It checks the page again before going on.
 
-*Need help? [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu) and we'll set up browser sharing with you.*
+*Need help? [Book a call](https://agentworkshq.com/book/) and we'll set up browser sharing with you.*

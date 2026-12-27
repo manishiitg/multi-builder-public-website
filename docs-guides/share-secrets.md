@@ -33,4 +33,4 @@ New uses stop right away. A value already handed to a running job can't be recal
 **Does this cover connected tools too?**
 Administrators choose which Teams can use each company tool in the same way, and calls are logged.
 
-*Need help? [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu) and we'll set up shared keys with you.*
+*Need help? [Book a call](https://agentworkshq.com/book/) and we'll set up shared keys with you.*

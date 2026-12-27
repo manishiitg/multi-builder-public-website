@@ -45,5 +45,5 @@ Share a skill with your Team once, or keep the knowledge in a GitHub repository 
 | What happens when a laptop closes? | Run online moves a local session, git branch and files onto your own Linux server, so it runs 24/7. |
 | Does this require a vendor cloud? | No. AgentWorks is self-hosted: run locally on Mac and deploy the 24/7 server on Ubuntu/Debian Linux inside your own VPC. |
 
-Install the Mac app (Apple Silicon or Intel) or self-host the Team server free on Ubuntu/Debian Linux with one command — or book a four-week done-with-you rollout. Run online moves a local session and branch to your own Linux Team server, so work keeps running 24/7 after the laptop closes.  
-[Book a call](/pricing/) · [Download](/download/) · [Explore AgentBridge](/agentbridge/)
+Install the Mac app (Apple Silicon or Intel) or self-host the Team server free on Ubuntu/Debian Linux with one command. Run online moves a local session and branch to your own Linux Team server, so work keeps running 24/7 after the laptop closes.  
+[Get started](/pricing/) · [Download](/download/) · [Explore AgentBridge](/agentbridge/)

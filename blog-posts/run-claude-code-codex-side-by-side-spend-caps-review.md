@@ -43,4 +43,4 @@ Mobile Companion connects to the agents on your local Mac, with no cloud sandbox
 | Can a team use this? | Yes. Every agent starts private, and you choose who can ask it or join the chat. See [how teams share sessions](/blog/share-claude-code-codex-cursor-sessions-team/). |
 | Where does it run? | On your Mac (Apple Silicon or Intel), or a 24/7 server on Ubuntu or Debian inside your own VPC. |
 
-[Download](/download/) · [How AgentWorks works](/platform/) · [Book a call](/pricing/)
+[Download](/download/) · [How AgentWorks works](/platform/) · [Get started](/pricing/)

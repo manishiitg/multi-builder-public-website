@@ -1,17 +1,17 @@
 import re
 CAL_URL='https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu'
-# Cloud is not live yet: early access goes through a call. Point this at the app when signup ships.
-SIGNUP=CAL_URL
+# Every Book a call button goes to /book/.
+SIGNUP='/book/'
 LOGIN=None
 # PayPal subscription link for Cloud ($99/month plan "Cloud monthly"). While None, the site keeps
 # the "Book a call" flow. Setting it switches the Cloud card, onboarding, FAQ, legal copy and offer JSON-LD.
 PAYPAL_SUBSCRIBE='https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-8U224306ST2761520NK4MBQA'
-CAL=CAL_URL
+CAL='/book/'  # our own page; only that page links to the calendar (CAL_URL)
 GH_RELEASES='https://github.com/manishiitg/agentworks-releases'
 GH=GH_RELEASES
 INSTALL='/download/'
 # Demo server (demo.agentworkshq.com) was retired on 2026-12-21; keep user-facing CTAs on /download/ and Book a call.
-V='launch98'
+V='launch114'
 
 def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
     url='https://agentworkshq.com'+path
@@ -59,8 +59,8 @@ def head(title, desc, path, og='agentworks-home-og.jpg', extra_ld=''):
 
 # Platform pages: one "How it works" page plus the parts that keep their own page.
 # Goals, Flows, LLM Gateway, Crews and Studio are retired and redirect to /platform/.
-PRODUCT=[('/platform/','How it works','Turn local agents into 24/7 AI Teammates in one click, pair live, and govern every tool inside your own VPC.','connect'),
-         ('/agentbridge/','AgentBridge','Connect Claude Code, Codex, Cursor, Antigravity and 24/7 AI Teammates on one network.','bullpen'),
+PRODUCT=[('/platform/','How it works','From an agent on a laptop to one the whole company uses.','connect'),
+         ('/agentbridge/','AgentBridge','Keep your own AI tool and work as one team.','bullpen'),
          ('/brain/','Brain','Your GitHub knowledge, read by every agent.','brain'),
          ('/vault/','Vault','Secrets, tool access and folder limits.','gateway'),
          ('/agents/','Premade agents','Ready agents for common work to start from.','crew')]
@@ -68,12 +68,12 @@ PRODUCT=[('/platform/','How it works','Turn local agents into 24/7 AI Teammates 
 PRODUCT_PAGES=[(h,t,d) for h,t,d,i in PRODUCT]
 # One short line per menu item (the long description stays for cards and tooltips).
 MENU_SHORT={
- '/platform/':'AI Teammates, Spaces, Workflows, Vault', '/agentbridge/':'Connect every coding & online agent',
- '/brain/':'Shared knowledge for every agent', '/vault/':'Secrets, MCP rules & isolation', '/agents/':'Ready agents to start from',
- '/solutions/sales/':'Follow up every lead', '/solutions/shopify/':'Orders, returns, stock',
- '/solutions/support/':'Fast, safe first replies', '/solutions/finance/':'Invoices and payments',
- '/solutions/marketing/':'SEO and AI search', '/solutions/growth/':'Why numbers moved, with evidence',
- '/solutions/engineering/':'Releases, PRs, incidents & security',
+ '/platform/':'How an agent gets online', '/agentbridge/':'Keep your own AI tool',
+ '/brain/':'Shared knowledge for every agent', '/vault/':'Keys, tools and records', '/agents/':'Ready agents to start from',
+ '/solutions/sales/':'Tenders and big customers', '/solutions/shopify/':'Sale days, new countries',
+ '/solutions/support/':'From problem to fix', '/solutions/finance/':'Month-end and disputes',
+ '/solutions/marketing/':'Launches in every country', '/solutions/growth/':'Why a number moved',
+ '/solutions/engineering/':'Migrations and incidents',
 }
 _PICON={'goal':'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
         'improve':'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
@@ -104,9 +104,9 @@ def _drop(label, overview, groups, menu_id, current):
         </div>'''
 
 # Enterprise/B2B site (owner 2026-10-26): one menu of solutions by team, one Platform page,
-# How we work, Blog. Products are capabilities of one platform, not separate things to buy.
+# Get started, Blog. Products are capabilities of one platform, not separate things to buy.
 SOL_ORDER=['sales','support','finance','shopify','marketing','growth','engineering']
-NAV=[('/ai-teammates/','Why AI Teammates','ai-teammates'),('/pricing/','How we work','pricing'),('/blog/','Blog','blog')]
+NAV=[('/ai-teammates/','Why AgentWorks','ai-teammates'),('/pricing/','Get started','pricing'),('/blog/','Blog','blog')]
 PLAT_KEYS=('platform','brain','vault','agentbridge','bullpen')
 def header(active=None):
     from sol_data import SOLUTIONS
@@ -126,7 +126,7 @@ def header(active=None):
       </nav>
       <div class="header-actions">
         <a class="link" href="{INSTALL}">Download</a>
-        <a class="btn btn-primary btn-sm" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
+        <a class="btn btn-primary btn-sm" href="{SIGNUP}">Book a call</a>
         <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -138,7 +138,7 @@ def header(active=None):
 {mplat}
 {mlinks}
       <a href="{INSTALL}">Download</a>
-      <a class="btn btn-primary" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
+      <a class="btn btn-primary" href="{SIGNUP}">Book a call</a>
     </div>
   </header>
 '''
@@ -152,7 +152,7 @@ def footer():
       <div class="footer-grid">
         <div>
           <a class="brand" href="/"><img src="/assets/brand/agentworks-logo.svg" alt="" width="30" height="30"><span>AgentWorks</span></a>
-          <p class="blurb">Build an AI-native company with 24/7 AI Teammates. Turn the coding agents your team already runs into shared, governed capability inside your own VPC.</p>
+          <p class="blurb">An AI team for your company. Your team runs the agents, everyone uses them, on your own servers.</p>
         </div>
         <div>
           <h2 class="fh">Solutions</h2>
@@ -164,7 +164,7 @@ def footer():
         <div>
           <h2 class="fh">Platform</h2>
           <ul>
-            <li><a href="/ai-teammates/">Why AI Teammates</a></li>
+            <li><a href="/ai-teammates/">Why AgentWorks</a></li>
             <li><a href="/platform/">How it works</a></li>
             <li><a href="/agentbridge/">AgentBridge</a></li>
             <li><a href="/brain/">Brain</a></li>
@@ -175,7 +175,7 @@ def footer():
           <h2 class="fh">Resources</h2>
           <ul>
             <li><a href="/download/">Download</a></li>
-            <li><a href="/pricing/">How we work</a></li>
+            <li><a href="/pricing/">Get started</a></li>
             <li><a href="/docs/">Docs</a></li>
             <li><a href="/blog/">Blog</a></li>
             <li><a href="/harness-engineering/">Harness engineering</a></li>
@@ -186,15 +186,15 @@ def footer():
           <h2 class="fh">Company</h2>
           <ul>
             <li><a href="/about/">About</a></li>
-            <li><a href="{CAL}" target="_blank" rel="noreferrer">Book a call</a></li>
+            <li><a href="{CAL}">Book a call</a></li>
             <li><a href="https://x.com/manish_iitg" target="_blank" rel="noreferrer">X / Twitter</a></li>
             <li><a href="https://in.linkedin.com/in/manishiitg" target="_blank" rel="noreferrer">LinkedIn</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 XTECH, India · Enterprise self-hosted in your VPC · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a></p>
-        <p>Runs on your own infrastructure · Works with the AI plans you already pay for.</p>
+        <p>© 2026 XTECH, India · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a></p>
+        <p>Runs on your own servers.</p>
       </div>
     </div>
   </footer>
@@ -273,11 +273,10 @@ def uc_pipe(title, trigger, steps, result):
             <p class="uc-out">{result}</p>
           </li>'''
 
-def uc_section(cards, kicker='Use cases', h2='What teams do with it.', dim='Illustrative examples.', sid='uses'):
+def uc_section(cards, h2='What teams do with it.', dim='Illustrative examples.', sid='uses'):
     return f'''    <section class="section" id="{sid}">
       <div class="wrap">
         <div class="section-head reveal">
-          <p class="kicker">{kicker}</p>
           <h2>{h2} <span class="dim">{dim}</span></h2>
         </div>
         <ul class="ucx-grid">

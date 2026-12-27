@@ -14,12 +14,12 @@ FAQ_BRAIN=[
 brain_body=f'''  <main id="main">
     <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">Brain &middot; Shared company knowledge</p>
         <h1>Share what your team knows <span class="dim">with every agent you choose.</span></h1>
         <p class="lede">Each agent starts from zero while company know-how sits in heads, chat threads and laptops. Brain connects your agents to knowledge you keep in your own GitHub repositories. Attach a repository once, and your team&rsquo;s agents read and search the same decisions, runbooks and policies.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="#uses">See use cases</a>
+          <a class="btn btn-primary" href="{INSTALL}">Install AgentWorks</a>
+          <a class="btn btn-ghost" href="{CAL}">Book a call</a>
+          <a class="pd-text-link" href="#uses">See use cases</a>
         </div>
       </div>
     </section>
@@ -57,7 +57,6 @@ brain_body=f'''  <main id="main">
     <section class="section" id="how">
       <div class="wrap">
         <div class="section-head reveal">
-          <p class="kicker">How it works</p>
           <h2>Your GitHub repositories. <span class="dim">Read by every agent.</span></h2>
         </div>
         <ol class="loop reveal">
@@ -72,8 +71,7 @@ brain_body=f'''  <main id="main">
     <section class="section">
       <div class="wrap faq-grid">
         <div class="reveal">
-          <p class="kicker">FAQ</p>
-          <h2 class="h2">Brain, <span class="dim">answered.</span></h2>
+          <h2 class="h2">Questions</h2>
         </div>
         <div class="faq">
           {faq(FAQ_BRAIN)}
@@ -81,17 +79,7 @@ brain_body=f'''  <main id="main">
       </div>
     </section>
 
-    <section class="cta">
-      <div class="wrap">
-        <h2>Start with what everyone keeps asking. <span class="dim">Put it in Brain.</span></h2>
-        <p>We set up Brain with your team: pick the first repository, add the notes people ask about most, and connect your agents.</p>
-        <div class="cta-actions">
-          <a class="btn btn-primary" href="{SIGNUP}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="/platform/">How it works</a>
-        </div>
-      </div>
-    </section>
-  </main>
+{cta()}  </main>
 '''
 BRAIN_LD={"@type":"WebPage","name":"AgentWorks Brain","url":"https://agentworkshq.com/brain/","isPartOf":{"@id":"https://agentworkshq.com/#website"}}
 pages['brain/index.html']=head('AgentWorks Brain - Shared Company Knowledge for Every AI Agent','Brain connects your AI agents to the decisions, runbooks and policies in your own GitHub repositories. Attach once; every agent on the team reads the same knowledge.','/brain/',og='agentworks-product-og.jpg',extra_ld=ld(BRAIN_LD,BC('Brain','/brain/'),faq_ld(FAQ_BRAIN)))+header('brain')+brain_body+footer()

@@ -33,4 +33,4 @@ Yes. Ask it to message you when a job finishes or when something needs you. Ques
 **Can different channels have different agents?**
 Yes. Ask each agent to watch the channels it should handle.
 
-*Need help? [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu) and we'll connect Slack with you.*
+*Need help? [Book a call](https://agentworkshq.com/book/) and we'll connect Slack with you.*

@@ -21,6 +21,7 @@ const launchV = /V='([^']+)'/.exec(fs.readFileSync(path.join(__dirname, 'launch'
 
 const guidesNav = [
   { group: 'Start here', pages: [
+    { slug: 'install-mac', label: 'Install the Mac app', blurb: 'One line in Terminal, how updates work, and what the script does.' },
     { slug: 'slack', label: 'Talk to your agents in Slack', blurb: 'Have an agent watch a channel, and choose drafts or automatic replies.' },
     { slug: 'whatsapp', label: 'Talk to your agents on WhatsApp', blurb: 'Link your phone to the Mac app once, then chat from anywhere.' },
     { slug: 'share-browser', label: 'Let your agent use a browser', blurb: 'Its own browser, or your signed-in Chrome or Edge.' }
@@ -191,7 +192,7 @@ function sidebarHtml(nav, currentRoute) {
     }).join('');
     return `<div class="docs-nav-group"><p>${escapeHtml(entry.group)}</p><ul>${items}</ul></div>`;
   }).join('');
-  return `<nav aria-label="Docs">${groups}<p class="docs-dev-link">Self-hosting in your VPC? <a href="${selfHostUrl}">Install &amp; server setup</a></p></nav>`;
+  return `<nav aria-label="Docs">${groups}<p class="docs-dev-link">Installing AgentWorks yourself? <a href="${selfHostUrl}">Install &amp; server setup</a></p></nav>`;
 }
 
 function tocHtml(toc) {
@@ -363,7 +364,7 @@ function sectionHome({ title, description, route, kicker, intro, nav, crumbs, de
     return `<section class="docs-section-group"><h2 id="${slugify(group)}">${escapeHtml(group)}</h2><ul>${items}</ul></section>`;
   }).join('');
   const toc = nav.map(({ group }) => ({ level: 2, text: group, id: slugify(group) }));
-  const articleHtml = `<p class="docs-section-lede">${escapeHtml(intro)}</p><div class="docs-sections">${groups}</div>${devLink ? `<p class="docs-dev-home">Self-hosting AgentWorks in your VPC? <a href="${selfHostUrl}">Mac &amp; Linux server install →</a></p>` : ''}`;
+  const articleHtml = `<p class="docs-section-lede">${escapeHtml(intro)}</p><div class="docs-sections">${groups}</div>${devLink ? `<p class="docs-dev-home">Installing AgentWorks on your own servers? <a href="${selfHostUrl}">Mac &amp; Linux server install →</a></p>` : ''}`;
   const output = path.join(dist, route, 'index.html');
   fs.mkdirSync(path.dirname(output), { recursive: true });
   fs.writeFileSync(output, pageTemplate({
@@ -440,6 +441,7 @@ const marketingRoutes = [
   { route: '/ai-teammates/', changefreq: 'monthly', priority: '0.9' },
   { route: '/vault/', changefreq: 'monthly', priority: '0.8' },
   { route: '/about/', changefreq: 'monthly', priority: '0.6' },
+  { route: '/book/', changefreq: 'monthly', priority: '0.6' },
   { route: '/brain/', changefreq: 'monthly', priority: '0.8' },
   { route: '/download/', changefreq: 'monthly', priority: '0.8' },
   { route: '/agentbridge/', changefreq: 'monthly', priority: '0.6' },

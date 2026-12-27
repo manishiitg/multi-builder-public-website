@@ -1,61 +1,40 @@
-# /about/: who is behind AgentWorks. Facts only: the operating company, where it is, when it started, how to reach it.
+# /about/: what we believe first, then the company facts: who runs it, where, and how to reach it.
 about_body=f'''  <main id="main">
     <section class="page-hero left">
       <div class="wrap">
-        <p class="kicker">About AgentWorks</p>
-        <h1>Built by XTECH. <span class="dim">Engineering company-wide AI infrastructure.</span></h1>
-        <p class="lede">Companies already pay for AI across engineering and business teams, yet handoffs still move by hand and working setups stay locked on individual laptops. We build AgentWorks so every team&rsquo;s AI agents operate on one governed company network inside your own infrastructure.</p>
+        <h1>People and AI agents, <span class="dim">working as one company.</span></h1>
+        <p class="lede">AI made individuals faster. The work between them did not change: it still waits for the next team, the right person and the missing detail. AgentWorks exists to change how a whole company works, not only one person at a keyboard.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="/platform/">Explore the platform</a>
-          <a class="pd-text-link" href="/pricing/">See how we work &rarr;</a>
+          <a class="btn btn-primary" href="/platform/">See how it works</a>
+          <a class="btn btn-ghost" href="{CAL}">Book a call</a>
         </div>
       </div>
     </section>
 
-    <section class="pd-section pd-section-alt">
+    <section class="join is-first">
       <div class="wrap">
-        <div class="pd-sec-head reveal">
-          <p class="kicker">Company Profile</p>
-          <h2>Direct engineering ownership. <span class="dim">Built for long-term company deployment.</span></h2>
-        </div>
-        <div class="pd-sec-matrix reveal">
-          <div class="pd-sec-cell">
-            <div class="pd-sec-label">01 &middot; Operating Company</div>
-            <h3>XTECH (India)</h3>
-            <p>AgentWorks is built and operated by <b>XTECH</b>, a partnership firm in India founded in December 2025. XTECH leads core platform engineering and done-with-you enterprise rollouts.</p>
-          </div>
-          <div class="pd-sec-cell">
-            <div class="pd-sec-label">02 &middot; Leadership</div>
-            <h3>Founded by Manish Prakash</h3>
-            <p>Led directly by founder Manish Prakash alongside the product engineering team. Connect on <a href="https://in.linkedin.com/in/manishiitg" target="_blank" rel="noreferrer">LinkedIn</a> or <a href="https://x.com/manish_iitg" target="_blank" rel="noreferrer">X</a>.</p>
-          </div>
-          <div class="pd-sec-cell">
-            <div class="pd-sec-label">03 &middot; How We Partner</div>
-            <h3>Four-week team rollouts &amp; self-hosting</h3>
-            <p>We deploy AgentWorks inside your VPC with your first department in four weeks and hand over a system your company owns &mdash; or your engineering team can self-host directly on macOS and Linux. <a href="/pricing/">See how we work</a>.</p>
-          </div>
-          <div class="pd-sec-cell">
-            <div class="pd-sec-label">04 &middot; Contact</div>
-            <h3>Talk directly with engineering</h3>
-            <p>Reach us at <a href="mailto:manish@agentworkshq.com">manish@agentworkshq.com</a> or <a href="{CAL}" target="_blank" rel="noreferrer">book a 30-minute architecture call</a> to scope your deployment.</p>
-          </div>
-        </div>
+        <h2 class="hd">What we believe</h2>
+        <ol>
+          <li><h3>Agents belong to the company</h3><p>What one person teaches an agent should help everyone, and stay when that person leaves.</p></li>
+          <li><h3>People decide</h3><p>Agents do the work and bring the facts. Taste, judgement and the final yes stay with people.</p></li>
+          <li><h3>Everyone keeps their tools</h3><p>Claude Code, Codex or just Slack: people should work together without all using the same AI.</p></li>
+          <li><h3>Your data stays yours</h3><p>Agents, instructions and records run on your own servers, in files you can read and take with you.</p></li>
+        </ol>
       </div>
     </section>
 
-    <section class="cta">
+    <section class="plain">
       <div class="wrap">
-        <h2>Bring your team and their AI agents <span class="dim">onto one network.</span></h2>
-        <p>Book a 30-minute call to scope your first team rollout, or deploy directly on your own servers.</p>
-        <div class="cta-actions">
-          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
-          <a class="btn btn-ghost" href="/pricing/">How we work</a>
-          <a class="btn btn-ghost" href="{INSTALL}">Download &amp; self-host</a>
-        </div>
+        <h2 class="hd">The company</h2>
+        <dl class="facts">
+          <div><dt>Founder</dt><dd>Manish Prakash, on <a href="https://in.linkedin.com/in/manishiitg" target="_blank" rel="noreferrer">LinkedIn</a> and <a href="https://x.com/manish_iitg" target="_blank" rel="noreferrer">X</a></dd></div>
+          <div><dt>Contact</dt><dd><a href="mailto:manish@agentworkshq.com">manish@agentworkshq.com</a></dd></div>
+          <div><dt>Legal name</dt><dd>XTECH, a partnership firm in India, founded in December 2025</dd></div>
+        </dl>
       </div>
     </section>
-  </main>
+
+{cta()}  </main>
 '''
 ABOUT_LD={"@type":"AboutPage","name":"About AgentWorks","url":"https://agentworkshq.com/about/","isPartOf":{"@id":"https://agentworkshq.com/#website"},"about":{"@id":"https://agentworkshq.com/#organization"}}
-pages['about/index.html']=head('About AgentWorks - Built by XTECH, India','AgentWorks is built by XTECH in India to connect engineering and business AI agents on one governed company network inside your own infrastructure.','/about/',extra_ld=ld(ABOUT_LD,BC('About','/about/')))+header()+about_body+footer()
+pages['about/index.html']=head('About AgentWorks - People and AI Agents, Working as One Company','Why AgentWorks exists: AI made individuals faster, not companies. What we believe, who is behind it and how to reach us.','/about/',extra_ld=ld(ABOUT_LD,BC('About','/about/')))+header()+about_body+footer()

@@ -25,4 +25,4 @@ Turn sending off for that account, or remove access in your Google account. Turn
 **What about mail coming in?**
 Ask an online agent to watch your inbox. See [Let an agent watch your Gmail](incoming-gmail.md).
 
-*Need help? [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu) and we'll set safe sending limits with you.*
+*Need help? [Book a call](https://agentworkshq.com/book/) and we'll set safe sending limits with you.*

@@ -30,4 +30,4 @@ Send `@list` again and choose a different one.
 **How do I disconnect?**
 Ask your agent to disconnect WhatsApp, or remove the device in WhatsApp → Linked Devices. This unlinks your phone from all your projects.
 
-*Need help? [Book a call](https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGuhEQLUL5dEFGm4OWRJvz5M0KOaizd2SH2-oadqBESndvBRGq8s1MF41uOI931Xu1NrhfZu) and we'll link WhatsApp with you.*
+*Need help? [Book a call](https://agentworkshq.com/book/) and we'll link WhatsApp with you.*

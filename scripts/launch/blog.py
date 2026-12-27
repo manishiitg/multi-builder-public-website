@@ -80,10 +80,10 @@ def _nice_date(d): return _dt.date.fromisoformat(d).strftime('%-d %B %Y')
 def _post_cta():
     return f'''    <section class="cta">
       <div class="wrap">
-        <h2>Tell us the process. <span class="dim">We'll show you how agents fit.</span></h2>
-        <p>Book a short call and we'll scope a deployment around your company.</p>
+        <h2>Start with one goal</h2>
+        <p>Install AgentWorks, give an agent one goal and share it with your team.</p>
         <div class="cta-actions">
-          <a class="btn btn-primary" href="{CAL}" target="_blank" rel="noreferrer">Book a call</a>
+          <a class="btn btn-primary" href="{INSTALL}">Install AgentWorks</a>
           <a class="btn btn-ghost" href="/blog/">More articles</a>
         </div>
       </div>
