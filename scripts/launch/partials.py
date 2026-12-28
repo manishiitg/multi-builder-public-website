@@ -3,9 +3,8 @@ CAL_URL='https://calendar.google.com/calendar/appointments/schedules/AcZssZ1IrGu
 # Every Book a call button goes to /book/.
 SIGNUP='/book/'
 LOGIN=None
-# PayPal subscription link for Cloud ($99/month plan "Cloud monthly"). While None, the site keeps
-# the "Book a call" flow. Setting it switches the Cloud card, onboarding, FAQ, legal copy and offer JSON-LD.
-PAYPAL_SUBSCRIBE='https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-8U224306ST2761520NK4MBQA'
+# The legal pages name PayPal as the payment provider.
+PAYPAL_SUBSCRIBE=True
 CAL='/book/'  # our own page; only that page links to the calendar (CAL_URL)
 GH_RELEASES='https://github.com/manishiitg/agentworks-releases'
 GH=GH_RELEASES
