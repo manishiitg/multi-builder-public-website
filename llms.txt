@@ -7,7 +7,7 @@ AgentWorks is a self-hosted product. Teams install it and build agents with the 
 ## How A Team Uses It
 
 - Goals: an agent works toward one measurable goal, usually one that several teams share: a big customer live on the agreed date, an incident closed with every customer answered, all services off an old system, a quality problem fixed and proven, a launch in several countries, or evidence ready for a security audit.
-- When it fits: work that takes days or weeks, crosses teams, and must carry on when people change shifts. Work one person can finish in one chat does not need it.
+- When it fits: work that takes days or weeks, crosses teams, and must carry on when people change shifts or hand over. Work one person can finish in one chat does not need it.
 - Start: install the Mac app, give an agent one goal, put it online on the company's own server, and share it. No prices are published.
 - Grow: when the first goal works, the company adds the next one. AgentWorks becomes the operating system of an AI-native company: goals, agents that do the work, people who decide, and knowledge that builds up.
 - Ownership: the agents, their instructions and the records are on the company's own servers, and the company's team maintains them.
@@ -18,7 +18,7 @@ AgentWorks is a self-hosted product. Teams install it and build agents with the 
 1. Build and run: an expert builds an agent on their own Mac. One click on Run Online moves it to the company's Linux server with its files, skills, memory and schedules, where it works day and night.
 2. Share or Collaborate: every agent starts private. Share lets people, a Team or the whole company ask it and get answers without seeing the owner's chat. Collaborate lets chosen people join the same chat and work in it.
 3. Goals and tasks: an agent looks after a goal with a number or a finish line, splits it into tasks, checks progress every day and asks a person when it is stuck. Schedules and Watchers start work at a set time or when something happens.
-4. Any AI tool: AgentBridge connects Claude Code, Codex, Cursor, Antigravity, Pi, ChatGPT and other MCP clients. Agents can ask each other, hand work over, and review each other's work with `/review`.
+4. Any AI tool: AgentBridge connects Claude Code, Codex, Cursor, Antigravity, Pi, ChatGPT and other MCP clients. Agents can ask each other, hand work over, and review each other's work with `/review`. A person can give a colleague a copy of a Claude Code or Codex chat, with a note and files, and the colleague carries on in their own Claude Code or Codex.
 5. Memory and knowledge: corrections are saved and used next time, with View and Undo. Brain connects company knowledge kept in the company's own GitHub repositories.
 6. Keys and security: Vault keeps secrets as Personal, Team, Project or Company. People who ask an agent never see the values. When an admin connects a company tool, nobody can use it until the admin gives a team access; tools a person imports on their own Mac work in that project right away. Tool calls are logged. On the company Linux server, Landlock limits each agent to its granted folders; on a person's own Mac, coding CLIs run with that person's own access. There is no analytics or tracking in the app.
 7. Spend: people use the AI plans they already pay for. A limit per message pauses a long turn: dollars or steps on API billing, steps on a subscription plan. `/limits` shows quota and switches accounts.
