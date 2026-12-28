@@ -302,9 +302,15 @@
   </url>
   <url>
     <loc>https://agentworkshq.com/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://agentworkshq.com/blog/share-mcp-tools-api-secrets-ai-agents-safely/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://agentworkshq.com/blog/run-claude-code-codex-side-by-side-spend-caps-review/</loc>

@@ -5,6 +5,13 @@
     <link>https://agentworkshq.com/blog/</link>
     <description>Explainers and guides on running a company with AI agents.</description>
     <item>
+      <title>How to share MCP tools and API secrets across AI agents without pasting keys into prompts</title>
+      <link>https://agentworkshq.com/blog/share-mcp-tools-api-secrets-ai-agents-safely/</link>
+      <guid>https://agentworkshq.com/blog/share-mcp-tools-api-secrets-ai-agents-safely/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Save each key once in a vault, let agents use it by name, decide which teams can use each MCP tool, and keep a record of every call.</description>
+    </item>
+    <item>
       <title>How to run Claude Code, Codex and other coding CLIs side by side, with spend caps, cross-model review and phone approvals</title>
       <link>https://agentworkshq.com/blog/run-claude-code-codex-side-by-side-spend-caps-review/</link>
       <guid>https://agentworkshq.com/blog/run-claude-code-codex-side-by-side-spend-caps-review/</guid>

@@ -73,6 +73,14 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "How do we share tools and keys across many agents safely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Save each key once, let agents use it by name, and decide which teams can use each tool. Read how it works: https://agentworkshq.com/blog/share-mcp-tools-api-secrets-ai-agents-safely/"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is Vault included in self-hosted enterprise deployments?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -253,7 +261,8 @@
           <h2 class="h2">Questions</h2>
         </div>
         <div class="faq">
-          <details open><summary>Is Vault included in self-hosted enterprise deployments?</summary><p>Yes. 4-scope Vault, folder limits for agents on your Linux server, and company rules are built into AgentWorks.</p></details>
+          <details open><summary>How do we share tools and keys across many agents safely?</summary><p>Save each key once, let agents use it by name, and decide which teams can use each tool. <a href="/blog/share-mcp-tools-api-secrets-ai-agents-safely/">Read how it works</a></p></details>
+          <details><summary>Is Vault included in self-hosted enterprise deployments?</summary><p>Yes. 4-scope Vault, folder limits for agents on your Linux server, and company rules are built into AgentWorks.</p></details>
           <details><summary>Can server admins view or delete my personal or Team keys?</summary><p>No. Server admins manage company keys only. Personal, Team and project vault secrets stay isolated to their owners and admitted members.</p></details>
           <details><summary>How do agents log into websites without seeing passwords?</summary><p>In the built-in browser tool, an agent types a selected Vault key using $SECRET_NAME syntax. The server substitutes the encrypted value at run time so the raw password stays out of prompts, tool arguments and logs.</p></details>
           <details><summary>Can I bring MCP servers I already configured in Claude Code or Cursor?</summary><p>Yes. On your Mac you can list MCP servers configured in Claude Code, Codex, Cursor, Antigravity and Claude Desktop and import the ones you pick into your Vault.</p></details>
