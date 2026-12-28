@@ -6,9 +6,9 @@ SERVER_CMD='curl -fsSL https://raw.githubusercontent.com/manishiitg/agentworks-r
 FAQ_DOWNLOAD=[
  ("Can my company run AgentWorks on its own servers?","Yes. Install the Mac app to build agents, and put the AgentWorks server on your own Ubuntu or Debian Linux machine, in your cloud or your office, using the AI plans you already pay for."),
  ("Does the app send analytics or tracking home?","No. There is no analytics, tracking, or crash-reporting SDK in the app, and nothing is sent to agentworkshq.com. The desktop app only checks GitHub for new releases, and your login files stay on your machine unless you explicitly move them to your own server."),
- ("Does it work on Intel Macs, Linux, or Windows?","The Mac app supports both Apple Silicon (arm64) and Intel (x64) Macs. For teams or other machines, install the AgentWorks server on any Ubuntu or Debian x86_64 Linux VM with one command and open it from any browser. A native Windows app is not available yet."),
+ ("Does it work on Intel Macs, Linux, or Windows?","Yes. The Mac app runs on Apple Silicon and Intel Macs, and there are apps for 64-bit (x64) Windows and Linux computers. On Windows, download the file that starts with AgentWorks-Setup and open it. It is not code-signed yet, so Windows asks before it runs. On Ubuntu or Debian, download and install the .deb file. There is also an AppImage for Linux. For a whole team, install the AgentWorks server on an Ubuntu or Debian x86_64 machine with one command and open it from any browser.","Get the Windows or Linux app from the latest release",f"{GH_RELEASES}/releases/latest"),
  ("What else do I need?","Any AI plan or model you already use—Claude Code, Codex, Cursor, Antigravity, Pi, or an API key for OpenAI, Anthropic, Gemini or self-hosted models. The app finds installed CLIs automatically and lets you import existing MCP servers."),
- ("Do I need to reinstall for updates?","No. Use Check for Updates in the app, or run the same install command again."),
+ ("Do I need to reinstall for updates?","No. Use Check for Updates in the app. On a Mac you can also run the same install command again."),
 ]
 download_body=f'''  <main id="main">
     <section class="page-hero left">

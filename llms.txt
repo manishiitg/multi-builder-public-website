@@ -44,7 +44,7 @@ AgentWorks is a self-hosted product. Teams install it and build agents with the 
 - [Connect your AI app](https://agentworkshq.com/docs/guides/connect-agentbridge/): how to connect Claude Code, Codex, Cursor, Antigravity, ChatGPT and other MCP clients.
 - [Harness engineering](https://agentworkshq.com/harness-engineering/): an AI agent is a model plus a harness (instructions and context, tools, the work loop, guardrails, checks and records).
 - [Blog](https://agentworkshq.com/blog/): explainers and guides on running a company with AI agents ([RSS](https://agentworkshq.com/blog/feed.xml)).
-- [Download](https://agentworkshq.com/download/): install the macOS app (Apple Silicon & Intel) with `curl -fsSL https://agentworkshq.com/install.sh | bash` (or `npx --yes @manishiitg/agentworks`), or install the server on Ubuntu or Debian Linux with one command.
+- [Download](https://agentworkshq.com/download/): install the macOS app (Apple Silicon & Intel) with `curl -fsSL https://agentworkshq.com/install.sh | bash` (or `npx --yes @manishiitg/agentworks`), get the Windows (x64 `.exe`) or Linux (x64 `.deb` or AppImage) app from the [latest release](https://github.com/manishiitg/agentworks-releases/releases/latest), or install the server on Ubuntu or Debian Linux with one command.
 - [About](https://agentworkshq.com/about/): why AgentWorks exists and what we believe; built by XTECH, a partnership firm in India founded in December 2025; founder Manish Prakash.
 - [Book a call](https://agentworkshq.com/book/): what a 30-minute call covers, and the calendar.
 - [Docs](https://agentworkshq.com/docs/): plain-language guides.
@@ -63,7 +63,7 @@ AgentWorks is a self-hosted product. Teams install it and build agents with the 
 ## Important Product Links
 
 - [Free agent tools catalog](https://agentworkshq.com/free-tools/): Sourced free API tiers, trial credits and a read-only discovery MCP.
-- [Latest macOS release](https://github.com/manishiitg/agentworks-releases/releases/latest): Current public release and installer artifacts (Apple Silicon & Intel).
+- [Latest app release](https://github.com/manishiitg/agentworks-releases/releases/latest): Current public release and installer files for macOS (Apple Silicon & Intel), Windows (x64) and Linux (x64). The Windows installer is not code-signed yet, so Windows asks before it runs.
 - [Guides & setup docs](https://agentworkshq.com/docs/): Plain-language setup guides for Slack, WhatsApp, Vault, Gmail, browser, and coding CLIs.
 - [Server install](https://agentworkshq.com/download/#server): One-command Linux server installer and macOS desktop app.
 - [Vault and security](https://agentworkshq.com/vault/): Secrets, tool access rules and folder limits for agents on your Linux server.
