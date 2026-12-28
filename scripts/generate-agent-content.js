@@ -23,7 +23,7 @@ const guidesNav = [
   { group: 'Start here', pages: [
     { slug: 'install-mac', label: 'Install the Mac app', blurb: 'One line in Terminal, how updates work, and what the script does.' },
     { slug: 'slack', label: 'Talk to your agents in Slack', blurb: 'Have an agent watch a channel, and choose drafts or automatic replies.' },
-    { slug: 'whatsapp', label: 'Talk to your agents on WhatsApp', blurb: 'Link your phone to the Mac app once, then chat from anywhere.' },
+    { slug: 'whatsapp', label: 'Talk to your agents on WhatsApp', blurb: 'Link your phone once, in the Mac app or on your server, then choose which chats an agent listens to.' },
     { slug: 'share-browser', label: 'Let your agent use a browser', blurb: 'Its own browser, or your signed-in Chrome or Edge.' }
   ] },
   { group: 'Work together', pages: [

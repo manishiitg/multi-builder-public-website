@@ -1,33 +1,34 @@
 # Talk to your agents on WhatsApp
 
-**What you'll do:** link WhatsApp once with a QR code, then message your agents from your phone.
+**What you'll do:** link your phone once with a QR code, then choose which WhatsApp chats an agent listens to.
 
-WhatsApp works with the Mac app: your Mac holds the link, so keep it on and online. The agents are the same ones you use in the app, with the same files, tools and rules.
-
-![WhatsApp pairing in the app: scan the QR code to link a device (code blurred here)](/assets/docs/guides/whatsapp-pair.webp)
+WhatsApp works in the Mac app, and on your company's server when the person who runs it has switched it on. The agents are the same ones you use in the app, with the same files, tools and rules.
 
 ## Steps
 
-1. **Link your phone.** In the Mac app, ask your agent to connect WhatsApp. A QR code appears. On your phone open WhatsApp → Linked Devices → Link a device, and scan it.
-2. **Choose an agent.** In WhatsApp, open the chat with yourself and send `@list`. Pick one of the agents you see.
-3. **Chat normally.** Ask "Where are we on the Acme invoice?" or "What did you finish today?" and the answer comes back in the same chat.
-4. **Answer its questions.** When the agent needs a decision, reply in plain words: tell it to go ahead, or what to do differently.
+1. **Link your phone.** Ask your agent to connect WhatsApp. A QR code appears. On your phone open WhatsApp → Linked Devices → Link a device, and scan it.
+2. **Choose the chats.** An agent sees nothing until you ask it to listen. Say "Listen to my own WhatsApp chat" to write to it from your phone, or "Listen to the Orders group and tell me when a delivery is late".
+3. **Write to it.** In WhatsApp, open the chat with yourself and ask "What did you finish today?" The answer comes back in the same chat.
+4. **Decide who sends the replies.** In every other chat, the agent's replies wait for your approval, unless you tell it to answer by itself.
 
 ## FAQs
 
-**Which number do I message?**
-Your own. You talk to your agents in the "message yourself" chat of the phone you linked.
+**How do we switch WhatsApp on for our server?**
+Set `WHATSAPP_ENABLED=true` on the server and restart AgentWorks. Then each person links their own phone there. A phone linked in the Mac app is not linked on the server, so scan the code once more.
+
+**What can an agent read?**
+Only the chats you asked it to listen to: a group, a person, a channel or your own chat. Nothing else in your WhatsApp reaches it.
 
 **Can my teammates use my link?**
-No. Each person links their own phone to their own app.
+Each person links their own phone. If you share an agent, the people who work on it with you can also use your WhatsApp through it. People who only ask it can't.
 
 **What happens when my Mac is off?**
-WhatsApp messages wait until it is back. For work that runs around the clock, put the agent online and reach it from the web or Slack.
+An agent on your Mac answers when the Mac is back on. For work that runs around the clock, put the agent online and use WhatsApp on your server, Slack or the web.
 
-**How do I switch to another agent?**
-Send `@list` again and choose a different one.
+**Do voice messages work?**
+Yes, when the speech model is installed on that Mac or server. Without it, the agent sees that a voice message came in, but not what was said.
 
 **How do I disconnect?**
-Ask your agent to disconnect WhatsApp, or remove the device in WhatsApp → Linked Devices. This unlinks your phone from all your projects.
+Ask your agent to disconnect WhatsApp, or remove the device in WhatsApp → Linked Devices. This unlinks your phone from all your projects on that Mac or server.
 
 *Need help? [Book a call](https://agentworkshq.com/book/) and we'll link WhatsApp with you.*

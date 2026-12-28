@@ -66,7 +66,6 @@ const requiredFiles = [
   'assets/brand/agentworks-logo.svg',
   'assets/docs/guides/slack-thread.webp',
   'assets/docs/guides/slack-setup.webp',
-  'assets/docs/guides/whatsapp-pair.webp',
   'assets/docs/guides/approval-decision.webp',
   'docs-guides/connect-agentbridge.md',
   'docs/guides/connect-agentbridge/index.html',

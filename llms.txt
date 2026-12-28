@@ -50,7 +50,7 @@ AgentWorks is a self-hosted product. Teams install it and build agents with the 
 - [Docs](https://agentworkshq.com/docs/): plain-language guides.
   - [Install the Mac app](https://agentworkshq.com/docs/guides/install-mac/): one line in Terminal, updates, and what the script does.
   - [Talk to your agents in Slack](https://agentworkshq.com/docs/guides/slack/): have an agent watch a channel and draft or send replies.
-  - [Talk to your agents on WhatsApp](https://agentworkshq.com/docs/guides/whatsapp/): link your phone to the Mac app and chat with your agents.
+  - [Talk to your agents on WhatsApp](https://agentworkshq.com/docs/guides/whatsapp/): link your phone in the Mac app, or on a company server where WhatsApp is switched on, and choose which chats an agent listens to.
   - [Share secrets safely](https://agentworkshq.com/docs/guides/share-secrets/): one key in Vault that the team's agents can use, without pasting it around.
   - [Self-host & server install](https://agentworkshq.com/download/#server): macOS app and one-command Ubuntu/Debian Linux server install.
 
