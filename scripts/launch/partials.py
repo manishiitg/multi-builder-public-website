@@ -105,7 +105,7 @@ def _drop(label, overview, groups, menu_id, current):
 # Enterprise/B2B site (owner 2026-10-26): one menu of solutions by team, one Platform page,
 # Get started, Blog. Products are capabilities of one platform, not separate things to buy.
 SOL_ORDER=['sales','support','finance','shopify','marketing','growth','engineering']
-NAV=[('/ai-teammates/','Why AgentWorks','ai-teammates'),('/pricing/','Get started','pricing'),('/blog/','Blog','blog')]
+NAV=[('/ai-teammates/','Why AgentWorks','ai-teammates'),('/security/','Security','security'),('/pricing/','Get started','pricing'),('/blog/','Blog','blog')]
 PLAT_KEYS=('platform','brain','vault','agentbridge','bullpen')
 def header(active=None):
     from sol_data import SOLUTIONS
@@ -168,6 +168,7 @@ def footer():
             <li><a href="/agentbridge/">AgentBridge</a></li>
             <li><a href="/brain/">Brain</a></li>
             <li><a href="/vault/">Vault</a></li>
+            <li><a href="/security/">Security</a></li>
           </ul>
         </div>
         <div>

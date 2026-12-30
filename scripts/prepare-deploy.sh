@@ -126,6 +126,7 @@ cp -R about dist/about
 cp -R book dist/book
 cp -R brain dist/brain
 cp -R vault dist/vault
+cp -R security dist/security
 cp -R download dist/download
 cp -R free-tools dist/free-tools
 cp -R blog dist/blog

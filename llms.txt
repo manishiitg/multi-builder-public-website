@@ -20,7 +20,7 @@ AgentWorks is a self-hosted product. Teams install it and build agents with the 
 3. Goals and tasks: an agent looks after a goal with a number or a finish line, splits it into tasks, checks progress every day and asks a person when it is stuck. Schedules and Watchers start work at a set time or when something happens.
 4. Any AI tool: AgentBridge connects Claude Code, Codex, Cursor, Antigravity, Pi, ChatGPT and other MCP clients. Agents can ask each other, hand work over, and review each other's work with `/review`. A person can give a colleague a copy of a Claude Code or Codex chat, with a note and files, and the colleague carries on in their own Claude Code or Codex.
 5. Memory and knowledge: corrections are saved and used next time, with View and Undo. Brain connects company knowledge kept in the company's own GitHub repositories.
-6. Keys and security: Vault keeps secrets as Personal, Team, Project or Company. People who ask an agent never see the values. When an admin connects a company tool, nobody can use it until the admin gives a team access; tools a person imports on their own Mac work in that project right away. Tool calls are logged. On the company Linux server, Landlock limits each agent to its granted folders; on a person's own Mac, coding CLIs run with that person's own access. There is no analytics or tracking in the app.
+6. Keys and security: Vault keeps secrets as Personal, Team, Project or Company. People who ask an agent never see the values. When an admin connects a company tool, nobody can use it until the admin gives a team access; tools a person imports on their own Mac work in that project right away. Calls to company tools are recorded (24 hours by default, up to one year). An admin can mask a company key: agents and laptops get a stand-in, and the server adds the real key only for the websites on that key's list. On the company Linux server, Landlock limits each agent to its granted folders; on a person's own Mac, coding CLIs run with that person's own access. There is no analytics or tracking in the app.
 7. Spend: people use the AI plans they already pay for. A limit per message pauses a long turn: dollars or steps on API billing, steps on a subscription plan. `/limits` shows quota and switches accounts.
 
 ## Canonical Pages
@@ -39,6 +39,7 @@ AgentWorks is a self-hosted product. Teams install it and build agents with the 
   - [AgentBridge](https://agentworkshq.com/agentbridge/): people keep their own AI tool and work as one team; agents ask each other with `ask`, `queue` and `send`, and terminal chats join with `agentworks attach`.
   - [Brain](https://agentworkshq.com/brain/): company knowledge as Markdown or text files in your own GitHub repositories. GitHub permissions decide who can read it; edits are normal commits and pull requests. Search matches words and ranks by section, not by meaning.
   - [Vault](https://agentworkshq.com/vault/): secrets, tool access, records and folder limits.
+  - [Security](https://agentworkshq.com/security/): where data is stored, masked keys, tool rules, approvals, records and what happens when somebody leaves.
 - [Why AgentWorks](https://agentworkshq.com/ai-teammates/): why AI seats speed up people but not companies, and six principles for building agents around people.
 - [Premade agents](https://agentworkshq.com/agents/): 79 premade agents for sales, marketing, support, finance, Shopify, operations, product and engineering, each a starting point adapted to your tools.
 - [Connect your AI app](https://agentworkshq.com/docs/guides/connect-agentbridge/): how to connect Claude Code, Codex, Cursor, Antigravity, ChatGPT and other MCP clients.
@@ -74,4 +75,4 @@ AgentWorks is a self-hosted product. Teams install it and build agents with the 
 - Use the team pages for concrete examples of goals.
 - Use How it works (/platform/) for the platform.
 - Use the Download page (/download/) for the Mac and Linux server install commands.
-- Use the Docs page for user guides and the Vault page for security details.
+- Use the Docs page for user guides and the Security page for security details.

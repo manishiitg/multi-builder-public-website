@@ -8,8 +8,9 @@ VAULT_STEPS=[('Connect or import MCPs once','Connect remote MCP servers as an ad
              ('Scope keys cleanly','Keys live in four clear places: Personal (only you), Team, Project, or Company. Server admins manage company keys only; personal, Team and project vaults stay isolated.'),
              ('Inject at run time—even in the browser','Selected keys are injected at run time as SECRET_<NAME> environment variables in shells and scripts—never into prompts, project files, or AgentWorks logs—and the browser tool substitutes $SECRET_NAME on the server so portal passwords stay out of prompts and tool arguments.'),
              ('Limit folders & record every call','On your Linux server, Landlock limits each agent to its granted folders. On a person\'s own Mac, coding CLIs run with that person\'s own access, as they do in Terminal. Calls through Vault are checked and logged.')]
-VAULT_INCLUDES=['One connection for Claude, ChatGPT, Cursor, Antigravity and your team\'s agents','4 secret scopes: Personal, Team, Project and Company','Tier 1 isolation: server admins manage company keys only; personal/Team vaults stay private','1-click import of existing MCP servers on Mac','Company tools start closed: admins decide which teams can use them, and can block single actions','Tool changes versioned and logged','$SECRET_NAME browser typing without exposing raw passwords in prompts or logs','Agents limited to their granted folders on your Linux server (Landlock)','No analytics or tracking in the app','A record of every tool call, with the person and the agent']
+VAULT_INCLUDES=['Masked company keys: the real key stays on your server','One connection for Claude, ChatGPT, Cursor, Antigravity and your team\'s agents','4 secret scopes: Personal, Team, Project and Company','Tier 1 isolation: server admins manage company keys only; personal/Team vaults stay private','1-click import of existing MCP servers on Mac','Company tools start closed: admins decide which teams can use them, and can block single actions','Tool changes versioned and logged','$SECRET_NAME browser typing without exposing raw passwords in prompts or logs','Agents limited to their granted folders on your Linux server (Landlock)','No analytics or tracking in the app','A record of each call to a company tool, with the person and the app']
 VAULT_FAQ=[('How do we share tools and keys across many agents safely?','Save each key once, let agents use it by name, and decide which teams can use each tool.','Read how it works','/blog/share-mcp-tools-api-secrets-ai-agents-safely/'),
+       ('Can an agent use a key without seeing it?','Yes. An admin can mask a company key that signs in to a web service. The agent and the laptop get a stand-in, and your server adds the real key only for the websites on that key\'s list.'),
        ('Is Vault included in self-hosted enterprise deployments?','Yes. 4-scope Vault, folder limits for agents on your Linux server, and company rules are built into AgentWorks.'),
        ('Can server admins view or delete my personal or Team keys?','No. Server admins manage company keys only. Personal, Team and project vault secrets stay isolated to their owners and admitted members.'),
        ('How do agents log into websites without seeing passwords?','In the built-in browser tool, an agent types a selected Vault key using $SECRET_NAME syntax. The server substitutes the encrypted value at run time so the raw password stays out of prompts, tool arguments and logs.'),
@@ -31,7 +32,7 @@ vault_body=f'''  <main id="main">
     <section class="page-hero left">
       <div class="wrap">
         <h1>Control every tool, secret and folder <span class="dim">your team&rsquo;s agents touch.</span></h1>
-        <p class="lede">Agents need keys and tools to do real work. Vault keeps both in one place: who may use which tool, which key an agent gets, and a record of every call. It runs on your own server.</p>
+        <p class="lede">Agents need keys and tools to do real work. Vault keeps both in one place: who may use which tool, which key an agent gets, and a record of each call. Company keys can be masked, so an agent uses a key it never sees.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="{INSTALL}">Install AgentWorks</a>
           <a class="btn btn-ghost" href="{CAL}">Book a call</a>
@@ -40,6 +41,7 @@ vault_body=f'''  <main id="main">
       </div>
     </section>
 
+{masked_keys('<p class="pd-sec-foot"><a href="/security/">Everything for your security team</a></p>')}
     <section class="section-tight">
       <div class="wrap">
         <ul class="pain">{_pains}</ul>

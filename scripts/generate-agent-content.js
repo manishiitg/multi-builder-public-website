@@ -440,6 +440,7 @@ const marketingRoutes = [
   { route: '/platform/', changefreq: 'monthly', priority: '0.9' },
   { route: '/ai-teammates/', changefreq: 'monthly', priority: '0.9' },
   { route: '/vault/', changefreq: 'monthly', priority: '0.8' },
+  { route: '/security/', changefreq: 'monthly', priority: '0.8' },
   { route: '/about/', changefreq: 'monthly', priority: '0.6' },
   { route: '/book/', changefreq: 'monthly', priority: '0.6' },
   { route: '/brain/', changefreq: 'monthly', priority: '0.8' },

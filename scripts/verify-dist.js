@@ -37,6 +37,7 @@ const requiredFiles = [
   'brain/index.html',
   'download/index.html',
   'vault/index.html',
+  'security/index.html',
   'agentbridge/index.html',
   'ai-teammates/index.html',
   'blog/index.html',

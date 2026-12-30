@@ -81,6 +81,14 @@
         },
         {
           "@type": "Question",
+          "name": "Can an agent use a key without seeing it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. An admin can mask a company key that signs in to a web service. The agent and the laptop get a stand-in, and your server adds the real key only for the websites on that key's list."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Is Vault included in self-hosted enterprise deployments?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -140,6 +148,7 @@
           <div class="nav-panel" id="platform-menu"><a class="pm-all" href="/platform/">How it works <span aria-hidden="true">→</span></a><div class="pm-cols"><div class="pm-col"><a class="pm-item" href="/agentbridge/" title="Keep your own AI tool and work as one team."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M3.5 19a4.5 4.5 0 0 1 9 0M11.5 19a4.5 4.5 0 0 1 9 0"/></svg></span><span><b>AgentBridge</b><small>Keep your own AI tool</small></span></a><a class="pm-item" href="/brain/" title="Your GitHub knowledge, read by every agent."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></svg></span><span><b>Brain</b><small>Shared knowledge for every agent</small></span></a><a class="pm-item" href="/vault/" title="Secrets, tool access and folder limits."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4M16 12h4M12 4v4M12 16v4"/><rect x="8" y="8" width="8" height="8" rx="2"/></svg></span><span><b>Vault</b><small>Keys, tools and records</small></span></a><a class="pm-item" href="/agents/" title="Ready agents for common work to start from."><span class="pm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Premade agents</b><small>Ready agents to start from</small></span></a></div></div></div>
         </div>
         <a href="/ai-teammates/">Why AgentWorks</a>
+        <a href="/security/">Security</a>
         <a href="/pricing/">Get started</a>
         <a href="/blog/">Blog</a>
       </nav>
@@ -166,6 +175,7 @@
       <a class="sub" href="/vault/">Vault</a>
       <a class="sub" href="/agents/">Premade agents</a>
       <a href="/ai-teammates/">Why AgentWorks</a>
+      <a href="/security/">Security</a>
       <a href="/pricing/">Get started</a>
       <a href="/blog/">Blog</a>
       <a href="/download/">Download</a>
@@ -176,12 +186,25 @@
     <section class="page-hero left">
       <div class="wrap">
         <h1>Control every tool, secret and folder <span class="dim">your team&rsquo;s agents touch.</span></h1>
-        <p class="lede">Agents need keys and tools to do real work. Vault keeps both in one place: who may use which tool, which key an agent gets, and a record of every call. It runs on your own server.</p>
+        <p class="lede">Agents need keys and tools to do real work. Vault keeps both in one place: who may use which tool, which key an agent gets, and a record of each call. Company keys can be masked, so an agent uses a key it never sees.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="/download/">Install AgentWorks</a>
           <a class="btn btn-ghost" href="/book/">Book a call</a>
           <a class="pd-text-link" href="#uses">See examples</a>
         </div>
+      </div>
+    </section>
+
+    <section class="join" id="masked-keys">
+      <div class="wrap">
+        <h2 class="hd">Masked keys: agents use them without seeing them</h2>
+        <p class="lede">An admin can mask any company key that signs in to a web service. The agent gets a stand-in, and the real key stays on your server.</p>
+        <ol>
+          <li><h3>The agent gets a stand-in</h3><p>It stops working after two hours, or at once when you change the key or who may use it.</p></li>
+          <li><h3>Your server checks the request</h3><p>May this person use the key? Is this website on its list? Is it only a look-up, if that is all you allow?</p></li>
+          <li><h3>Your server adds the real key</h3><p>Only for the websites you listed. A request to any other website is refused.</p></li>
+          <li><h3>The answer comes back clean</h3><p>If the website repeats the key, it is blacked out. The request is recorded, also when it was refused.</p></li>
+        </ol><p class="pd-sec-foot"><a href="/security/">Everything for your security team</a></p>
       </div>
     </section>
 
@@ -251,7 +274,7 @@
           <h2>Built for your security review</h2>
           <p class="lede">Book a call to go through it with your security team.</p>
         </div>
-        <ul class="pb-list reveal"><li>One connection for Claude, ChatGPT, Cursor, Antigravity and your team&#x27;s agents</li><li>4 secret scopes: Personal, Team, Project and Company</li><li>Tier 1 isolation: server admins manage company keys only; personal/Team vaults stay private</li><li>1-click import of existing MCP servers on Mac</li><li>Company tools start closed: admins decide which teams can use them, and can block single actions</li><li>Tool changes versioned and logged</li><li>$SECRET_NAME browser typing without exposing raw passwords in prompts or logs</li><li>Agents limited to their granted folders on your Linux server (Landlock)</li><li>No analytics or tracking in the app</li><li>A record of every tool call, with the person and the agent</li></ul>
+        <ul class="pb-list reveal"><li>Masked company keys: the real key stays on your server</li><li>One connection for Claude, ChatGPT, Cursor, Antigravity and your team&#x27;s agents</li><li>4 secret scopes: Personal, Team, Project and Company</li><li>Tier 1 isolation: server admins manage company keys only; personal/Team vaults stay private</li><li>1-click import of existing MCP servers on Mac</li><li>Company tools start closed: admins decide which teams can use them, and can block single actions</li><li>Tool changes versioned and logged</li><li>$SECRET_NAME browser typing without exposing raw passwords in prompts or logs</li><li>Agents limited to their granted folders on your Linux server (Landlock)</li><li>No analytics or tracking in the app</li><li>A record of each call to a company tool, with the person and the app</li></ul>
       </div>
     </section>
 
@@ -262,6 +285,7 @@
         </div>
         <div class="faq">
           <details open><summary>How do we share tools and keys across many agents safely?</summary><p>Save each key once, let agents use it by name, and decide which teams can use each tool. <a href="/blog/share-mcp-tools-api-secrets-ai-agents-safely/">Read how it works</a></p></details>
+          <details><summary>Can an agent use a key without seeing it?</summary><p>Yes. An admin can mask a company key that signs in to a web service. The agent and the laptop get a stand-in, and your server adds the real key only for the websites on that key&#x27;s list.</p></details>
           <details><summary>Is Vault included in self-hosted enterprise deployments?</summary><p>Yes. 4-scope Vault, folder limits for agents on your Linux server, and company rules are built into AgentWorks.</p></details>
           <details><summary>Can server admins view or delete my personal or Team keys?</summary><p>No. Server admins manage company keys only. Personal, Team and project vault secrets stay isolated to their owners and admitted members.</p></details>
           <details><summary>How do agents log into websites without seeing passwords?</summary><p>In the built-in browser tool, an agent types a selected Vault key using $SECRET_NAME syntax. The server substitutes the encrypted value at run time so the raw password stays out of prompts, tool arguments and logs.</p></details>
@@ -317,6 +341,7 @@
             <li><a href="/agentbridge/">AgentBridge</a></li>
             <li><a href="/brain/">Brain</a></li>
             <li><a href="/vault/">Vault</a></li>
+            <li><a href="/security/">Security</a></li>
           </ul>
         </div>
         <div>

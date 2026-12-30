@@ -45,7 +45,7 @@ def home_look(h):
     assert css in h
     return h.replace(css,css+f'  <link rel="stylesheet" href="/home.css?v={V}">\n')
 pages['index.html']=home_look(head('AgentWorks - An AI Team for Your Company, on Your Own Servers','Online AI agents your team maintains and the whole company uses, from Slack, the web, Claude Code or Codex. They work across coding CLIs, day and night, on your own servers.','/',extra_ld=ld(ORG,{"@type":"WebSite","@id":"https://agentworkshq.com/#website","name":"AgentWorks","url":"https://agentworkshq.com/"},SOFT,faq_ld(FAQ_HOME_TEAM))))+header()+fill(body,FAQ=faq(FAQ_HOME_TEAM),PROCESSES=process_section(HOME_PROCESSES,links=HOME_LINKS),TEAM=team_demo(),CTA=cta())+footer()
-for name in ['pricing.py', 'agents.py', 'notfound.py', 'brain.py', 'download.py', 'about.py', 'book.py', 'bullpen.py', 'vault.py', 'solutions.py', 'legal.py', 'harness.py', 'platform.py', 'ai_teammates.py', 'blog.py']:
+for name in ['pricing.py', 'agents.py', 'notfound.py', 'brain.py', 'download.py', 'about.py', 'book.py', 'bullpen.py', 'vault.py', 'security.py', 'solutions.py', 'legal.py', 'harness.py', 'platform.py', 'ai_teammates.py', 'blog.py']:
     exec(open(name).read())
 for path,content in pages.items():
     import os
