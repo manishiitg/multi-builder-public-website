@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AgentWorks Security - AI Agents on Your Own Server</title>
-  <meta name="description" content="Where your data is stored, masked keys, rules for each tool, approvals, records, and what happens when somebody leaves. One page for your security team.">
+  <meta name="description" content="Where your data is stored, masked keys, rules for each tool, approvals, a 30-day audit log, and what happens when somebody leaves. One page for your security team.">
   <meta name="theme-color" content="#f4f1ea">
   <meta name="color-scheme" content="light">
   <meta name="application-name" content="AgentWorks">
   <meta property="og:title" content="AgentWorks Security - AI Agents on Your Own Server">
-  <meta property="og:description" content="Where your data is stored, masked keys, rules for each tool, approvals, records, and what happens when somebody leaves. One page for your security team.">
+  <meta property="og:description" content="Where your data is stored, masked keys, rules for each tool, approvals, a 30-day audit log, and what happens when somebody leaves. One page for your security team.">
   <meta property="og:url" content="https://agentworkshq.com/security/">
   <meta property="og:site_name" content="AgentWorks">
   <meta property="og:type" content="website">
@@ -19,7 +19,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AgentWorks Security - AI Agents on Your Own Server">
-  <meta name="twitter:description" content="Where your data is stored, masked keys, rules for each tool, approvals, records, and what happens when somebody leaves. One page for your security team.">
+  <meta name="twitter:description" content="Where your data is stored, masked keys, rules for each tool, approvals, a 30-day audit log, and what happens when somebody leaves. One page for your security team.">
   <meta name="twitter:image" content="https://agentworkshq.com/assets/og/agentworks-product-og.jpg">
   <meta name="twitter:creator" content="@manish_iitg">
   <link rel="canonical" href="https://agentworkshq.com/security/">
@@ -102,7 +102,7 @@
           "name": "How do we stop an agent from deleting something?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Block that action in the tool, or allow only look-ups. A masked key can be limited to look-ups too. A blocked action is refused by the server, whatever the agent was told."
+            "text": "Block that action, or limit the app to the tools it marks as read-only. If an app marks none, it stops working for everyone except the people you gave full access. A masked key can be limited to look-ups too. The server refuses a blocked action, whatever the agent was told."
           }
         },
         {
@@ -111,6 +111,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes, if you let them ask that agent. It works with the tools and keys its owner connected, so choose who may ask it. People who ask never see the keys."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an agent post a key in Slack by mistake?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your server checks each Slack message it sends for the keys that agent can use, and does not send one that contains such a key. Attached files and commands an agent runs in a terminal are not checked, so mask the keys that matter most."
           }
         },
         {
@@ -126,7 +134,7 @@
           "name": "What is recorded, and for how long?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Each call to a company tool: the person, the app, the tool, the answer, and whether it was allowed. Records are kept for 24 hours unless you choose longer, up to one year. Each use of a masked key is recorded too."
+            "text": "Each call to a company app and each use of a masked key: who, when, which app or key, whether it was allowed, and why not. That is kept for 30 days. What was sent and answered in a call to an app is deleted after 24 hours, unless you set your server to keep it longer, and is never in the CSV export."
           }
         },
         {
@@ -229,6 +237,19 @@
       </div>
     </section>
 
+    <section class="join" id="controls">
+      <div class="wrap">
+        <h2 class="hd">See and limit what agents can do</h2>
+        <p class="lede">For your admins and the people who look after an agent.</p>
+        <ol>
+          <li><h3>See what an agent can reach</h3><p>Open &ldquo;What it can reach&rdquo; in the agent&rsquo;s menu: its folders, its apps and the names of its keys. Never the keys themselves.</p></li>
+          <li><h3>Make an app read-only</h3><p>Limit a company app to the tools it marks as read-only. You see how many tools stay before you save.</p></li>
+          <li><h3>Stop a key in a Slack message</h3><p>If an agent on your server writes a Slack message that contains one of its keys, the message is not sent.</p></li>
+          <li><h3>Check who used what</h3><p>The audit log shows who used which company app or masked key, and what was blocked. It goes back 30 days, and you can export it.</p></li>
+        </ol>
+      </div>
+    </section>
+
     <section class="pd-section">
       <div class="wrap">
         <h2 class="hd">The details</h2>
@@ -237,7 +258,8 @@
           <div><dt>AI providers</dt><dd>You choose the provider and keep your own contract, or use a model you host yourself.</dd></div>
           <div><dt>Folders</dt><dd>On the server, each agent can open only the folders its project was given. Linux itself enforces this.</dd></div>
           <div><dt>Keys</dt><dd>Stored encrypted. Personal, Team, project and company keys are separate, and admins manage only the company keys.</dd></div>
-          <div><dt>Company tools</dt><dd>A tool an admin connects is closed until a team gets access. Admins can block single actions or allow only look-ups.</dd></div>
+          <div><dt>Company tools</dt><dd>A tool an admin connects is closed until a team gets access. Admins can block single actions, or limit an app to the tools it marks as read-only.</dd></div>
+          <div><dt>Records</dt><dd>Who used which company app or masked key, and what was blocked: 30 days, with a CSV export.</dd></div>
           <div><dt>People</dt><dd>Access is checked at every request, so a change counts from the next one.</dd></div>
           <div><dt>Tracking</dt><dd>No analytics, tracking or crash reports in the app.</dd></div>
         </dl>
@@ -253,10 +275,11 @@
           <details><summary>What leaves our server?</summary><p>What an agent works on goes to the AI provider you choose, under your own contract with that provider. You can also use a model you host yourself. Agents also reach the tools and websites you connect.</p></details>
           <details><summary>Can the AI model or an employee see a key?</summary><p>Not a masked key: the real value stays on your server. An ordinary key is given to the agent while it works, so a command could print it. Mask the company keys that matter most.</p></details>
           <details><summary>What happens when somebody leaves?</summary><p>An admin switches off the account. The next request from that person is refused, in the app and in every AI tool connected to AgentWorks. Change any ordinary key they could use, as you would with a shared password.</p></details>
-          <details><summary>How do we stop an agent from deleting something?</summary><p>Block that action in the tool, or allow only look-ups. A masked key can be limited to look-ups too. A blocked action is refused by the server, whatever the agent was told.</p></details>
+          <details><summary>How do we stop an agent from deleting something?</summary><p>Block that action, or limit the app to the tools it marks as read-only. If an app marks none, it stops working for everyone except the people you gave full access. A masked key can be limited to look-ups too. The server refuses a blocked action, whatever the agent was told.</p></details>
           <details><summary>Can somebody reach a tool through a shared agent?</summary><p>Yes, if you let them ask that agent. It works with the tools and keys its owner connected, so choose who may ask it. People who ask never see the keys.</p></details>
+          <details><summary>Can an agent post a key in Slack by mistake?</summary><p>Your server checks each Slack message it sends for the keys that agent can use, and does not send one that contains such a key. Attached files and commands an agent runs in a terminal are not checked, so mask the keys that matter most.</p></details>
           <details><summary>How does approval work?</summary><p>The people who maintain an agent mark which of its actions need a yes. When somebody else asks for one, it waits until a maintainer approves it.</p></details>
-          <details><summary>What is recorded, and for how long?</summary><p>Each call to a company tool: the person, the app, the tool, the answer, and whether it was allowed. Records are kept for 24 hours unless you choose longer, up to one year. Each use of a masked key is recorded too.</p></details>
+          <details><summary>What is recorded, and for how long?</summary><p>Each call to a company app and each use of a masked key: who, when, which app or key, whether it was allowed, and why not. That is kept for 30 days. What was sent and answered in a call to an app is deleted after 24 hours, unless you set your server to keep it longer, and is never in the CSV export.</p></details>
           <details><summary>What about agents on a laptop?</summary><p>On a person’s own computer, Claude Code and Codex run with that person’s access, as they do without AgentWorks. Company tools and masked keys still go through your server and follow your rules.</p></details>
         </div>
       </div>
