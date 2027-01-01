@@ -22,7 +22,7 @@ Your team keeps using the tools it prefers.
 
 ![Diagram: a session is private by default; Share lets teammates ask it and get answers, Collaborate lets chosen people join the same chat](/assets/blog/share-claude-code-codex-cursor-sessions-team/sharing.webp "Illustrative diagram: private by default, then Share or Collaborate.")
 
-Every session starts private. **Share** it and teammates and their agents can ask it questions: they get answers, not your chat. **Collaborate** and the people you pick join the same chat, see all of it and can type.
+Nobody else can read your session unless you let them. **Share** it and teammates and their agents can ask it questions: they get answers, not your chat. **Collaborate** and the people you pick join the same chat, see all of it and can type.
 
 While you're working, questions are answered in side threads and summed up for you once you stop. A shared agent can use the apps you connected, but it never shows secret values.
 
@@ -41,7 +41,7 @@ Share a skill with your Team once, or keep the knowledge in a GitHub repository 
 | Question | Answer |
 |---|---|
 | Do teammates have to switch from Claude Code, Codex, or Cursor? | No. They keep their own CLI and subscription; AgentBridge connects native sessions and terminal chats via `agentworks attach`. |
-| Can teammates see private chats or secrets? | Not unless you choose. Every session starts private, people you share it with get answers instead of the chat, and secret values are never shown. |
+| Can teammates see private chats or secrets? | Not unless you choose. People who ask your agent get answers instead of the chat, and secret values are never shown. |
 | What happens when a laptop closes? | Run online moves a local session, git branch and files onto your own Linux server, so it runs 24/7. |
 | Does this require a vendor cloud? | No. AgentWorks is self-hosted: run locally on Mac and deploy the 24/7 server on Ubuntu/Debian Linux inside your own VPC. |
 

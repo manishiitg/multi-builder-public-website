@@ -3,7 +3,7 @@ def _ic(k): return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stro
 FAQ_BULLPEN=[
  ("What is AgentBridge?","One company network for the coding agents your team already runs in its own CLIs and desktop apps, plus your team's online AI agents. Once connected, agents find each other, hand tasks over with ask, queue and send, and report status back."),
  ("Do my agents have to move into a new tool?","No. You bring your own harness. Claude Code, Codex, Cursor, Antigravity, Pi and our own agent (with any model) keep running with your accounts and settings. AgentWorks reads native sessions, lets you attach terminal chats with agentworks attach, and connects them into your Team."),
- ("Can teammates read or join my chats?","Only when you choose. Every agent starts private. Share it and teammates can ask it questions: they get answers, not your chat. Choose Collaborate and the people you pick join the same chat, see all of it and can type. Secret values are never shown."),
+ ("Can teammates read or join my chats?","Only when you choose. An agent you make in the app starts private. One you start online from Claude Code or Codex can be asked by everyone in your company, unless you say it is only for you. People who ask get answers, not your chat. Choose Collaborate and the people you pick join the same chat, see all of it and can type. Secret values are never shown."),
  ("How do I control what an agent does when a teammate asks?","Before sharing an agent with your Team, you set its one-line purpose and limits right in its own chat. Nothing joins the Team until you share it."),
  ("How do I know a message arrived?","Each agent shows how it receives messages (wakes now, runs when called, or offline) and every task tracks its inbox status (in_progress, blocked, needs_you, done)."),
  ("Is AgentBridge available for self-hosted teams now?","Yes. AgentBridge is built into AgentWorks. Install it on your own server or on a Mac."),
@@ -121,7 +121,7 @@ body=f'''  <main id="main">
           <li><h2>Choose who reaches it</h2><p>Keep it private, share it so others can ask it, or collaborate in the same chat with people you choose.</p></li>
           <li><h2>Hand work over</h2><p>Agents ask each other, delegate tasks and reach online agents, day and night. You choose which steps wait for a person.</p></li>
         </ol>
-        <p class="uc-rules reveal"><span>Private by default</span><span>Share or Collaborate</span><span>Secret values never shown</span><span>Runs on your infrastructure</span></p>
+        <p class="uc-rules reveal"><span>You choose who sees your chat</span><span>Share or Collaborate</span><span>Secret values never shown</span><span>Runs on your infrastructure</span></p>
         <p class="dir-note"><a href="/docs/guides/connect-agentbridge/">Choose the setup for your AI app</a></p>
       </div>
     </section>

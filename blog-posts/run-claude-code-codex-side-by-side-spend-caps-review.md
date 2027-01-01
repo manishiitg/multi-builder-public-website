@@ -40,7 +40,7 @@ Mobile Companion connects to the agents on your local Mac, with no cloud sandbox
 |---|---|
 | Do I have to leave Claude Code or Codex? | No. You keep your CLIs and plans; AgentWorks connects them. |
 | Are agents on my Mac boxed into one folder? | No. On your own Mac, coding CLIs run with your own access, as in Terminal. On the company Linux server, Landlock limits each agent to granted folders. |
-| Can a team use this? | Yes. Every agent starts private, and you choose who can ask it or join the chat. See [how teams share sessions](/blog/share-claude-code-codex-cursor-sessions-team/). |
+| Can a team use this? | Yes. You choose who can ask an agent and who can join its chat. See [how teams share sessions](/blog/share-claude-code-codex-cursor-sessions-team/). |
 | Where does it run? | On your Mac (Apple Silicon or Intel), or a 24/7 server on Ubuntu or Debian inside your own VPC. |
 
 [Download](/download/) · [How AgentWorks works](/platform/) · [Get started](/pricing/)
