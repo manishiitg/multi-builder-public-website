@@ -16,7 +16,7 @@ AgentWorks is a self-hosted product. Teams install it and build agents with the 
 ## The Platform
 
 1. Build and run: an expert builds an agent on their own Mac. One click on Run Online moves it to the company's Linux server with its files, skills, memory and schedules, where it works day and night.
-2. Share or Collaborate: every agent starts private. Share lets people, a Team or the whole company ask it and get answers without seeing the owner's chat. Collaborate lets chosen people join the same chat and work in it.
+2. Share or Collaborate: an agent you make in the app starts private. Share lets people, a Team or the whole company ask it and get answers without seeing the owner's chat. Collaborate lets chosen people join the same chat and work in it.
 3. Goals and tasks: an agent looks after a goal with a number or a finish line, splits it into tasks, checks progress every day and asks a person when it is stuck. Schedules and Watchers start work at a set time or when something happens.
 4. Any AI tool: AgentBridge connects Claude Code, Codex, Cursor, Antigravity, Pi, ChatGPT and other MCP clients. Agents can ask each other, hand work over, and review each other's work with `/review`. A person can give a colleague a copy of a Claude Code or Codex chat, with a note and files, and the colleague carries on in their own Claude Code or Codex.
 5. Memory and knowledge: corrections are saved and used next time, with View and Undo. Brain connects company knowledge kept in the company's own GitHub repositories.
