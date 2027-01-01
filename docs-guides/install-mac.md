@@ -13,8 +13,6 @@
 2. **Wait for the app to open.** The script installs AgentWorks.app and the `agentworks` command.
 3. **Check your AI tools.** The app finds the coding CLIs on your Mac by itself. You can also import the MCP servers you already use.
 
-If you have Node.js, `npx --yes @manishiitg/agentworks` does the same.
-
 ## Questions
 
 **Why Terminal and not a download button?**

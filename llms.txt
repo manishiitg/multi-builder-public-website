@@ -45,7 +45,7 @@ AgentWorks is a self-hosted product. Teams install it and build agents with the 
 - [Connect your AI app](https://agentworkshq.com/docs/guides/connect-agentbridge/): how to connect Claude Code, Codex, Cursor, Antigravity, ChatGPT and other MCP clients.
 - [Harness engineering](https://agentworkshq.com/harness-engineering/): an AI agent is a model plus a harness (instructions and context, tools, the work loop, guardrails, checks and records).
 - [Blog](https://agentworkshq.com/blog/): explainers and guides on running a company with AI agents ([RSS](https://agentworkshq.com/blog/feed.xml)).
-- [Download](https://agentworkshq.com/download/): install the macOS app (Apple Silicon & Intel) with `curl -fsSL https://agentworkshq.com/install.sh | bash` (or `npx --yes @manishiitg/agentworks`), get the Windows (x64 `.exe`) or Linux (x64 `.deb` or AppImage) app from the [latest release](https://github.com/manishiitg/agentworks-releases/releases/latest), or install the server on Ubuntu or Debian Linux with one command.
+- [Download](https://agentworkshq.com/download/): install the macOS app (Apple Silicon & Intel) with `curl -fsSL https://agentworkshq.com/install.sh | bash`, get the Windows (x64 `.exe`) or Linux (x64 `.deb` or AppImage) app from the [latest release](https://github.com/manishiitg/agentworks-releases/releases/latest), or install the server on Ubuntu or Debian Linux with one command.
 - [About](https://agentworkshq.com/about/): why AgentWorks exists and what we believe; built by XTECH, a partnership firm in India founded in December 2025; founder Manish Prakash.
 - [Book a call](https://agentworkshq.com/book/): what a 30-minute call covers, and the calendar.
 - [Docs](https://agentworkshq.com/docs/): plain-language guides.

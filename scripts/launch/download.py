@@ -1,7 +1,6 @@
 # /download/: how to get the app (macOS Apple Silicon + Intel) or self-host on Linux.
 # Public installers and releases live in manishiitg/agentworks-releases; agentworkshq.com/install.sh redirects there (_redirects).
 INSTALL_CMD='curl -fsSL https://agentworkshq.com/install.sh | bash'
-NPX_CMD='npx --yes @manishiitg/agentworks'
 SERVER_CMD='curl -fsSL https://raw.githubusercontent.com/manishiitg/agentworks-releases/main/server-install.sh | sudo bash'
 FAQ_DOWNLOAD=[
  ("Can my company run AgentWorks on its own servers?","Yes. Install the Mac app to build agents, and put the AgentWorks server on your own Ubuntu or Debian Linux machine, in your cloud or your office, using the AI plans you already pay for."),
@@ -24,7 +23,7 @@ download_body=f'''  <main id="main">
           <p class="dl-k">macOS &middot; Apple Silicon &amp; Intel</p>
           <p class="dl-step">Open <b>Terminal</b>, paste this line and press Return:</p>
           <div class="dl-cmd"><code id="install-cmd">{INSTALL_CMD}</code><button type="button" class="btn btn-primary btn-sm" data-copy="install-cmd">Copy</button></div>
-          <p class="dl-note">Already have Node.js? Run <code>{NPX_CMD}</code> instead. Installs <b>AgentWorks.app</b> and the <code>agentworks</code> CLI, then opens the app. <a href="https://raw.githubusercontent.com/manishiitg/agentworks-releases/main/install.sh" target="_blank" rel="noreferrer">Read the script</a> &middot; <a href="/docs/guides/install-mac/">Install guide</a> &middot; <a href="{GH_RELEASES}/releases" target="_blank" rel="noreferrer">All releases</a></p>
+          <p class="dl-note">Installs <b>AgentWorks.app</b> and the <code>agentworks</code> CLI, then opens the app. <a href="https://raw.githubusercontent.com/manishiitg/agentworks-releases/main/install.sh" target="_blank" rel="noreferrer">Read the script</a> &middot; <a href="/docs/guides/install-mac/">Install guide</a> &middot; <a href="{GH_RELEASES}/releases" target="_blank" rel="noreferrer">All releases</a></p>
         </div>
       </div>
     </section>
